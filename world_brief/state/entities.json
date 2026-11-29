@@ -81,14 +81,15 @@
 },
 "Saudi Arabia": {
 "first_seen": "2026-10-11",
-"count": 13,
+"count": 14,
 "stories": [
 "middle-east-escalation",
 "middle-east-oil",
 "air-india-saudi-suspension",
-"middle-east-houthi-missiles"
+"middle-east-houthi-missiles",
+"pakistan-saudi-deployment"
 ],
-"last_seen": "2026-11-21"
+"last_seen": "2026-11-29"
 },
 "Houthis": {
 "first_seen": "2026-10-11",
@@ -110,14 +111,15 @@
 },
 "Iran": {
 "first_seen": "2026-10-11",
-"count": 11,
+"count": 12,
 "stories": [
 "middle-east-escalation",
 "us-israel-iran-strike-plans",
 "oil-prices-middle-east",
-"us-iran-sanctions-india"
+"us-iran-sanctions-india",
+"starlink-middle-east-conflict"
 ],
-"last_seen": "2026-11-05"
+"last_seen": "2026-11-29"
 },
 "India MEA": {
 "first_seen": "2026-10-11",
@@ -243,7 +245,7 @@
 },
 "Anthropic": {
 "first_seen": "2026-10-12",
-"count": 36,
+"count": 37,
 "stories": [
 "meta-muse-wonder",
 "anthropic-ipo-prep",
@@ -254,7 +256,7 @@
 "anthropic-ipo-volatility",
 "anthropic-ipo-slump"
 ],
-"last_seen": "2026-11-28"
+"last_seen": "2026-11-29"
 },
 "Supreme Court of India": {
 "first_seen": "2026-10-12",
@@ -326,7 +328,7 @@
 },
 "Government of India": {
 "first_seen": "2026-10-14",
-"count": 61,
+"count": 63,
 "stories": [
 "myanmar-rohingya-icj-ruling",
 "operation-monsoon-thunder",
@@ -337,7 +339,7 @@
 "india-us-trade-talks",
 "sebi-pre-ipo-exchange"
 ],
-"last_seen": "2026-11-28"
+"last_seen": "2026-11-29"
 },
 "S. Jaishankar": {
 "first_seen": "2026-10-14",
@@ -380,13 +382,14 @@
 },
 "TSMC": {
 "first_seen": "2026-10-15",
-"count": 3,
+"count": 4,
 "stories": [
 "tsmc-q3-texas-fab",
 "taiwan-texas-chip-park",
-"anthropic-ipo-prep"
+"anthropic-ipo-prep",
+"taiwan-nuclear-revival"
 ],
-"last_seen": "2026-11-19"
+"last_seen": "2026-11-29"
 },
 "Jio Platforms": {
 "first_seen": "2026-10-15",
@@ -406,18 +409,18 @@
 },
 "SEBI": {
 "first_seen": "2026-10-15",
-"count": 19,
+"count": 20,
 "stories": [
-"sebi-direct-mutual-fund-default",
 "sebi-ltcg-tax-proposal",
 "razorpay-ipo-approval",
 "sebi-nri-digital-kyc",
 "cocacola-india-ipo",
 "fpi-inflows-india-muhurat",
 "makemytrip-india-ipo",
-"sebi-ipo-gmp-ban"
+"sebi-ipo-gmp-ban",
+"sebi-pre-ipo-exchange"
 ],
-"last_seen": "2026-11-24"
+"last_seen": "2026-11-29"
 },
 "Nirmala Sitharaman": {
 "first_seen": "2026-10-16",
@@ -470,7 +473,7 @@
 },
 "Nasdaq": {
 "first_seen": "2026-10-17",
-"count": 29,
+"count": 30,
 "stories": [
 "oil-spike-market-drop",
 "anthropic-ipo-prep",
@@ -479,7 +482,7 @@
 "anthropic-ipo-volatility",
 "anthropic-ipo-slump"
 ],
-"last_seen": "2026-11-28"
+"last_seen": "2026-11-29"
 },
 "Mark Carney": {
 "first_seen": "2026-10-17",
@@ -552,7 +555,7 @@
 },
 "SpaceX": {
 "first_seen": "2026-10-21",
-"count": 12,
+"count": 13,
 "stories": [
 "tesla-spacex-merger-talks",
 "starlink-ukraine-speeds",
@@ -560,13 +563,14 @@
 "spacex-apollo-ai-compute",
 "spacex-starship-upper-catch",
 "anthropic-ipo-prep",
-"spacex-orbital-data-center"
+"spacex-orbital-data-center",
+"starlink-middle-east-conflict"
 ],
-"last_seen": "2026-11-28"
+"last_seen": "2026-11-29"
 },
 "Elon Musk": {
 "first_seen": "2026-10-21",
-"count": 10,
+"count": 11,
 "stories": [
 "tesla-spacex-merger-talks",
 "starlink-ukraine-speeds",
@@ -574,9 +578,10 @@
 "spacex-apollo-ai-compute",
 "tesla-cybertruck-sunset",
 "spacex-tesla-merger-talks",
-"spacex-starship-upper-catch"
+"spacex-starship-upper-catch",
+"starlink-middle-east-conflict"
 ],
-"last_seen": "2026-11-15"
+"last_seen": "2026-11-29"
 },
 "Houthi": {
 "first_seen": "2026-10-22",
@@ -722,12 +727,12 @@
 },
 "S&P 500": {
 "first_seen": "2026-10-31",
-"count": 5,
+"count": 6,
 "stories": [
 "alphabet-intel-tech-selloff",
 "us-tech-market-correction"
 ],
-"last_seen": "2026-11-23"
+"last_seen": "2026-11-29"
 },
 "FBI": {
 "first_seen": "2026-11-01",
@@ -827,22 +832,6 @@
 ],
 "last_seen": "2026-11-24"
 },
-"Stephen Miller": {
-"first_seen": "2026-11-07",
-"count": 1,
-"stories": [
-"us-white-house-chief-of-staff"
-],
-"last_seen": "2026-11-07"
-},
-"Hindustan Coca-Cola Holdings": {
-"first_seen": "2026-11-07",
-"count": 1,
-"stories": [
-"cocacola-india-ipo"
-],
-"last_seen": "2026-11-07"
-},
 "OnePWR Solutions": {
 "first_seen": "2026-11-08",
 "count": 2,
@@ -862,19 +851,21 @@
 },
 "Gadi Eisenkot": {
 "first_seen": "2026-11-08",
-"count": 1,
+"count": 2,
 "stories": [
-"israel-coalition-eisenkot"
+"israel-coalition-eisenkot",
+"israel-unity-government-talks"
 ],
-"last_seen": "2026-11-08"
+"last_seen": "2026-11-29"
 },
 "Benjamin Netanyahu": {
 "first_seen": "2026-11-08",
-"count": 1,
+"count": 2,
 "stories": [
-"israel-coalition-eisenkot"
+"israel-coalition-eisenkot",
+"israel-unity-government-talks"
 ],
-"last_seen": "2026-11-08"
+"last_seen": "2026-11-29"
 },
 "Isaac Herzog": {
 "first_seen": "2026-11-08",
@@ -962,18 +953,18 @@
 },
 "US Government": {
 "first_seen": "2026-11-15",
-"count": 15,
+"count": 17,
 "stories": [
-"trilateral-us-china-russia-summit",
 "us-china-ai-restrictions",
 "us-cyber-director-fired",
 "trump-data-center-tax-proposal",
 "nikhil-gupta-sentencing",
 "us-section-301-tariffs",
 "us-immigrant-medicare-cuts",
-"india-us-trade-talks"
+"india-us-trade-talks",
+"starlink-middle-east-conflict"
 ],
-"last_seen": "2026-11-28"
+"last_seen": "2026-11-29"
 },
 "NATO": {
 "first_seen": "2026-11-15",
@@ -1212,11 +1203,12 @@
 },
 "Pakistan": {
 "first_seen": "2026-11-25",
-"count": 1,
+"count": 2,
 "stories": [
-"shenzhou-24-pak-astronaut"
+"shenzhou-24-pak-astronaut",
+"pakistan-saudi-deployment"
 ],
-"last_seen": "2026-11-25"
+"last_seen": "2026-11-29"
 },
 "Tiangong Space Station": {
 "first_seen": "2026-11-25",
@@ -1228,12 +1220,12 @@
 },
 "USTR": {
 "first_seen": "2026-11-26",
-"count": 3,
+"count": 4,
 "stories": [
 "us-section-301-tariffs",
 "india-us-trade-talks"
 ],
-"last_seen": "2026-11-28"
+"last_seen": "2026-11-29"
 },
 "Supermicro": {
 "first_seen": "2026-11-26",
@@ -1307,14 +1299,66 @@
 "swiss-ai-cyberattacks"
 ],
 "last_seen": "2026-11-27"
+},
+"Taiwan": {
+"first_seen": "2026-11-29",
+"count": 1,
+"stories": [
+"taiwan-nuclear-revival"
+],
+"last_seen": "2026-11-29"
+},
+"Israel": {
+"first_seen": "2026-11-29",
+"count": 1,
+"stories": [
+"israel-unity-government-talks"
+],
+"last_seen": "2026-11-29"
 }
 },
 "connections": [
 {
 "text": "US tariffs -> trade negotiations -> preferential export rates",
 "first_seen": "2026-11-27",
-"last_seen": "2026-11-28",
+"last_seen": "2026-11-29",
+"count": 3
+},
+{
+"text": "SEBI regulation -> retail investor protection -> primary market stability",
+"first_seen": "2026-11-24",
+"last_seen": "2026-11-29",
+"count": 3
+},
+{
+"text": "Tech stock rebound -> investor sentiment -> AI market stabilization",
+"first_seen": "2026-11-28",
+"last_seen": "2026-11-29",
 "count": 2
+},
+{
+"text": "AI data center demand -> energy shortage -> nuclear revival",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"count": 1
+},
+{
+"text": "Middle East escalation -> bilateral defense pact -> troop deployment",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"count": 1
+},
+{
+"text": "Political deadlock -> security pressures -> coalition formation",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"count": 1
+},
+{
+"text": "Satellite communications -> military operations -> security enforcement",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"count": 1
 },
 {
 "text": "FCC authorization -> orbital data centers -> space-based cloud computing",
@@ -1323,19 +1367,7 @@
 "count": 2
 },
 {
-"text": "SEBI regulation -> retail investor protection -> primary market stability",
-"first_seen": "2026-11-24",
-"last_seen": "2026-11-28",
-"count": 2
-},
-{
 "text": "AI competition -> tech hardware litigation -> supply chain access",
-"first_seen": "2026-11-28",
-"last_seen": "2026-11-28",
-"count": 1
-},
-{
-"text": "Tech stock rebound -> investor sentiment -> AI market stabilization",
 "first_seen": "2026-11-28",
 "last_seen": "2026-11-28",
 "count": 1
@@ -1644,30 +1676,6 @@
 "text": "US-China chip curbs -> export leakage scrutiny -> executive resignation",
 "first_seen": "2026-11-15",
 "last_seen": "2026-11-15",
-"count": 1
-},
-{
-"text": "US-China chip curbs -> foreign intelligence scrutiny -> executive resignation",
-"first_seen": "2026-11-13",
-"last_seen": "2026-11-14",
-"count": 2
-},
-{
-"text": "Persian Gulf conflict -> maritime insurance -> oil price volatility",
-"first_seen": "2026-11-08",
-"last_seen": "2026-11-14",
-"count": 4
-},
-{
-"text": "EV manufacturing -> autonomous Cybercab retooling -> physical AI focus",
-"first_seen": "2026-11-13",
-"last_seen": "2026-11-13",
-"count": 1
-},
-{
-"text": "Immigration policy shift -> family reunification -> permanent resident transition",
-"first_seen": "2026-11-13",
-"last_seen": "2026-11-13",
 "count": 1
 }
 ]
