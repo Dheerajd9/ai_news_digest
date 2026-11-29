@@ -1,50 +1,50 @@
 [
  {
   "id": "ai-labor-displacement",
-  "conclusion": "Autonomous AI agents are driving a structural contraction in junior engineering hiring rather than a temporary cyclical freeze.",
+  "conclusion": "Autonomous AI agents are driving a structural contraction in entry-level tech hiring and corporate restructuring.",
   "confidence": "HIGH",
   "momentum": "ACCELERATING",
-  "supporting": "NASSCOM warned generative AI is automating entry-level software testing and coding, while custom exam cheating agents emerge.",
+  "supporting": "SAP announced 10,000 global job cuts for AI restructuring, while Nasscom noted IT firms are decoupling revenue from headcount.",
   "contradicting": "none yet",
-  "would_change_mind": "Widespread enterprise reports of AI agent code failure prompting renewed junior human hiring.",
+  "would_change_mind": "Widespread reports of AI software failures forcing firms to resume junior engineering hiring.",
   "status": "ACTIVE",
   "since": "2026-10-18",
-  "updated": "2026-11-22"
+  "updated": "2026-11-29"
  },
  {
   "id": "energy-driven-inflation-stickiness",
-  "conclusion": "Geopolitical chokepoint risks and refinery strikes will keep energy prices elevated, preventing rapid central bank rate cuts.",
+  "conclusion": "Geopolitical chokepoints and Middle East security escalation will sustain high energy risk premiums.",
   "confidence": "HIGH",
   "momentum": "STABLE",
-  "supporting": "Strait of Hormuz conflict and missile threats to Gulf infrastructure maintain risk premiums.",
-  "contradicting": "Brent crude eased to $89.95/bbl over the week.",
-  "would_change_mind": "De-escalation restoring normal Strait of Hormuz tanker transit and crude dropping sustainably below $80.",
+  "supporting": "Brent crude stayed near $90.84/bbl as Houthis launched ballistic missiles at Riyadh and Pakistan deployed troops.",
+  "contradicting": "Brent crude dipped 1.24% over the week.",
+  "would_change_mind": "Sustained de-escalation restoring normal Red Sea and Hormuz transit with oil below $80.",
   "status": "ACTIVE",
   "since": "2026-10-18",
-  "updated": "2026-11-22"
+  "updated": "2026-11-29"
  },
  {
   "id": "us-administrative-visa-squeeze",
-  "conclusion": "US immigration barriers will expand primarily through administrative friction and regulatory audits rather than new congressional statutes.",
+  "conclusion": "US immigration barriers are advancing primarily through corporate sponsorship cutbacks and administrative rules.",
   "confidence": "HIGH",
   "momentum": "ACCELERATING",
-  "supporting": "US Labor Department announced expanded H-1B compliance audits targeting wage and job duty reporting.",
+  "supporting": "IBM Consulting ended visa sponsorship for most US roles, and health authorities cut Medicare/Medicaid for 300,000 legal immigrants.",
   "contradicting": "none yet",
-  "would_change_mind": "USCIS introducing broad administrative relief or expanding work authorization flexibilities.",
+  "would_change_mind": "USCIS expanding administrative flexibilities or work authorization access.",
   "status": "ACTIVE",
   "since": "2026-10-18",
-  "updated": "2026-11-22"
+  "updated": "2026-11-29"
  },
  {
-  "id": "green-tech-supply-balkanization",
-  "conclusion": "Solar and clean energy manufacturing is splitting into competing regional blocs via export controls similar to semiconductors.",
-  "confidence": "MEDIUM",
-  "momentum": "GROWING",
-  "supporting": "India Cabinet cleared ₹2,814 crore critical mineral processing scheme for domestic refining.",
+  "id": "ai-energy-nuclear-shift",
+  "conclusion": "Surging AI compute energy demand is forcing governments to reactivate nuclear energy infrastructure despite prior green phaseouts.",
+  "confidence": "HIGH",
+  "momentum": "ACCELERATING",
+  "supporting": "Taiwan voters approved a referendum to scrap its nuclear-free homeland policy specifically to feed AI data centers and chip fabs.",
   "contradicting": "none yet",
-  "would_change_mind": "Bilateral agreements harmonizing clean energy supply chains between China and Western markets.",
+  "would_change_mind": "Major breakthroughs in grid-scale battery storage rendering baseload nuclear power unnecessary for data centers.",
   "status": "ACTIVE",
-  "since": "2026-10-18",
-  "updated": "2026-11-22"
+  "since": "2026-11-29",
+  "updated": "2026-11-29"
  }
 ]

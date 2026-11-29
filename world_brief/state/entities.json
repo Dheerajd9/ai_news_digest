@@ -81,7 +81,7 @@
 },
 "Saudi Arabia": {
 "first_seen": "2026-10-11",
-"count": 14,
+"count": 15,
 "stories": [
 "middle-east-escalation",
 "middle-east-oil",
@@ -141,7 +141,7 @@
 },
 "USCIS": {
 "first_seen": "2026-10-11",
-"count": 21,
+"count": 23,
 "stories": [
 "us-perm-h1b-freeze",
 "us-h1b-fee-lawsuit",
@@ -152,7 +152,7 @@
 "us-immigrant-medicare-cuts",
 "ibm-visa-sponsorship-end"
 ],
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-29"
 },
 "Amazon": {
 "first_seen": "2026-10-11",
@@ -245,7 +245,7 @@
 },
 "Anthropic": {
 "first_seen": "2026-10-12",
-"count": 37,
+"count": 38,
 "stories": [
 "meta-muse-wonder",
 "anthropic-ipo-prep",
@@ -328,7 +328,7 @@
 },
 "Government of India": {
 "first_seen": "2026-10-14",
-"count": 63,
+"count": 65,
 "stories": [
 "myanmar-rohingya-icj-ruling",
 "operation-monsoon-thunder",
@@ -382,7 +382,7 @@
 },
 "TSMC": {
 "first_seen": "2026-10-15",
-"count": 4,
+"count": 5,
 "stories": [
 "tsmc-q3-texas-fab",
 "taiwan-texas-chip-park",
@@ -409,7 +409,7 @@
 },
 "SEBI": {
 "first_seen": "2026-10-15",
-"count": 20,
+"count": 21,
 "stories": [
 "sebi-ltcg-tax-proposal",
 "razorpay-ipo-approval",
@@ -473,7 +473,7 @@
 },
 "Nasdaq": {
 "first_seen": "2026-10-17",
-"count": 30,
+"count": 31,
 "stories": [
 "oil-spike-market-drop",
 "anthropic-ipo-prep",
@@ -727,7 +727,7 @@
 },
 "S&P 500": {
 "first_seen": "2026-10-31",
-"count": 6,
+"count": 7,
 "stories": [
 "alphabet-intel-tech-selloff",
 "us-tech-market-correction"
@@ -953,7 +953,7 @@
 },
 "US Government": {
 "first_seen": "2026-11-15",
-"count": 17,
+"count": 19,
 "stories": [
 "us-china-ai-restrictions",
 "us-cyber-director-fired",
@@ -1203,7 +1203,7 @@
 },
 "Pakistan": {
 "first_seen": "2026-11-25",
-"count": 2,
+"count": 3,
 "stories": [
 "shenzhou-24-pak-astronaut",
 "pakistan-saudi-deployment"
@@ -1220,7 +1220,7 @@
 },
 "USTR": {
 "first_seen": "2026-11-26",
-"count": 4,
+"count": 5,
 "stories": [
 "us-section-301-tariffs",
 "india-us-trade-talks"
@@ -1278,19 +1278,19 @@
 },
 "IBM": {
 "first_seen": "2026-11-27",
-"count": 1,
+"count": 2,
 "stories": [
 "ibm-visa-sponsorship-end"
 ],
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-29"
 },
 "SAP": {
 "first_seen": "2026-11-27",
-"count": 1,
+"count": 2,
 "stories": [
 "sap-ai-layoffs-10000"
 ],
-"last_seen": "2026-11-27"
+"last_seen": "2026-11-29"
 },
 "Switzerland": {
 "first_seen": "2026-11-27",
@@ -1302,7 +1302,7 @@
 },
 "Taiwan": {
 "first_seen": "2026-11-29",
-"count": 1,
+"count": 2,
 "stories": [
 "taiwan-nuclear-revival"
 ],

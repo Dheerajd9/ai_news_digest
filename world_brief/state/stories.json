@@ -25,12 +25,8 @@
   ],
   "timeline": [
    {
-    "date": "2026-10-13..2026-10-25",
+    "date": "2026-10-13..2026-10-27",
     "event": "Jaishankar statement; Jaishankar statement on trade deal progress; First tranche finalised; legal drafting underway; First tranche finalised; legal text drafting initiated; Legal drafting underway after first tranche fin"
-   },
-   {
-    "date": "2026-10-27",
-    "event": "Trade pact enters final legal text fine-tuning stage"
    },
    {
     "date": "2026-11-01",
@@ -63,12 +59,16 @@
    {
     "date": "2026-11-29",
     "event": "Negotiations advance toward final legal text"
+   },
+   {
+    "date": "2026-11-29",
+    "event": "Negotiations advanced to final treaty text drafting"
    }
   ],
-  "title": "India-US Trade Deal Nears Completion Pending Final Framework",
+  "title": "India-US Trade Deal Nears Finalization Amid Tariff Threat",
   "status": "DEVELOPING",
   "stage": "NEGOTIATIONS",
-  "summary": "Bilateral trade talks are in their final stage as negotiators work to secure a 17% preferential rate ahead of proposed 25% Section 301 tariffs.",
+  "summary": "Bilateral trade negotiators are drafting legal treaty text to secure a 17% preferential rate ahead of proposed 25% Section 301 tariffs.",
   "open_questions": [
    "When will the formal treaty text be signed?"
   ],
@@ -505,6 +505,10 @@
    {
     "date": "2026-11-28",
     "text": "Upcoming economic data releases to dictate market direction next week"
+   },
+   {
+    "date": "2026-11-29",
+    "text": "Upcoming US employment data to dictate federal rate expectations"
    }
   ],
   "timeline": [
@@ -531,15 +535,17 @@
    {
     "date": "2026-11-29",
     "event": "Nasdaq jumps 2.31% on Black Friday recovery"
+   },
+   {
+    "date": "2026-11-29",
+    "event": "Nasdaq jumped 2.31% and Anthropic rallied 11% on Black Friday"
    }
   ],
   "title": "Wall Street Rebounds as Anthropic and Tech Stocks Rally",
   "status": "DEVELOPING",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "US markets closed sharply higher on Black Friday led by a 2.31% gain in Nasdaq as Anthropic surged 11% back above its IPO price.",
-  "open_questions": [
-   "Will tech buying sustain through upcoming US jobs and CPI data?"
-  ],
+  "summary": "US markets closed sharply higher led by a 2.31% gain in Nasdaq as Anthropic jumped 11% back above its $83 IPO price, easing post-debut correction fears.",
+  "open_questions": [],
   "last_seen": "2026-11-29"
  },
  "operation-monsoon-thunder": {
@@ -911,13 +917,13 @@
    }
   ],
   "title": "300,000 Legal US Immigrants Face Loss of Federal Health Coverage",
-  "status": "NEW",
+  "status": "DEVELOPING",
   "stage": "IMPLEMENTED",
-  "summary": "US health authorities issued termination notices to 300,000 legal immigrants, refugees, and humanitarian parolees revoking access to Medicare and Medicaid.",
+  "summary": "US health authorities distributed termination notices revoking Medicare and Medicaid access for 300,000 legal immigrants, refugees, and parolees.",
   "open_questions": [
    "Will federal courts issue an emergency stay halting benefit cutoffs?"
   ],
-  "last_seen": "2026-11-25"
+  "last_seen": "2026-11-29"
  },
  "india-stock-market-rally": {
   "first_seen": "2026-11-25",
@@ -1074,17 +1080,26 @@
    {
     "date": "2026-11-27",
     "text": "Review of visa sponsorship policies by competitor IT firms"
+   },
+   {
+    "date": "2026-11-29",
+    "text": "Review of visa sponsorship policies by rival IT consulting firms"
    }
   ],
-  "timeline": [],
-  "title": "IBM Ends U.S. Visa and Green Card Sponsorship for Consulting Roles",
-  "status": "NEW",
-  "stage": "IMPLEMENTED",
-  "summary": "IBM Consulting terminated U.S. visa and green card sponsorship for most roles, citing local workforce strategy.",
-  "open_questions": [
-   "Will other major IT consulting firms follow IBM's lead?"
+  "timeline": [
+   {
+    "date": "2026-11-29",
+    "event": "Policy implemented across US consulting divisions"
+   }
   ],
-  "last_seen": "2026-11-27"
+  "title": "IBM Ends US Visa and Green Card Sponsorship for Consulting Roles",
+  "status": "DEVELOPING",
+  "stage": "IMPLEMENTED",
+  "summary": "IBM Consulting terminated US visa and green card sponsorship for most consulting roles, prioritizing local hiring.",
+  "open_questions": [
+   "Will other IT consulting competitors follow IBM's lead?"
+  ],
+  "last_seen": "2026-11-29"
  },
  "sap-ai-layoffs-10000": {
   "first_seen": "2026-11-27",
@@ -1092,17 +1107,26 @@
    {
     "date": "2026-11-27",
     "text": "Finalization of role reassignments and severance packages over coming quarters"
+   },
+   {
+    "date": "2026-11-29",
+    "text": "Finalization of severance and role reassignments over coming quarters"
    }
   ],
-  "timeline": [],
+  "timeline": [
+   {
+    "date": "2026-11-29",
+    "event": "Formal announcement of 10,000 global role reductions"
+   }
+  ],
   "title": "SAP Plans 10,000 Global Job Cuts in AI Restructuring",
-  "status": "NEW",
+  "status": "DEVELOPING",
   "stage": "PROPOSED",
   "summary": "SAP announced plans to eliminate 10,000 positions globally to reallocate capital toward generative AI automation.",
   "open_questions": [
    "How many roles in India and Europe will be directly affected?"
   ],
-  "last_seen": "2026-11-27"
+  "last_seen": "2026-11-29"
  },
  "swiss-ai-cyberattacks": {
   "first_seen": "2026-11-27",
@@ -1152,6 +1176,10 @@
    {
     "date": "2026-11-28",
     "text": "SEBI consultation paper release on pre-IPO trading platform"
+   },
+   {
+    "date": "2026-11-29",
+    "text": "Release of SEBI formal consultation paper"
    }
   ],
   "timeline": [
@@ -1162,14 +1190,18 @@
    {
     "date": "2026-11-29",
     "event": "Consultation paper announced for pre-IPO platform"
+   },
+   {
+    "date": "2026-11-29",
+    "event": "SEBI Chairman confirmed consultation paper for pre-IPO trading platform"
    }
   ],
   "title": "SEBI Proposes Regulated Pre-IPO Trading Platform",
   "status": "NEW",
   "stage": "PROPOSED",
-  "summary": "SEBI announced plans to establish a dedicated, regulated exchange platform for trading pre-IPO shares to curb risks in the unregulated grey market.",
+  "summary": "SEBI announced plans to establish a dedicated, regulated exchange platform for pre-IPO share trading after banning informal Grey Market Premium metrics.",
   "open_questions": [
-   "What specific eligibility and liquidity criteria will SEBI mandate for pre-IPO share trading?"
+   "What specific eligibility criteria will SEBI mandate for pre-IPO share trading?"
   ],
   "last_seen": "2026-11-29"
  },
@@ -1185,12 +1217,16 @@
    {
     "date": "2026-11-29",
     "event": "Nuclear-free policy scrapped via referendum"
+   },
+   {
+    "date": "2026-11-29",
+    "event": "Scrapped nuclear-free homeland policy via national referendum"
    }
   ],
   "title": "Taiwan Voters Back Nuclear Revival in Referendum",
-  "status": "NEW",
+  "status": "DEVELOPING",
   "stage": "APPROVED/PASSED",
-  "summary": "Voters in Taiwan overwhelmingly approved a referendum to scrap the 'nuclear-free homeland' policy, allowing idled nuclear plants to resume operations to feed AI data center demand.",
+  "summary": "Voters in Taiwan overwhelmingly approved a referendum to scrap the 'nuclear-free homeland' policy to power AI data centers and TSMC foundries.",
   "open_questions": [
    "What is the timeline for restarting closed nuclear reactors?"
   ],
@@ -1208,14 +1244,18 @@
    {
     "date": "2026-11-29",
     "event": "Troops dispatched under bilateral security agreement"
+   },
+   {
+    "date": "2026-11-29",
+    "event": "Military deployment operationalized under bilateral security agreement"
    }
   ],
   "title": "Pakistan Deploys Military Troops to Saudi Arabia",
-  "status": "NEW",
+  "status": "DEVELOPING",
   "stage": "IMPLEMENTED",
-  "summary": "Pakistan announced the deployment of military troops to Saudi Arabia to bolster defense capabilities against intensifying Houthi missile and drone attacks.",
+  "summary": "Pakistan announced the deployment of combat military troops to Saudi Arabia to bolster air defenses against intensifying Houthi missile strikes.",
   "open_questions": [
-   "What specific combat support roles will the deployed troops undertake?"
+   "What specific combat support roles will deployed troops undertake?"
   ],
   "last_seen": "2026-11-29"
  },
