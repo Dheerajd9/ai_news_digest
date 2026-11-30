@@ -42,18 +42,18 @@
 },
 "Nvidia": {
 "first_seen": "2026-10-11",
-"count": 26,
+"count": 27,
 "stories": [
-"spacex-apollo-ai-compute",
 "openai-google-tpu-deal",
 "nvidia-huang-probe",
 "anthropic-ipo-prep",
 "nvidia-earnings-volatility",
 "us-tech-market-correction",
 "nvidia-huang-return",
-"nvidia-southeast-asia-halt"
+"nvidia-southeast-asia-halt",
+"nvidia-congressional-hearing"
 ],
-"last_seen": "2026-11-28"
+"last_seen": "2026-11-30"
 },
 "US Department of Justice": {
 "first_seen": "2026-10-11",
@@ -166,17 +166,18 @@
 },
 "RBI": {
 "first_seen": "2026-10-12",
-"count": 15,
+"count": 17,
 "stories": [
-"india-cpi-inflation",
 "rbi-rupee-defense",
 "yes-bank-at1-verdict",
 "india-cpi-inflation-oct-2026",
 "india-rupee-strength",
 "india-stock-market-rally",
-"sebi-pre-ipo-exchange"
+"sebi-pre-ipo-exchange",
+"india-gdp-q2-growth",
+"india-rupee-monthly-gain"
 ],
-"last_seen": "2026-11-28"
+"last_seen": "2026-11-30"
 },
 "Indian Rupee": {
 "first_seen": "2026-10-12",
@@ -328,18 +329,18 @@
 },
 "Government of India": {
 "first_seen": "2026-10-14",
-"count": 65,
+"count": 67,
 "stories": [
-"myanmar-rohingya-icj-ruling",
 "operation-monsoon-thunder",
 "nikhil-gupta-sentencing",
 "india-oil-import-surge",
 "india-nepal-aid",
 "us-section-301-tariffs",
 "india-us-trade-talks",
-"sebi-pre-ipo-exchange"
+"sebi-pre-ipo-exchange",
+"india-gdp-q2-growth"
 ],
-"last_seen": "2026-11-29"
+"last_seen": "2026-11-30"
 },
 "S. Jaishankar": {
 "first_seen": "2026-10-14",
@@ -867,14 +868,6 @@
 ],
 "last_seen": "2026-11-29"
 },
-"Isaac Herzog": {
-"first_seen": "2026-11-08",
-"count": 1,
-"stories": [
-"israel-coalition-eisenkot"
-],
-"last_seen": "2026-11-08"
-},
 "Jensen Huang": {
 "first_seen": "2026-11-08",
 "count": 12,
@@ -953,18 +946,18 @@
 },
 "US Government": {
 "first_seen": "2026-11-15",
-"count": 19,
+"count": 20,
 "stories": [
-"us-china-ai-restrictions",
 "us-cyber-director-fired",
 "trump-data-center-tax-proposal",
 "nikhil-gupta-sentencing",
 "us-section-301-tariffs",
 "us-immigrant-medicare-cuts",
 "india-us-trade-talks",
-"starlink-middle-east-conflict"
+"starlink-middle-east-conflict",
+"nvidia-congressional-hearing"
 ],
-"last_seen": "2026-11-29"
+"last_seen": "2026-11-30"
 },
 "NATO": {
 "first_seen": "2026-11-15",
@@ -1220,12 +1213,12 @@
 },
 "USTR": {
 "first_seen": "2026-11-26",
-"count": 5,
+"count": 6,
 "stories": [
 "us-section-301-tariffs",
 "india-us-trade-talks"
 ],
-"last_seen": "2026-11-29"
+"last_seen": "2026-11-30"
 },
 "Supermicro": {
 "first_seen": "2026-11-26",
@@ -1315,9 +1308,47 @@
 "israel-unity-government-talks"
 ],
 "last_seen": "2026-11-29"
+},
+"Japan": {
+"first_seen": "2026-11-30",
+"count": 1,
+"stories": [
+"japan-nuclear-fusion-alliance"
+],
+"last_seen": "2026-11-30"
 }
 },
 "connections": [
+{
+"text": "Strong GDP growth -> higher credit demand -> potential RBI rate hike",
+"first_seen": "2026-11-30",
+"last_seen": "2026-11-30",
+"count": 1
+},
+{
+"text": "Congressional scrutiny -> export controls -> AI stock sentiment",
+"first_seen": "2026-11-30",
+"last_seen": "2026-11-30",
+"count": 1
+},
+{
+"text": "FII inflows -> rupee appreciation -> lower import costs",
+"first_seen": "2026-11-30",
+"last_seen": "2026-11-30",
+"count": 1
+},
+{
+"text": "Trade negotiations -> preferential tariff rate -> export protection",
+"first_seen": "2026-11-30",
+"last_seen": "2026-11-30",
+"count": 1
+},
+{
+"text": "AI power demand -> energy deficit -> nuclear fusion revival",
+"first_seen": "2026-11-30",
+"last_seen": "2026-11-30",
+"count": 1
+},
 {
 "text": "US tariffs -> trade negotiations -> preferential export rates",
 "first_seen": "2026-11-27",
@@ -1647,36 +1678,6 @@
 "first_seen": "2026-11-15",
 "last_seen": "2026-11-15",
 "count": 2
-},
-{
-"text": "Geopolitical peace talks -> NATO expansion -> European security realignment",
-"first_seen": "2026-11-15",
-"last_seen": "2026-11-15",
-"count": 2
-},
-{
-"text": "AI agents -> secure tokenized payments -> autonomous e-commerce",
-"first_seen": "2026-11-15",
-"last_seen": "2026-11-15",
-"count": 2
-},
-{
-"text": "Tech market rout -> AI IPO valuation pressure -> listing timing uncertainty",
-"first_seen": "2026-11-06",
-"last_seen": "2026-11-15",
-"count": 6
-},
-{
-"text": "US election outcome -> nuclear non-proliferation talks -> global geopolitical balance",
-"first_seen": "2026-11-14",
-"last_seen": "2026-11-15",
-"count": 2
-},
-{
-"text": "US-China chip curbs -> export leakage scrutiny -> executive resignation",
-"first_seen": "2026-11-15",
-"last_seen": "2026-11-15",
-"count": 1
 }
 ]
 }

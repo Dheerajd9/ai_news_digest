@@ -3,10 +3,6 @@
   "first_seen": "2026-10-13",
   "expectations": [
    {
-    "date": "2026-10-18",
-    "text": "Official signing and release of legal text within weeks"
-   },
-   {
     "date": "2026-10-21",
     "text": "Formal bilateral treaty signing within coming weeks"
    },
@@ -21,16 +17,16 @@
    {
     "date": "2026-11-27",
     "text": "Legal treaty text drafting and official signing ceremony"
+   },
+   {
+    "date": "2026-11-30",
+    "text": "Formal trade agreement execution"
    }
   ],
   "timeline": [
    {
-    "date": "2026-10-13..2026-10-27",
+    "date": "2026-10-13..2026-11-01",
     "event": "Jaishankar statement; Jaishankar statement on trade deal progress; First tranche finalised; legal drafting underway; First tranche finalised; legal text drafting initiated; Legal drafting underway after first tranche fin"
-   },
-   {
-    "date": "2026-11-01",
-    "event": "Legal teams fine-tuning 99% complete agreement text"
    },
    {
     "date": "2026-11-13",
@@ -63,16 +59,20 @@
    {
     "date": "2026-11-29",
     "event": "Negotiations advanced to final treaty text drafting"
+   },
+   {
+    "date": "2026-11-30",
+    "event": "US trade delegation visit to New Delhi"
    }
   ],
   "title": "India-US Trade Deal Nears Finalization Amid Tariff Threat",
   "status": "DEVELOPING",
   "stage": "NEGOTIATIONS",
-  "summary": "Bilateral trade negotiators are drafting legal treaty text to secure a 17% preferential rate ahead of proposed 25% Section 301 tariffs.",
+  "summary": "US trade delegations met in New Delhi to finalize bilateral treaty text and secure a 17% preferential tariff rate ahead of Section 301 deadlines.",
   "open_questions": [
-   "When will the formal treaty text be signed?"
+   "When will the formal trade treaty text be signed?"
   ],
-  "last_seen": "2026-11-29"
+  "last_seen": "2026-11-30"
  },
  "anthropic-ipo-prep": {
   "first_seen": "2026-10-15",
@@ -260,37 +260,6 @@
   ],
   "last_seen": "2026-11-19"
  },
- "us-ukraine-donbas-nato-proposal": {
-  "first_seen": "2026-11-14",
-  "expectations": [
-   {
-    "date": "2026-11-14",
-    "text": "European five-nation diplomatic team joining talks in Abu Dhabi"
-   },
-   {
-    "date": "2026-11-15",
-    "text": "Diplomatic consultations ahead of multilateral talks"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-14",
-    "event": "Zelensky confirmed US proposal during Abu Dhabi talks"
-   },
-   {
-    "date": "2026-11-15",
-    "event": "Russia rejected proposal demanding NATO pull back to 1997 positions"
-   }
-  ],
-  "title": "US Floats NATO Membership for Donbas Withdrawal in Ukraine Talks",
-  "status": "DEVELOPING",
-  "stage": "NEGOTIATIONS",
-  "summary": "President Zelensky confirmed US negotiators floated a plan for Ukraine to cede Donbas for NATO membership, while Russia demands NATO retrenchment.",
-  "open_questions": [
-   "Will NATO members unanimously support Ukrainian membership if Donbas is ceded?"
-  ],
-  "last_seen": "2026-11-15"
- },
  "spacex-starship-upper-catch": {
   "first_seen": "2026-11-15",
   "expectations": [
@@ -313,29 +282,6 @@
    "How quickly can SpaceX inspect and re-fly the captured upper stage?"
   ],
   "last_seen": "2026-11-16"
- },
- "openai-chatgpt-wallet": {
-  "first_seen": "2026-11-15",
-  "expectations": [
-   {
-    "date": "2026-11-15",
-    "text": "Widespread commercial adoption across autonomous e-commerce tools"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-15",
-    "event": "ChatGPT Wallet launched with single-use tokenized cards"
-   }
-  ],
-  "title": "OpenAI Launches ChatGPT Wallet to Let AI Agents Shop for Users",
-  "status": "NEW",
-  "stage": "IMPLEMENTED",
-  "summary": "OpenAI introduced ChatGPT Wallet, enabling autonomous AI agents to make checkouts using single-use tokenized cards without sharing credit card numbers.",
-  "open_questions": [
-   "Which financial networks will integrate native support for ChatGPT Wallet?"
-  ],
-  "last_seen": "2026-11-15"
  },
  "nvidia-earnings-volatility": {
   "first_seen": "2026-11-17",
@@ -1304,5 +1250,97 @@
    "How will SpaceX modify terminal geofencing and security protocols?"
   ],
   "last_seen": "2026-11-29"
+ },
+ "india-gdp-q2-growth": {
+  "first_seen": "2026-11-30",
+  "expectations": [
+   {
+    "date": "2026-11-30",
+    "text": "RBI monetary policy rate hike evaluation"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-11-30",
+    "event": "7.9% Q2 GDP growth print released"
+   }
+  ],
+  "title": "India Q2 GDP Surges 7.9% on Strong Manufacturing",
+  "status": "MAJOR CHANGE",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "India's real GDP grew 7.9% in Q2 FY27, beating estimates, supported by 14.3% manufacturing growth and robust services.",
+  "open_questions": [
+   "Will the RBI raise repo rates in response to robust economic growth?"
+  ],
+  "last_seen": "2026-11-30"
+ },
+ "nvidia-congressional-hearing": {
+  "first_seen": "2026-11-30",
+  "expectations": [
+   {
+    "date": "2026-11-30",
+    "text": "Congressional testimony outcomes"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-11-30",
+    "event": "Congressional hearing schedule confirmed"
+   }
+  ],
+  "title": "Nvidia CEO Jensen Huang to Face Congress Over China Chips",
+  "status": "DEVELOPING",
+  "stage": "NEGOTIATIONS",
+  "summary": "Reinstated Nvidia CEO Jensen Huang faces closed-door House interviews and public Senate testimony regarding restricted chip access in China.",
+  "open_questions": [
+   "Will Congress enact stricter export controls or penalties on tech executives?"
+  ],
+  "last_seen": "2026-11-30"
+ },
+ "india-rupee-monthly-gain": {
+  "first_seen": "2026-11-30",
+  "expectations": [
+   {
+    "date": "2026-11-30",
+    "text": "Rupee stability amid foreign capital movements"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-11-30",
+    "event": "Monthly close at 92.35 per US dollar"
+   }
+  ],
+  "title": "Indian Rupee Logs Best Month in Eight Years",
+  "status": "MAJOR CHANGE",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "The Indian rupee closed at 92.35 per dollar, achieving its best monthly gain in eight years backed by $16 billion in FII inflows.",
+  "open_questions": [
+   "Will foreign portfolio inflows sustain through December?"
+  ],
+  "last_seen": "2026-11-30"
+ },
+ "japan-nuclear-fusion-alliance": {
+  "first_seen": "2026-11-30",
+  "expectations": [
+   {
+    "date": "2026-11-30",
+    "text": "Commercial fusion reactor development by 2030s"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-11-30",
+    "event": "57-firm alliance formation announced"
+   }
+  ],
+  "title": "Japan Forms 57-Company Alliance for Commercial Fusion Reactor",
+  "status": "NEW",
+  "stage": "FORMALLY ANNOUNCED",
+  "summary": "Japan brought together 57 companies to form an industrial alliance aimed at building a commercial nuclear fusion reactor by the 2030s.",
+  "open_questions": [
+   "What is the specific roadmap for prototype magnetic confinement?"
+  ],
+  "last_seen": "2026-11-30"
  }
 }
