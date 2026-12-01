@@ -72,7 +72,7 @@
   "open_questions": [
    "When will the formal trade treaty text be signed?"
   ],
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  "anthropic-ipo-prep": {
   "first_seen": "2026-10-15",
@@ -149,74 +149,6 @@
   ],
   "last_seen": "2026-11-22"
  },
- "nvidia-huang-probe": {
-  "first_seen": "2026-11-08",
-  "expectations": [
-   {
-    "date": "2026-11-11",
-    "text": "Independent legal report and congressional supply chain reviews"
-   },
-   {
-    "date": "2026-11-12",
-    "text": "Board evaluation report and potential corporate leadership announcement"
-   },
-   {
-    "date": "2026-11-13",
-    "text": "Congressional hearings with Nvidia leadership and Commerce Secretary Howard Lutnick"
-   },
-   {
-    "date": "2026-11-14",
-    "text": "Nvidia board candidate evaluation and permanent CEO selection"
-   },
-   {
-    "date": "2026-11-15",
-    "text": "Nvidia board evaluation report and permanent CEO selection"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-08",
-    "event": "Congressional probe announced"
-   },
-   {
-    "date": "2026-11-09",
-    "event": "Nvidia board investigation publicly confirmed"
-   },
-   {
-    "date": "2026-11-11",
-    "event": "Law firm Wachtell Lipton hired by board"
-   },
-   {
-    "date": "2026-11-12",
-    "event": "Board retained outside law firms and discussed replacement candidates"
-   },
-   {
-    "date": "2026-11-13",
-    "event": "Jensen Huang resigned and CFO Colette Kress appointed interim CEO"
-   },
-   {
-    "date": "2026-11-14",
-    "event": "Arm CEO Rene Haas approached by Nvidia board"
-   },
-   {
-    "date": "2026-11-15",
-    "event": "US officials warned semiconductor firms face legal liability for export bypasses"
-   },
-   {
-    "date": "2026-11-16",
-    "event": "US Treasury demands formal answers regarding chip bypasses"
-   }
-  ],
-  "title": "Nvidia Scrutiny Expands as US Lawmakers Target Chip Export Rules",
-  "status": "DEVELOPING",
-  "stage": "DEVELOPING",
-  "summary": "Following Jensen Huang's resignation, US Treasury and Congress pressed Nvidia over shell company export bypasses while allies petitioned for his return.",
-  "open_questions": [
-   "Will US Congress pass new chip export restrictions?",
-   "Who will Nvidia select as permanent CEO?"
-  ],
-  "last_seen": "2026-11-16"
- },
  "trilateral-us-china-russia-summit": {
   "first_seen": "2026-11-14",
   "expectations": [
@@ -259,29 +191,6 @@
    "Will the three leaders establish a formal framework for arms control or trade?"
   ],
   "last_seen": "2026-11-19"
- },
- "spacex-starship-upper-catch": {
-  "first_seen": "2026-11-15",
-  "expectations": [
-   {
-    "date": "2026-11-15",
-    "text": "Inspection and re-flight timeline testing in Texas"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-15",
-    "event": "First successful launch pad capture of Starship upper stage"
-   }
-  ],
-  "title": "SpaceX Catches Starship Upper Stage in Historic World First",
-  "status": "MAJOR CHANGE",
-  "stage": "OPERATIONAL",
-  "summary": "SpaceX successfully caught its Starship upper stage rocket using launch tower chopstick arms at Starbase, Texas, during Flight 15.",
-  "open_questions": [
-   "How quickly can SpaceX inspect and re-fly the captured upper stage?"
-  ],
-  "last_seen": "2026-11-16"
  },
  "nvidia-earnings-volatility": {
   "first_seen": "2026-11-17",
@@ -1288,14 +1197,14 @@
     "event": "Congressional hearing schedule confirmed"
    }
   ],
-  "title": "Nvidia CEO Jensen Huang to Face Congress Over China Chips",
+  "title": "Nvidia CEO Jensen Huang Faces Congress Over China Chips",
   "status": "DEVELOPING",
   "stage": "NEGOTIATIONS",
-  "summary": "Reinstated Nvidia CEO Jensen Huang faces closed-door House interviews and public Senate testimony regarding restricted chip access in China.",
+  "summary": "Nvidia CEO Jensen Huang faced closed-door House interviews and public testimony on export control compliance and $13B in chip deals involving Chinese entities.",
   "open_questions": [
-   "Will Congress enact stricter export controls or penalties on tech executives?"
+   "Will Congress enact new statutory export control penalties on tech executives?"
   ],
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  "india-rupee-monthly-gain": {
   "first_seen": "2026-11-30",
@@ -1342,5 +1251,83 @@
    "What is the specific roadmap for prototype magnetic confinement?"
   ],
   "last_seen": "2026-11-30"
+ },
+ "anthropic-crypto-flaw": {
+  "first_seen": "2026-12-01",
+  "expectations": [],
+  "timeline": [],
+  "title": "Anthropic AI Finds Encryption Vulnerability and Pauses Releases",
+  "status": "NEW",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "Anthropic discovered a theoretical math flaw in post-quantum encryption standards using Claude AI and paused next-gen model releases for 6 weeks.",
+  "open_questions": [
+   "Will other AI labs pause model releases to conduct cybersecurity audits?"
+  ],
+  "last_seen": "2026-12-01"
+ },
+ "kim-china-state-visit": {
+  "first_seen": "2026-12-01",
+  "expectations": [],
+  "timeline": [],
+  "title": "North Korea's Kim Jong Un Arrives in Beijing for State Visit",
+  "status": "NEW",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "Kim Jong Un arrived in Beijing via armored train for a formal state visit with Xi Jinping to bolster economic and diplomatic ties.",
+  "open_questions": [
+   "What specific bilateral trade or defense agreements will be signed?"
+  ],
+  "last_seen": "2026-12-01"
+ },
+ "rbi-refiner-dollar-window": {
+  "first_seen": "2026-12-01",
+  "expectations": [],
+  "timeline": [],
+  "title": "RBI Modifies Emergency Dollar Support for State Oil Refiners",
+  "status": "NEW",
+  "stage": "IMPLEMENTED",
+  "summary": "The RBI directed state oil refiners to buy 50% of their dollar needs from open markets as $16B in FII inflows strengthened foreign exchange reserves.",
+  "open_questions": [
+   "Will full market dollar sourcing be restored by Q4?"
+  ],
+  "last_seen": "2026-12-01"
+ },
+ "tata-sons-ipo-plan": {
+  "first_seen": "2026-12-01",
+  "expectations": [],
+  "timeline": [],
+  "title": "Tata Sons Board Clears IPO Listing Plan",
+  "status": "NEW",
+  "stage": "APPROVED/PASSED",
+  "summary": "The Tata Sons board approved an IPO listing plan to comply with RBI upper-layer Core Investment Company regulations and approved ₹11,500 cr for Air India.",
+  "open_questions": [
+   "When will Tata Sons submit its official RHP to SEBI?"
+  ],
+  "last_seen": "2026-12-01"
+ },
+ "australia-student-visa-hike": {
+  "first_seen": "2026-12-01",
+  "expectations": [],
+  "timeline": [],
+  "title": "Australia Increases Onshore Student Visa Fee to A$4,000",
+  "status": "NEW",
+  "stage": "IMPLEMENTED",
+  "summary": "Australia introduced an AUD $1,500 onshore surcharge, raising total student visa fees to A$4,000 to curb net overseas migration.",
+  "open_questions": [
+   "How significantly will onshore student visa extensions fall?"
+  ],
+  "last_seen": "2026-12-01"
+ },
+ "canada-ai-cyberattack": {
+  "first_seen": "2026-12-01",
+  "expectations": [],
+  "timeline": [],
+  "title": "Canada Detects Suspected AI-Assisted Cyber Intrusion",
+  "status": "NEW",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "Canada's Office of the Chief Information Officer detected AI-assisted cyber intrusion tools on federal networks, warning of service downtime.",
+  "open_questions": [
+   "Which specific government departments were targeted?"
+  ],
+  "last_seen": "2026-12-01"
  }
 }
