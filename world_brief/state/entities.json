@@ -42,7 +42,7 @@
 },
 "Nvidia": {
 "first_seen": "2026-10-11",
-"count": 27,
+"count": 28,
 "stories": [
 "openai-google-tpu-deal",
 "nvidia-huang-probe",
@@ -53,7 +53,7 @@
 "nvidia-southeast-asia-halt",
 "nvidia-congressional-hearing"
 ],
-"last_seen": "2026-11-30"
+"last_seen": "2026-12-02"
 },
 "US Department of Justice": {
 "first_seen": "2026-10-11",
@@ -246,18 +246,18 @@
 },
 "Anthropic": {
 "first_seen": "2026-10-12",
-"count": 38,
+"count": 39,
 "stories": [
-"meta-muse-wonder",
 "anthropic-ipo-prep",
 "anthropic-junior-hiring-shift",
 "openai-agents-airgap",
 "anthropic-power-generators",
 "us-tech-market-correction",
 "anthropic-ipo-volatility",
-"anthropic-ipo-slump"
+"anthropic-ipo-slump",
+"anthropic-crypto-flaw"
 ],
-"last_seen": "2026-11-29"
+"last_seen": "2026-12-02"
 },
 "Supreme Court of India": {
 "first_seen": "2026-10-12",
@@ -329,18 +329,18 @@
 },
 "Government of India": {
 "first_seen": "2026-10-14",
-"count": 67,
+"count": 69,
 "stories": [
-"operation-monsoon-thunder",
 "nikhil-gupta-sentencing",
 "india-oil-import-surge",
 "india-nepal-aid",
 "us-section-301-tariffs",
 "india-us-trade-talks",
 "sebi-pre-ipo-exchange",
-"india-gdp-q2-growth"
+"india-gdp-q2-growth",
+"india-delimitation-bill"
 ],
-"last_seen": "2026-11-30"
+"last_seen": "2026-12-02"
 },
 "S. Jaishankar": {
 "first_seen": "2026-10-14",
@@ -922,7 +922,7 @@
 },
 "US Government": {
 "first_seen": "2026-11-15",
-"count": 20,
+"count": 21,
 "stories": [
 "us-cyber-director-fired",
 "trump-data-center-tax-proposal",
@@ -933,7 +933,7 @@
 "starlink-middle-east-conflict",
 "nvidia-congressional-hearing"
 ],
-"last_seen": "2026-11-30"
+"last_seen": "2026-12-02"
 },
 "NATO": {
 "first_seen": "2026-11-15",
@@ -1189,12 +1189,12 @@
 },
 "USTR": {
 "first_seen": "2026-11-26",
-"count": 6,
+"count": 7,
 "stories": [
 "us-section-301-tariffs",
 "india-us-trade-talks"
 ],
-"last_seen": "2026-11-30"
+"last_seen": "2026-12-02"
 },
 "Supermicro": {
 "first_seen": "2026-11-26",
@@ -1292,9 +1292,55 @@
 "japan-nuclear-fusion-alliance"
 ],
 "last_seen": "2026-11-30"
+},
+"Berkshire Hathaway": {
+"first_seen": "2026-12-02",
+"count": 1,
+"stories": [
+"warren-buffett-passing"
+],
+"last_seen": "2026-12-02"
+},
+"US Supreme Court": {
+"first_seen": "2026-12-02",
+"count": 1,
+"stories": [
+"us-supreme-court-ar15"
+],
+"last_seen": "2026-12-02"
 }
 },
 "connections": [
+{
+"text": "Congressional scrutiny -> export controls -> AI stock sentiment",
+"first_seen": "2026-11-30",
+"last_seen": "2026-12-02",
+"count": 2
+},
+{
+"text": "Trade negotiations -> preferential tariff rate -> export protection",
+"first_seen": "2026-11-30",
+"last_seen": "2026-12-02",
+"count": 2
+},
+{
+"text": "Delimitation -> parliamentary expansion -> regional political balance",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"count": 1
+},
+{
+"text": "Warren Buffett passing -> value investing legacy -> institutional market sentiment",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"count": 1
+},
+{
+"text": "Supreme Court ruling -> state gun control laws -> Second Amendment jurisprudence",
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"count": 1
+},
 {
 "text": "Strong GDP growth -> higher credit demand -> potential RBI rate hike",
 "first_seen": "2026-11-30",
@@ -1302,19 +1348,7 @@
 "count": 1
 },
 {
-"text": "Congressional scrutiny -> export controls -> AI stock sentiment",
-"first_seen": "2026-11-30",
-"last_seen": "2026-11-30",
-"count": 1
-},
-{
 "text": "FII inflows -> rupee appreciation -> lower import costs",
-"first_seen": "2026-11-30",
-"last_seen": "2026-11-30",
-"count": 1
-},
-{
-"text": "Trade negotiations -> preferential tariff rate -> export protection",
 "first_seen": "2026-11-30",
 "last_seen": "2026-11-30",
 "count": 1
@@ -1636,24 +1670,6 @@
 "first_seen": "2026-11-16",
 "last_seen": "2026-11-16",
 "count": 1
-},
-{
-"text": "Geopolitical peace talks -> nuclear non-proliferation -> global security balance",
-"first_seen": "2026-11-16",
-"last_seen": "2026-11-16",
-"count": 1
-},
-{
-"text": "US-China chip curbs -> export leakage scrutiny -> semiconductor stock volatility",
-"first_seen": "2026-11-08",
-"last_seen": "2026-11-15",
-"count": 2
-},
-{
-"text": "Reusable rocketry -> space travel cost reduction -> commercial space expansion",
-"first_seen": "2026-11-15",
-"last_seen": "2026-11-15",
-"count": 2
 }
 ]
 }
