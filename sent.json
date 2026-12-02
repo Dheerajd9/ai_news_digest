@@ -1,31 +1,6 @@
 {
  "sent": [
   {
-   "link": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
-   "title": "AI agents now control part of Deepmind's compute for Gemini experiments, but recursive self-improvement remains distant",
-   "at": "2026-11-26T13:12:29+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look-at-their-data/",
-   "title": "OpenAI wants companies to trust it with sensitive work by promising not to look at their data",
-   "at": "2026-11-26T13:12:29+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/anthropic-study-shows-the-hardest-part-of-adopting-ai-at-work-has-little-to-do-with-learning-the-tools/",
-   "title": "Anthropic study shows the hardest part of adopting AI at work has little to do with learning the tools",
-   "at": "2026-11-26T13:12:29+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks/",
-   "title": "Microsoft details how state-backed hackers use the ARTEX AI framework to automate cyberattacks",
-   "at": "2026-11-26T13:12:29+00:00"
-  },
-  {
-   "link": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-   "title": "FCC signs off on SpaceX\u2019s plan to put up to 1 million data center satellites into space",
-   "at": "2026-11-26T13:12:29+00:00"
-  },
-  {
    "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
    "at": "2026-11-27T13:12:43+00:00"
@@ -149,6 +124,31 @@
    "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
    "title": "Apple\u2019s improving Siri AI responses through licensing deals with several news publishers",
    "at": "2026-12-01T13:12:12+00:00"
+  },
+  {
+   "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "at": "2026-12-02T13:12:01+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+   "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+   "at": "2026-12-02T13:12:01+00:00"
+  },
+  {
+   "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+   "at": "2026-12-02T13:12:01+00:00"
+  },
+  {
+   "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "at": "2026-12-02T13:12:01+00:00"
+  },
+  {
+   "link": "https://openai.com/index/openai-aws-reinvent-2026",
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "at": "2026-12-02T13:12:01+00:00"
   }
  ]
 }
