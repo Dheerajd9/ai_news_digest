@@ -65,14 +65,14 @@
     "event": "Conclusion of three-day New Delhi trade talks"
    }
   ],
-  "title": "India and US Wrap Up Trade Talks Amid 17% Tariff Deadline",
+  "title": "India and US Wrap Up Trade Talks in New Delhi",
   "status": "DEVELOPING",
   "stage": "NEGOTIATIONS",
-  "summary": "US and Indian trade delegations concluded three days of talks in New Delhi to finalize bilateral trade treaty text and secure a 17% preferential tariff rate ahead of USTR Section 301 deadlines.",
+  "summary": "US and Indian trade delegations concluded three days of talks in New Delhi to advance bilateral trade treaty text and secure preferential tariff rates.",
   "open_questions": [
    "When will the formal trade treaty text be signed and published?"
   ],
-  "last_seen": "2026-12-02"
+  "last_seen": "2026-12-03"
  },
  "anthropic-ipo-prep": {
   "first_seen": "2026-10-15",
@@ -191,34 +191,6 @@
    "Will the three leaders establish a formal framework for arms control or trade?"
   ],
   "last_seen": "2026-11-19"
- },
- "nvidia-earnings-volatility": {
-  "first_seen": "2026-11-17",
-  "expectations": [
-   {
-    "date": "2026-11-18",
-    "text": "Permanent CEO appointment search ongoing"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-17",
-    "event": "Earnings call impending"
-   },
-   {
-    "date": "2026-11-18",
-    "event": "Q3 earnings released and board rejection of Huang confirmed"
-   }
-  ],
-  "title": "Nvidia Q3 Results Ease AI Fears as Board Rejects Jensen Huang Return",
-  "status": "DEVELOPING",
-  "stage": "ANNOUNCED",
-  "summary": "Nvidia reported strong Q3 earnings under interim CEO Colette Kress, while the board reaffirmed it will not reinstate Jensen Huang.",
-  "open_questions": [
-   "Who will be appointed as permanent CEO?",
-   "How will export controls impact future guidance?"
-  ],
-  "last_seen": "2026-11-18"
  },
  "cyclone-akvan-india": {
   "first_seen": "2026-11-17",
@@ -1185,16 +1157,20 @@
    {
     "date": "2026-12-02",
     "event": "Jensen Huang completes 12-hour Capitol Hill grilling"
+   },
+   {
+    "date": "2026-12-03",
+    "event": "Senate Banking Committee testimony"
    }
   ],
-  "title": "Nvidia CEO Jensen Huang Faces Congress Over China Chip Diversion",
+  "title": "Nvidia CEO Jensen Huang Faces Senate Banking Committee",
   "status": "DEVELOPING",
   "stage": "NEGOTIATIONS",
-  "summary": "Nvidia CEO Jensen Huang faced a 12-hour closed-door House grilling and public testimony over export control compliance and $13 billion in AI chips diverted to China, drawing bipartisan accusations of willful blindness.",
+  "summary": "Nvidia CEO Jensen Huang testified before the Senate Banking Committee following a 12-hour closed House grilling regarding export controls and chips diverted to China.",
   "open_questions": [
    "Will Congress enact new statutory export control penalties on tech executives?"
   ],
-  "last_seen": "2026-12-02"
+  "last_seen": "2026-12-03"
  },
  "india-rupee-monthly-gain": {
   "first_seen": "2026-11-30",
@@ -1254,16 +1230,20 @@
    {
     "date": "2026-12-02",
     "event": "Six-week model release pause for cybersecurity audits"
+   },
+   {
+    "date": "2026-12-03",
+    "event": "Joint tech sector encryption warning"
    }
   ],
-  "title": "Anthropic AI Finds Encryption Vulnerability and Pauses Releases",
+  "title": "Tech Giants Warn of Post-Quantum Encryption Vulnerabilities",
   "status": "DEVELOPING",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Anthropic discovered a theoretical math flaw in post-quantum encryption standards using Claude AI and paused next-gen model releases for six weeks.",
+  "summary": "Major tech companies and US agencies issued an urgent joint warning urging an immediate transition to post-quantum encryption standards.",
   "open_questions": [
    "Will other AI labs pause model releases to conduct cybersecurity audits?"
   ],
-  "last_seen": "2026-12-02"
+  "last_seen": "2026-12-03"
  },
  "kim-china-state-visit": {
   "first_seen": "2026-12-01",
@@ -1336,22 +1316,30 @@
    {
     "date": "2026-12-02",
     "text": "Rajya Sabha debate and voting"
+   },
+   {
+    "date": "2026-12-03",
+    "text": "State-level boundary implementation"
    }
   ],
   "timeline": [
    {
     "date": "2026-12-02",
     "event": "Lok Sabha passage of Delimitation Bill"
+   },
+   {
+    "date": "2026-12-03",
+    "event": "Parliamentary passage of Delimitation and Quota Bills"
    }
   ],
-  "title": "India Lok Sabha Passes Landmark Delimitation and Women's Quota Bill",
+  "title": "India Parliament Passes Delimitation and Women's Quota Bills",
   "status": "MAJOR CHANGE",
   "stage": "APPROVED/PASSED",
-  "summary": "India's Lok Sabha passed a constitutional amendment bill to expand parliament and reserve one-third of seats for women, triggering regional debate over population weighting.",
+  "summary": "India's Parliament officially concluded its session after passing milestone constitutional amendments to expand parliamentary seats and reserve one-third for women.",
   "open_questions": [
-   "Will the Bill pass the Rajya Sabha without amendments?"
+   "Will state boundary mapping commissions face legal challenges?"
   ],
-  "last_seen": "2026-12-02"
+  "last_seen": "2026-12-03"
  },
  "warren-buffett-passing": {
   "first_seen": "2026-12-02",
@@ -1388,15 +1376,42 @@
    {
     "date": "2026-12-02",
     "event": "Supreme Court hears oral arguments"
+   },
+   {
+    "date": "2026-12-03",
+    "event": "Supreme Court oral arguments"
    }
   ],
-  "title": "US Supreme Court Hears Landmark Challenge to AR-15 Style Weapon Bans",
+  "title": "US Supreme Court Hears Landmark AR-15 Ban Arguments",
   "status": "NEW",
   "stage": "COURT CASE",
-  "summary": "The US Supreme Court opened oral arguments in a major Second Amendment case reviewing the constitutionality of state-level bans on semi-automatic AR-15 style rifles.",
+  "summary": "The US Supreme Court heard oral arguments in a major Second Amendment case reviewing the constitutionality of state-level semi-automatic AR-15 style rifle bans.",
   "open_questions": [
    "Will the Supreme Court strike down state-level semi-automatic rifle bans?"
   ],
-  "last_seen": "2026-12-02"
+  "last_seen": "2026-12-03"
+ },
+ "anthropic-india-lab": {
+  "first_seen": "2026-12-03",
+  "expectations": [
+   {
+    "date": "2026-12-03",
+    "text": "Operational launch in early 2027"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-03",
+    "event": "India AI lab announcement"
+   }
+  ],
+  "title": "Anthropic to Establish Applied Frontier AI Lab in India",
+  "status": "NEW",
+  "stage": "FORMALLY ANNOUNCED",
+  "summary": "Anthropic announced plans to launch an applied frontier AI lab in India in early 2027 focused on public sector benefits and work orchestration.",
+  "open_questions": [
+   "What specific public sector projects will the lab undertake first?"
+  ],
+  "last_seen": "2026-12-03"
  }
 }
