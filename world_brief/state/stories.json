@@ -3,10 +3,6 @@
   "first_seen": "2026-10-13",
   "expectations": [
    {
-    "date": "2026-10-27",
-    "text": "Formal bilateral trade agreement execution within coming weeks"
-   },
-   {
     "date": "2026-11-15",
     "text": "Formal signing and publication of bilateral legal text"
    },
@@ -21,16 +17,16 @@
    {
     "date": "2026-12-02",
     "text": "Final treaty text signing and publication"
+   },
+   {
+    "date": "2026-12-04",
+    "text": "Legal treaty text finalization and signing ceremony"
    }
   ],
   "timeline": [
    {
-    "date": "2026-10-13..2026-11-13",
+    "date": "2026-10-13..2026-11-14",
     "event": "Jaishankar statement; Jaishankar statement on trade deal progress; First tranche finalised; legal drafting underway; First tranche finalised; legal text drafting initiated; Legal drafting underway after first tranche fin"
-   },
-   {
-    "date": "2026-11-14",
-    "event": "Jaishankar confirmed trade deal in final stretch with comparative tariff advantages"
    },
    {
     "date": "2026-11-15",
@@ -63,16 +59,21 @@
    {
     "date": "2026-12-02",
     "event": "Conclusion of three-day New Delhi trade talks"
+   },
+   {
+    "date": "2026-12-04",
+    "event": "Goyal confirms pact contours close to finalization"
    }
   ],
-  "title": "India and US Wrap Up Trade Talks in New Delhi",
+  "title": "India and US Near Final Contours on Bilateral Trade Pact",
   "status": "DEVELOPING",
   "stage": "NEGOTIATIONS",
-  "summary": "US and Indian trade delegations concluded three days of talks in New Delhi to advance bilateral trade treaty text and secure preferential tariff rates.",
+  "summary": "Union Minister Piyush Goyal announced India and the US are finalizing trade pact terms to secure lower tariff brackets before proposed US duties take effect.",
   "open_questions": [
-   "When will the formal trade treaty text be signed and published?"
+   "When will the formal bilateral trade treaty be signed?",
+   "Will India secure a full exemption or a 17% preferential tariff bracket?"
   ],
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  "anthropic-ipo-prep": {
   "first_seen": "2026-10-15",
@@ -148,80 +149,6 @@
    "Will secondary market trading stabilize AI stock valuations?"
   ],
   "last_seen": "2026-11-22"
- },
- "trilateral-us-china-russia-summit": {
-  "first_seen": "2026-11-14",
-  "expectations": [
-   {
-    "date": "2026-11-14",
-    "text": "Trilateral summit taking place on Thursday at APEC"
-   },
-   {
-    "date": "2026-11-18",
-    "text": "Trilateral meetings and press briefings on Thursday"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-14",
-    "event": "White House confirmed three-way summit in China on Thursday"
-   },
-   {
-    "date": "2026-11-15",
-    "event": "Summit confirmed for Thursday during APEC"
-   },
-   {
-    "date": "2026-11-16",
-    "event": "Trilateral summit officially confirmed for Thursday in Shenzhen"
-   },
-   {
-    "date": "2026-11-18",
-    "event": "Trump arrives in Shenzhen and meets Xi"
-   },
-   {
-    "date": "2026-11-19",
-    "event": "Concluded trilateral meeting in Shenzhen"
-   }
-  ],
-  "title": "Trump, Xi, and Putin Hold Trilateral Talks at APEC Summit",
-  "status": "DEVELOPING",
-  "stage": "NEGOTIATIONS",
-  "summary": "US President Donald Trump met with Chinese President Xi Jinping and Russian President Vladimir Putin in Shenzhen, issuing a joint statement cautioning international bodies against jurisdictional overreach.",
-  "open_questions": [
-   "Will the three leaders establish a formal framework for arms control or trade?"
-  ],
-  "last_seen": "2026-11-19"
- },
- "cyclone-akvan-india": {
-  "first_seen": "2026-11-17",
-  "expectations": [
-   {
-    "date": "2026-11-18",
-    "text": "Landfall expected along the Andhra/Odisha coast on November 20"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-17",
-    "event": "Red alert issued"
-   },
-   {
-    "date": "2026-11-18",
-    "event": "Orange alert issued as storm intensifies"
-   },
-   {
-    "date": "2026-11-19",
-    "event": "Mass evacuations and NDRF deployment ahead of landfall"
-   }
-  ],
-  "title": "Cyclone Akvan Threatens India's East Coast as NDRF Deploys Teams",
-  "status": "DEVELOPING",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "Cyclonic Storm Akvan advanced toward the eastern seaboard, prompting emergency evacuations and the deployment of 31 NDRF teams across Andhra Pradesh, Odisha, and West Bengal.",
-  "open_questions": [
-   "Exact landfall location and peak wind velocity"
-  ],
-  "last_seen": "2026-11-19"
  },
  "india-rupee-strength": {
   "first_seen": "2026-11-17",
@@ -1147,6 +1074,10 @@
    {
     "date": "2026-12-02",
     "text": "Congressional hearings on export control enforcement"
+   },
+   {
+    "date": "2026-12-04",
+    "text": "Nvidia board response to congressional subpoena demands"
    }
   ],
   "timeline": [
@@ -1161,16 +1092,21 @@
    {
     "date": "2026-12-03",
     "event": "Senate Banking Committee testimony"
+   },
+   {
+    "date": "2026-12-04",
+    "event": "Senate issued subpoenas to Nvidia board"
    }
   ],
-  "title": "Nvidia CEO Jensen Huang Faces Senate Banking Committee",
+  "title": "Senate Subpoenas Nvidia Board Over Chip Diversion to China",
   "status": "DEVELOPING",
   "stage": "NEGOTIATIONS",
-  "summary": "Nvidia CEO Jensen Huang testified before the Senate Banking Committee following a 12-hour closed House grilling regarding export controls and chips diverted to China.",
+  "summary": "US Senate escalated its probe following Jensen Huang's testimony by issuing subpoenas to Nvidia's board regarding export enforcement and secondary chip diversion.",
   "open_questions": [
-   "Will Congress enact new statutory export control penalties on tech executives?"
+   "Will the Senate panel recommend criminal referrals for export violations?",
+   "Will Congress enact statutory chip-tracking requirements?"
   ],
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  "india-rupee-monthly-gain": {
   "first_seen": "2026-11-30",
@@ -1224,6 +1160,10 @@
    {
     "date": "2026-12-02",
     "text": "Industry-wide post-quantum encryption audits"
+   },
+   {
+    "date": "2026-12-04",
+    "text": "Rollout of NIST-standard post-quantum cryptography across corporate networks"
    }
   ],
   "timeline": [
@@ -1234,16 +1174,20 @@
    {
     "date": "2026-12-03",
     "event": "Joint tech sector encryption warning"
+   },
+   {
+    "date": "2026-12-04",
+    "event": "NSA and Big Tech publish post-quantum migration framework"
    }
   ],
-  "title": "Tech Giants Warn of Post-Quantum Encryption Vulnerabilities",
+  "title": "Crypto Sinks as Post-Quantum Encryption Warnings Mount",
   "status": "DEVELOPING",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Major tech companies and US agencies issued an urgent joint warning urging an immediate transition to post-quantum encryption standards.",
+  "summary": "Bitcoin slid near $51,000 as US national security agencies and major tech firms issued urgent guidelines for migration to post-quantum cryptography.",
   "open_questions": [
-   "Will other AI labs pause model releases to conduct cybersecurity audits?"
+   "Which major blockchain networks will implement quantum-safe hard forks first?"
   ],
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  "kim-china-state-visit": {
   "first_seen": "2026-12-01",
@@ -1413,5 +1357,76 @@
    "What specific public sector projects will the lab undertake first?"
   ],
   "last_seen": "2026-12-03"
+ },
+ "rbi-rate-hike-dec2026": {
+  "first_seen": "2026-12-04",
+  "expectations": [
+   {
+    "date": "2026-12-04",
+    "text": "Commercial bank lending rate hikes across December 2026"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-04",
+    "event": "50 bps repo rate hike delivered"
+   }
+  ],
+  "title": "RBI Hikes Repo Rate by 50 bps to 6.00%",
+  "status": "MAJOR CHANGE",
+  "stage": "EFFECTIVE",
+  "summary": "The Reserve Bank of India raised its repo rate by 50 basis points to 6.00% to combat inflation above 6%, while lifting FY27 GDP forecast to 7.5%.",
+  "open_questions": [
+   "Will commercial banks pass through the full 50 bps immediately to retail loan EMIs?",
+   "Will inflation moderate below 6% by Q4 FY27?"
+  ],
+  "last_seen": "2026-12-04"
+ },
+ "openai-revenue-slowdown": {
+  "first_seen": "2026-12-04",
+  "expectations": [
+   {
+    "date": "2026-12-04",
+    "text": "Upcoming financial disclosures ahead of potential public flotation"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-04",
+    "event": "Revenue miss reports prompt Wall Street AI pullback"
+   }
+  ],
+  "title": "OpenAI Reportedly Misses Internal Revenue Targets",
+  "status": "NEW",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "Reports that OpenAI is trailing internal revenue goals triggered a selloff in tech futures, renewing scrutiny on capital returns for AI infrastructure.",
+  "open_questions": [
+   "What is OpenAI's revised full-year revenue projection?",
+   "Will cloud providers adjust their AI capex timelines?"
+  ],
+  "last_seen": "2026-12-04"
+ },
+ "canada-climate-pivot": {
+  "first_seen": "2026-12-04",
+  "expectations": [
+   {
+    "date": "2026-12-04",
+    "text": "Senate review of Bill C-39 in Ottawa"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-04",
+    "event": "Bill C-39 passes Canadian House of Commons"
+   }
+  ],
+  "title": "Canada Abandons 2030 Climate Goals for Major Projects Bill",
+  "status": "NEW",
+  "stage": "APPROVED/PASSED",
+  "summary": "Mark Carney conceded Canada will miss its 2030 climate emissions target, while the House passed Bill C-39 to fast-track energy infrastructure projects.",
+  "open_questions": [
+   "Will the Canadian Senate pass Bill C-39 without amendments?"
+  ],
+  "last_seen": "2026-12-04"
  }
 }
