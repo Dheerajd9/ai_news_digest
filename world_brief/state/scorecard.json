@@ -1111,6 +1111,22 @@
 "warnings": 0,
 "llm_calls": 4,
 "stories_tracked": 6
+},
+{
+"date": "2026-12-05",
+"edition": "morning",
+"raw": 8167,
+"after_dedupe": 6205,
+"items_to_ai": 631,
+"cited": 174,
+"email_words": 6227,
+"podcast_minutes": 32,
+"corrections": 0,
+"action_required": 0,
+"quiet": false,
+"warnings": 0,
+"llm_calls": 4,
+"stories_tracked": 8
 }
 ],
 "weekly": [
