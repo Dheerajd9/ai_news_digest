@@ -3,10 +3,6 @@
   "first_seen": "2026-10-13",
   "expectations": [
    {
-    "date": "2026-11-15",
-    "text": "Formal signing and publication of bilateral legal text"
-   },
-   {
     "date": "2026-11-27",
     "text": "Legal treaty text drafting and official signing ceremony"
    },
@@ -21,16 +17,16 @@
    {
     "date": "2026-12-04",
     "text": "Legal treaty text finalization and signing ceremony"
+   },
+   {
+    "date": "2026-12-06",
+    "text": "Formal signing of early-stage India-US bilateral trade agreement"
    }
   ],
   "timeline": [
    {
-    "date": "2026-10-13..2026-11-14",
+    "date": "2026-10-13..2026-11-15",
     "event": "Jaishankar statement; Jaishankar statement on trade deal progress; First tranche finalised; legal drafting underway; First tranche finalised; legal text drafting initiated; Legal drafting underway after first tranche fin"
-   },
-   {
-    "date": "2026-11-15",
-    "event": "Goyal confirmed preferential US market access agreement"
    },
    {
     "date": "2026-11-16",
@@ -63,17 +59,21 @@
    {
     "date": "2026-12-04",
     "event": "Goyal confirms pact contours close to finalization"
+   },
+   {
+    "date": "2026-12-06",
+    "event": "Goyal confirms pact text close to final execution"
    }
   ],
-  "title": "India and US Near Final Contours on Bilateral Trade Pact",
+  "title": "India and US Finalize Early Bilateral Trade Tranche",
   "status": "DEVELOPING",
   "stage": "NEGOTIATIONS",
-  "summary": "Union Minister Piyush Goyal announced India and the US are finalizing trade pact terms to secure lower tariff brackets before proposed US duties take effect.",
+  "summary": "Commerce Minister Piyush Goyal announced India and the US are finalizing the first phase of a trade agreement to secure lower 17% preferential tariff rates.",
   "open_questions": [
-   "When will the formal bilateral trade treaty be signed?",
-   "Will India secure a full exemption or a 17% preferential tariff bracket?"
+   "When will the formal treaty be signed?",
+   "Which specific product lines receive immediate tariff reductions?"
   ],
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-06"
  },
  "anthropic-ipo-prep": {
   "first_seen": "2026-10-15",
@@ -241,54 +241,6 @@
    "Which international financial networks laundered the syndicate's proceeds?"
   ],
   "last_seen": "2026-11-22"
- },
- "trump-data-center-tax-proposal": {
-  "first_seen": "2026-11-21",
-  "expectations": [
-   {
-    "date": "2026-11-21",
-    "text": "Congressional review of executive trade and tax powers"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-21",
-    "event": "Public policy warning delivered during White House briefing"
-   }
-  ],
-  "title": "Trump Threatens Tax Penalties on US Firms Building AI Data Centers Overseas",
-  "status": "NEW",
-  "stage": "PROPOSED",
-  "summary": "US President Donald Trump announced plans to tax or penalize US tech companies constructing AI data infrastructure outside America.",
-  "open_questions": [
-   "Will Congress support statutory tax penalties on foreign tech CapEx?",
-   "How will tech giants adjust global data center expansion plans?"
-  ],
-  "last_seen": "2026-11-21"
- },
- "middle-east-houthi-missiles": {
-  "first_seen": "2026-11-21",
-  "expectations": [
-   {
-    "date": "2026-11-21",
-    "text": "Heightened naval patrols and air defense readiness across the Gulf"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-21",
-    "event": "Three ballistic missiles intercepted over Saudi capital"
-   }
-  ],
-  "title": "Houthis Launch Ballistic Missiles at Riyadh Following Coalition Port Strikes",
-  "status": "DEVELOPING",
-  "stage": "CONFLICT",
-  "summary": "Saudi air defenses intercepted three Houthi ballistic missiles over Riyadh following coalition air operations against Hodeidah port.",
-  "open_questions": [
-   "Will retaliatory strikes target additional Red Sea port infrastructure?",
-   "Will Persian Gulf oil shipping rates spike?"
-  ],
-  "last_seen": "2026-11-21"
  },
  "india-oil-import-surge": {
   "first_seen": "2026-11-22",
@@ -1005,6 +957,10 @@
    {
     "date": "2026-12-04",
     "text": "Nvidia board response to congressional subpoena demands"
+   },
+   {
+    "date": "2026-12-06",
+    "text": "Nvidia audit committee report and SEC filing submission"
    }
   ],
   "timeline": [
@@ -1023,17 +979,21 @@
    {
     "date": "2026-12-04",
     "event": "Senate issued subpoenas to Nvidia board"
+   },
+   {
+    "date": "2026-12-06",
+    "event": "10-Q delay disclosed following CIA Director testimony"
    }
   ],
-  "title": "Nvidia Delays 10-Q Filing Amid Internal Control Audit",
+  "title": "Nvidia Delays 10-Q SEC Filing Amid Scrutiny",
   "status": "MAJOR CHANGE",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Nvidia missed its SEC deadline for quarterly filing, citing tone at the top and internal control issues following congressional scrutiny of CEO Jensen Huang.",
+  "summary": "Nvidia delayed its 10-Q filing citing material internal control weaknesses, as CIA Director Ratcliffe confirmed intelligence concerns over chip sales to China.",
   "open_questions": [
-   "Will SEC or DOJ initiate formal accounting investigations?",
-   "Will Nvidia board recommend executive changes?"
+   "Will SEC or DOJ open formal accounting investigations?",
+   "Will Nvidia executive leadership face restructuring?"
   ],
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-06"
  },
  "india-rupee-monthly-gain": {
   "first_seen": "2026-11-30",
@@ -1091,6 +1051,10 @@
    {
     "date": "2026-12-04",
     "text": "Rollout of NIST-standard post-quantum cryptography across corporate networks"
+   },
+   {
+    "date": "2026-12-06",
+    "text": "Accelerated corporate adoption of NIST-standard post-quantum cryptography through 2027"
    }
   ],
   "timeline": [
@@ -1105,16 +1069,21 @@
    {
     "date": "2026-12-04",
     "event": "NSA and Big Tech publish post-quantum migration framework"
+   },
+   {
+    "date": "2026-12-06",
+    "event": "Joint AI lab statement and NSA post-quantum warning"
    }
   ],
-  "title": "Quantum Encryption Warning Sparks Crypto Selloff",
-  "status": "DEVELOPING",
+  "title": "AI Models Expose Encryption Flaws, Forcing Post-Quantum Shift",
+  "status": "MAJOR CHANGE",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Bitcoin fell below $42,000 following government and tech warnings to transition toward post-quantum encryption protocols.",
+  "summary": "OpenAI and Anthropic confirmed unreleased AI models discovered weaknesses in standard internet cryptography, accelerating plans to complete post-quantum migration by June 2027.",
   "open_questions": [
-   "How quickly will major financial protocols transition to PQC?"
+   "How quickly will enterprise networks complete PQC migration?",
+   "Will financial systems experience operational friction during upgrades?"
   ],
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-06"
  },
  "kim-china-state-visit": {
   "first_seen": "2026-12-01",
@@ -1211,29 +1180,6 @@
    "Will state boundary mapping commissions face legal challenges?"
   ],
   "last_seen": "2026-12-03"
- },
- "warren-buffett-passing": {
-  "first_seen": "2026-12-02",
-  "expectations": [
-   {
-    "date": "2026-12-02",
-    "text": "Berkshire Hathaway leadership transition"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-02",
-    "event": "Berkshire Hathaway announces Buffett passing at 96"
-   }
-  ],
-  "title": "Legendary Investor Warren Buffett Passes Away at Age 96",
-  "status": "RESOLVED",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "Berkshire Hathaway confirmed the death of legendary investor and billionaire philanthropist Warren Buffett at the age of 96, prompting global tributes.",
-  "open_questions": [
-   "How will Berkshire Hathaway execute its long-term leadership succession?"
-  ],
-  "last_seen": "2026-12-02"
  },
  "us-supreme-court-ar15": {
   "first_seen": "2026-12-02",
@@ -1357,16 +1303,26 @@
  },
  "us-jobs-nov2026": {
   "first_seen": "2026-12-05",
-  "expectations": [],
-  "timeline": [],
-  "title": "US November Employment Drops Unexpectedly by 6,000 Jobs",
-  "status": "NEW",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "US nonfarm payrolls contracted by 6,000 jobs in November while unemployment edged down to 4.0%, complicating Federal Reserve rate projections.",
-  "open_questions": [
-   "Will the Fed hold or hike rates at its upcoming policy meeting?"
+  "expectations": [
+   {
+    "date": "2026-12-06",
+    "text": "Fed rate decision meeting in mid-December"
+   }
   ],
-  "last_seen": "2026-12-05"
+  "timeline": [
+   {
+    "date": "2026-12-06",
+    "event": "November employment contraction reported"
+   }
+  ],
+  "title": "US Payrolls Drop by 6,000 in November",
+  "status": "DEVELOPING",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "US employment contracted by 6,000 jobs in November while unemployment stood at 4.0%, complicating Federal Reserve rate cut expectations.",
+  "open_questions": [
+   "Will the Fed hold or cut rates at its December meeting?"
+  ],
+  "last_seen": "2026-12-06"
  },
  "pakistan-mine-attack": {
   "first_seen": "2026-12-05",
@@ -1396,15 +1352,71 @@
  },
  "canada-study-permit-cap": {
   "first_seen": "2026-12-05",
-  "expectations": [],
-  "timeline": [],
-  "title": "Canada Caps 2027 International Study Permits at 403,000",
+  "expectations": [
+   {
+    "date": "2026-12-06",
+    "text": "Provincial allocation of international student study permit quotas"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-06",
+    "event": "403,000 total study permit cap finalized for 2027"
+   }
+  ],
+  "title": "Canada Finalizes 2027 International Student Limit at 403,000",
+  "status": "DEVELOPING",
+  "stage": "APPROVED/PASSED",
+  "summary": "IRCC set Canada's 2027 international study permit limit at 403,000 total permits, capping new foreign student intake at 150,000.",
+  "open_questions": [
+   "How will Canadian universities adjust international tuition revenue shortfalls?"
+  ],
+  "last_seen": "2026-12-06"
+ },
+ "telangana-invest-summit": {
+  "first_seen": "2026-12-06",
+  "expectations": [
+   {
+    "date": "2026-12-06",
+    "text": "Investment announcements and MoU signings in IT, data centers, and pharma"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-06",
+    "event": "Summit launch and 13 industrial policy unveilings"
+   }
+  ],
+  "title": "Invest Telangana Global Summit Opens in Hyderabad",
   "status": "NEW",
   "stage": "FORMALLY ANNOUNCED",
-  "summary": "IRCC established a national limit of 403,000 study permits for 2027 with provincial quotas and closed caregiver PR pilot intakes.",
+  "summary": "Telangana CM Revanth Reddy will unveil 13 new industrial policies and 51 industrial parks at the Invest Telangana Global Summit starting Dec 7.",
   "open_questions": [
-   "How will Canadian universities adjust international tuition revenues?"
+   "What is the total investment commitment secured during the three-day summit?"
   ],
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-06"
+ },
+ "us-h1b-audit-2026": {
+  "first_seen": "2026-12-06",
+  "expectations": [
+   {
+    "date": "2026-12-06",
+    "text": "Increased USCIS and Labor Department employer audits"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-06",
+    "event": "National H-1B audit program launched"
+   }
+  ],
+  "title": "US Government Launches National Audit of H-1B Visa Program",
+  "status": "NEW",
+  "stage": "IMPLEMENTED",
+  "summary": "US immigration and labor agencies initiated a national audit of H-1B visa programs to identify application fraud and benching violations.",
+  "open_questions": [
+   "How many sponsoring employers will face formal enforcement actions?"
+  ],
+  "last_seen": "2026-12-06"
  }
 }
