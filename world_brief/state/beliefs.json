@@ -9,31 +9,31 @@
   "would_change_mind": "Widespread reports of AI software failures forcing firms to resume junior engineering hiring.",
   "status": "ACTIVE",
   "since": "2026-10-18",
-  "updated": "2026-11-29"
+  "updated": "2026-12-06"
  },
  {
   "id": "energy-driven-inflation-stickiness",
   "conclusion": "Geopolitical chokepoints and Middle East security escalation will sustain high energy risk premiums.",
   "confidence": "HIGH",
   "momentum": "STABLE",
-  "supporting": "Brent crude stayed near $90.84/bbl as Houthis launched ballistic missiles at Riyadh and Pakistan deployed troops.",
-  "contradicting": "Brent crude dipped 1.24% over the week.",
+  "supporting": "Brent crude stayed near $91.63/bbl amid ongoing Hormuz and Red Sea maritime tensions.",
+  "contradicting": "Brent crude dipped over the week.",
   "would_change_mind": "Sustained de-escalation restoring normal Red Sea and Hormuz transit with oil below $80.",
   "status": "ACTIVE",
   "since": "2026-10-18",
-  "updated": "2026-11-29"
+  "updated": "2026-12-06"
  },
  {
   "id": "us-administrative-visa-squeeze",
   "conclusion": "US immigration barriers are advancing primarily through corporate sponsorship cutbacks and administrative rules.",
   "confidence": "HIGH",
   "momentum": "ACCELERATING",
-  "supporting": "IBM Consulting ended visa sponsorship for most US roles, and health authorities cut Medicare/Medicaid for 300,000 legal immigrants.",
+  "supporting": "US government launched a national audit of H-1B visa programs while IBM Consulting previously ended visa sponsorship.",
   "contradicting": "none yet",
   "would_change_mind": "USCIS expanding administrative flexibilities or work authorization access.",
   "status": "ACTIVE",
   "since": "2026-10-18",
-  "updated": "2026-11-29"
+  "updated": "2026-12-06"
  },
  {
   "id": "ai-energy-nuclear-shift",
@@ -45,6 +45,6 @@
   "would_change_mind": "Major breakthroughs in grid-scale battery storage rendering baseload nuclear power unnecessary for data centers.",
   "status": "ACTIVE",
   "since": "2026-11-29",
-  "updated": "2026-11-29"
+  "updated": "2026-12-06"
  }
 ]
