@@ -75,81 +75,6 @@
   ],
   "last_seen": "2026-12-06"
  },
- "anthropic-ipo-prep": {
-  "first_seen": "2026-10-15",
-  "expectations": [
-   {
-    "date": "2026-11-11",
-    "text": "Nasdaq trading debut on November 19 under ticker ANT"
-   },
-   {
-    "date": "2026-11-12",
-    "text": "Final IPO pricing on Nov 18 and Nasdaq trading debut on Nov 19"
-   },
-   {
-    "date": "2026-11-16",
-    "text": "Final IPO pricing on Nov 18 and Nasdaq debut on Nov 19"
-   },
-   {
-    "date": "2026-11-20",
-    "text": "Tech earnings guidance reviews over coming weeks"
-   },
-   {
-    "date": "2026-11-22",
-    "text": "Secondary market trading stabilization over coming weeks"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-10-15..2026-11-12",
-    "event": "Q3 revenue of $16.8B disclosed; Valuation target lowered by investors; METR audit access granted; Financial disclosures reveal $80B H1 loss; targeting November IPO; Official S-1 registration statement submitted to US SEC"
-   },
-   {
-    "date": "2026-11-13",
-    "event": "Order book reported six times oversubscribed"
-   },
-   {
-    "date": "2026-11-14",
-    "event": "Price band set at $70-$78; order book 6x oversubscribed"
-   },
-   {
-    "date": "2026-11-15",
-    "event": "Order books six times oversubscribed ahead of Nov 19 listing"
-   },
-   {
-    "date": "2026-11-16",
-    "event": "Order books 6x oversubscribed"
-   },
-   {
-    "date": "2026-11-17",
-    "event": "6x oversubscription"
-   },
-   {
-    "date": "2026-11-18",
-    "event": "Final pricing underway ahead of Nasdaq listing"
-   },
-   {
-    "date": "2026-11-19",
-    "event": "Completed record-breaking $107.3B IPO and Nasdaq debut"
-   },
-   {
-    "date": "2026-11-20",
-    "event": "Anthropic stock slumps post-debut triggering 1,100 point Dow drop"
-   },
-   {
-    "date": "2026-11-22",
-    "event": "Completed record Nasdaq IPO and trillion-dollar market cap debut"
-   }
-  ],
-  "title": "Anthropic Completes Trillion-Dollar Valuation Debut Amid Market Volatility",
-  "status": "MAJOR CHANGE",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "Anthropic completed its historic Nasdaq IPO valuing the company near $1.3 trillion, though post-debut volatility contributed to a wider tech stock correction.",
-  "open_questions": [
-   "Will secondary market trading stabilize AI stock valuations?"
-  ],
-  "last_seen": "2026-11-22"
- },
  "us-tech-market-correction": {
   "first_seen": "2026-11-21",
   "expectations": [
@@ -210,110 +135,6 @@
   "summary": "US markets closed sharply higher led by a 2.31% gain in Nasdaq as Anthropic jumped 11% back above its $83 IPO price, easing post-debut correction fears.",
   "open_questions": [],
   "last_seen": "2026-11-29"
- },
- "operation-monsoon-thunder": {
-  "first_seen": "2026-11-21",
-  "expectations": [
-   {
-    "date": "2026-11-21",
-    "text": "Digital asset analysis and secondary arrests"
-   },
-   {
-    "date": "2026-11-22",
-    "text": "Secondary arrests and financial asset freezing"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-21",
-    "event": "Six arrested in coordinated multi-city raids across India"
-   },
-   {
-    "date": "2026-11-22",
-    "event": "Six arrests and 5 lakh tablets seized in joint India-US operation"
-   }
-  ],
-  "title": "India NCB and US DEA Bust Transnational Drug Syndicate in Joint Raid",
-  "status": "DEVELOPING",
-  "stage": "IMPLEMENTED",
-  "summary": "India's NCB and US DEA arrested six key operatives and seized 5 lakh synthetic drug tablets in coordinated multi-city raids under 'Operation Monsoon Thunder'.",
-  "open_questions": [
-   "Which international financial networks laundered the syndicate's proceeds?"
-  ],
-  "last_seen": "2026-11-22"
- },
- "india-oil-import-surge": {
-  "first_seen": "2026-11-22",
-  "expectations": [
-   {
-    "date": "2026-11-22",
-    "text": "Trade deficit monitoring through Q3 economic reports"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-22",
-    "event": "October import bill reaches $16 billion"
-   }
-  ],
-  "title": "India's October Oil and Gas Import Bill Surges 60% Due to Crude Prices",
-  "status": "NEW",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "India's oil and gas import bill jumped 60% year-on-year to $16 billion in October as Brent crude prices surged amid Middle East supply tensions.",
-  "open_questions": [
-   "Will Middle East supply routes normalize to lower import costs?"
-  ],
-  "last_seen": "2026-11-22"
- },
- "south-korea-ai-exam-scandal": {
-  "first_seen": "2026-11-22",
-  "expectations": [
-   {
-    "date": "2026-11-22",
-    "text": "Stricter electronic device bans and AI monitoring during exams"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-22",
-    "event": "Education minister resigns over exam cheating scandal"
-   },
-   {
-    "date": "2026-11-22",
-    "event": "Education minister resigns over exam cheating"
-   }
-  ],
-  "title": "South Korea Education Minister Resigns Over University AI-Cheating Scandal",
-  "status": "NEW",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "South Korean Education Minister Choi Kyo-jin resigned after an AI-assisted cheating scandal compromised key university entrance examinations.",
-  "open_questions": [
-   "What additional security measures will be implemented for national exams?"
-  ],
-  "last_seen": "2026-11-22"
- },
- "india-new-zealand-test-record": {
-  "first_seen": "2026-11-22",
-  "expectations": [
-   {
-    "date": "2026-11-22",
-    "text": "Match conclusion and series result"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-22",
-    "event": "India posts record 720/9 in Wellington Test"
-   }
-  ],
-  "title": "India Posts Record 720-Run Test Total Against New Zealand in Wellington",
-  "status": "NEW",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "Team India posted a mammoth 720/9 declared in Wellington, featuring historic centuries by KL Rahul and Rishabh Pant, who became the first Asian wicketkeeper to score centuries in all SENA countries.",
-  "open_questions": [
-   "Can India secure a victory on the final day?"
-  ],
-  "last_seen": "2026-11-22"
  },
  "india-nepal-aid": {
   "first_seen": "2026-11-23",
@@ -1237,22 +1058,30 @@
    {
     "date": "2026-12-04",
     "text": "Commercial bank lending rate hikes across December 2026"
+   },
+   {
+    "date": "2026-12-07",
+    "text": "Commercial bank lending rate adjustments"
    }
   ],
   "timeline": [
    {
     "date": "2026-12-04",
     "event": "50 bps repo rate hike delivered"
+   },
+   {
+    "date": "2026-12-07",
+    "event": "50 bps repo rate hike implemented"
    }
   ],
-  "title": "RBI Repo Rate Hike Takes Effect Amid Market Rebound",
+  "title": "RBI Repo Rate Hike to 6.00% Takes Effect",
   "status": "DEVELOPING",
   "stage": "EFFECTIVE",
-  "summary": "Indian stock benchmarks rose as markets absorbed the RBI's 50 bps repo rate hike to 6.00% alongside returning foreign portfolio inflows.",
+  "summary": "The Reserve Bank of India's 50 bps repo rate hike to 6.00% took effect, pushing commercial banks to adjust retail lending and FD rates.",
   "open_questions": [
-   "How fast will commercial banks adjust retail lending rates?"
+   "How fast will retail loan EMIs increase across commercial banks?"
   ],
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-07"
  },
  "openai-revenue-slowdown": {
   "first_seen": "2026-12-04",
@@ -1418,5 +1247,97 @@
    "How many sponsoring employers will face formal enforcement actions?"
   ],
   "last_seen": "2026-12-06"
+ },
+ "tesla-spacex-merger-off": {
+  "first_seen": "2026-12-07",
+  "expectations": [
+   {
+    "date": "2026-12-07",
+    "text": "Independent operations for both companies"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-07",
+    "event": "Merger talks officially terminated"
+   }
+  ],
+  "title": "Tesla and SpaceX Terminate Merger Talks Over Valuation Disagreement",
+  "status": "MAJOR CHANGE",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "Tesla and SpaceX officially called off talks regarding a history-making mega-merger after failing to reach an agreement on valuation terms.",
+  "open_questions": [
+   "Will Tesla share prices stabilize following the announcement?"
+  ],
+  "last_seen": "2026-12-07"
+ },
+ "invest-telangana-summit-2026": {
+  "first_seen": "2026-12-07",
+  "expectations": [
+   {
+    "date": "2026-12-07",
+    "text": "Realization of signed industrial investments over coming years"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-07",
+    "event": "Summit inaugurated in Hyderabad with ₹1 lakh crore Adani data center investment"
+   }
+  ],
+  "title": "Invest Telangana Global Summit Launches with ₹1 Lakh Cr Adani Investment",
+  "status": "NEW",
+  "stage": "FORMALLY ANNOUNCED",
+  "summary": "Telangana launched 51 industrial parks and 12 sectoral policies at the Invest Telangana Global Summit, highlighted by a ₹1 lakh crore Adani data center commitment.",
+  "open_questions": [
+   "When will construction on the new data centers begin?"
+  ],
+  "last_seen": "2026-12-07"
+ },
+ "israel-eisenkot-government": {
+  "first_seen": "2026-12-07",
+  "expectations": [
+   {
+    "date": "2026-12-07",
+    "text": "Knesset confidence vote this week"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-07",
+    "event": "Eisenkot claims formation of new coalition government"
+   }
+  ],
+  "title": "Gadi Eisenkot Announces New Israeli Government to Oust Netanyahu",
+  "status": "DEVELOPING",
+  "stage": "PROPOSED",
+  "summary": "Former military chief Gadi Eisenkot announced he has formed an emergency government coalition to unseat Benjamin Netanyahu, awaiting Knesset approval.",
+  "open_questions": [
+   "Will the new government survive the Knesset vote of confidence?"
+  ],
+  "last_seen": "2026-12-07"
+ },
+ "india-canada-trade-pact": {
+  "first_seen": "2026-12-07",
+  "expectations": [
+   {
+    "date": "2026-12-07",
+    "text": "Formal trade pact announcement during Modi's visit"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-07",
+    "event": "Trade pact contours finalized ahead of Toronto meeting"
+   }
+  ],
+  "title": "India and Canada Prepare Landmark Trade Agreement",
+  "status": "DEVELOPING",
+  "stage": "NEGOTIATIONS",
+  "summary": "India and Canada are poised to finalize a bilateral trade agreement targeting $70 billion by 2030 during talks between Modi and Carney.",
+  "open_questions": [
+   "What specific tariff reductions will be implemented?"
+  ],
+  "last_seen": "2026-12-07"
  }
 }
