@@ -42,18 +42,18 @@
 },
 "Nvidia": {
 "first_seen": "2026-10-11",
-"count": 33,
+"count": 35,
 "stories": [
-"nvidia-huang-probe",
 "anthropic-ipo-prep",
 "nvidia-earnings-volatility",
 "us-tech-market-correction",
 "nvidia-huang-return",
 "nvidia-southeast-asia-halt",
 "nvidia-congressional-hearing",
-"telangana-invest-summit"
+"telangana-invest-summit",
+"ai-agent-interoperability-standards"
 ],
-"last_seen": "2026-12-06"
+"last_seen": "2026-12-08"
 },
 "US Department of Justice": {
 "first_seen": "2026-10-11",
@@ -214,36 +214,38 @@
 },
 "Microsoft": {
 "first_seen": "2026-10-12",
-"count": 2,
+"count": 3,
 "stories": [
 "microsoft-maia-chip",
-"microsoft-60k-buyouts"
+"microsoft-60k-buyouts",
+"ai-agent-interoperability-standards"
 ],
-"last_seen": "2026-10-27"
+"last_seen": "2026-12-08"
 },
 "Meta": {
 "first_seen": "2026-10-12",
-"count": 3,
+"count": 4,
 "stories": [
 "meta-muse-wonder",
-"meta-new-mexico-penalty"
+"meta-new-mexico-penalty",
+"sebi-whatsapp-scam-alert"
 ],
-"last_seen": "2026-10-22"
+"last_seen": "2026-12-08"
 },
 "OpenAI": {
 "first_seen": "2026-10-12",
-"count": 21,
+"count": 22,
 "stories": [
-"openai-data-center-power",
 "openai-gpt-6-cyber",
 "openai-11b-funding",
 "openai-chatgpt-wallet",
 "openai-apple-lawsuit",
 "openai-revenue-slowdown",
 "anthropic-crypto-flaw",
-"telangana-invest-summit"
+"telangana-invest-summit",
+"ai-agent-interoperability-standards"
 ],
-"last_seen": "2026-12-06"
+"last_seen": "2026-12-08"
 },
 "Anthropic": {
 "first_seen": "2026-10-12",
@@ -299,12 +301,12 @@
 },
 "Piyush Goyal": {
 "first_seen": "2026-10-13",
-"count": 7,
+"count": 8,
 "stories": [
 "india-us-trade-talks",
 "india-nz-fta"
 ],
-"last_seen": "2026-10-27"
+"last_seen": "2026-12-08"
 },
 "US Bureau of Labor Statistics": {
 "first_seen": "2026-10-14",
@@ -331,18 +333,18 @@
 },
 "Government of India": {
 "first_seen": "2026-10-14",
-"count": 80,
+"count": 81,
 "stories": [
-"india-gdp-q2-growth",
 "india-delimitation-bill",
 "anthropic-india-lab",
 "rbi-rate-hike-dec2026",
 "pakistan-mine-attack",
 "middle-east-hormuz-clash",
 "telangana-invest-summit",
-"india-canada-trade-pact"
+"india-canada-trade-pact",
+"india-us-trade-talks"
 ],
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 "S. Jaishankar": {
 "first_seen": "2026-10-14",
@@ -413,18 +415,18 @@
 },
 "SEBI": {
 "first_seen": "2026-10-15",
-"count": 21,
+"count": 22,
 "stories": [
-"sebi-ltcg-tax-proposal",
 "razorpay-ipo-approval",
 "sebi-nri-digital-kyc",
 "cocacola-india-ipo",
 "fpi-inflows-india-muhurat",
 "makemytrip-india-ipo",
 "sebi-ipo-gmp-ban",
-"sebi-pre-ipo-exchange"
+"sebi-pre-ipo-exchange",
+"sebi-whatsapp-scam-alert"
 ],
-"last_seen": "2026-11-29"
+"last_seen": "2026-12-08"
 },
 "Nirmala Sitharaman": {
 "first_seen": "2026-10-16",
@@ -551,18 +553,18 @@
 },
 "Tesla": {
 "first_seen": "2026-10-21",
-"count": 6,
+"count": 7,
 "stories": [
 "tesla-spacex-merger-talks",
 "tesla-cybertruck-sunset",
 "spacex-tesla-merger-talks",
 "tesla-spacex-merger-off"
 ],
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 "SpaceX": {
 "first_seen": "2026-10-21",
-"count": 15,
+"count": 16,
 "stories": [
 "starlink-ukraine-speeds",
 "starlink-ukraine-throttling",
@@ -573,11 +575,11 @@
 "starlink-middle-east-conflict",
 "tesla-spacex-merger-off"
 ],
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 "Elon Musk": {
 "first_seen": "2026-10-21",
-"count": 12,
+"count": 13,
 "stories": [
 "starlink-ukraine-speeds",
 "starlink-ukraine-throttling",
@@ -588,7 +590,7 @@
 "starlink-middle-east-conflict",
 "tesla-spacex-merger-off"
 ],
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 "Houthi": {
 "first_seen": "2026-10-22",
@@ -618,13 +620,14 @@
 },
 "Telangana Government": {
 "first_seen": "2026-10-24",
-"count": 4,
+"count": 5,
 "stories": [
 "telangana-drought-response",
 "bayes-cyclone-alert-2026",
-"invest-telangana-summit-2026"
+"invest-telangana-summit-2026",
+"telangana-nipah-alert"
 ],
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 "FPI": {
 "first_seen": "2026-10-25",
@@ -788,14 +791,15 @@
 },
 "US Congress": {
 "first_seen": "2026-11-02",
-"count": 15,
+"count": 16,
 "stories": [
 "us-midterms-2026",
 "nvidia-huang-probe",
 "india-us-trade-talks",
-"trilateral-us-china-russia-summit"
+"trilateral-us-china-russia-summit",
+"nvidia-congressional-hearing"
 ],
-"last_seen": "2026-11-15"
+"last_seen": "2026-12-08"
 },
 "Democratic Party": {
 "first_seen": "2026-11-02",
@@ -881,13 +885,14 @@
 },
 "Jensen Huang": {
 "first_seen": "2026-11-08",
-"count": 12,
+"count": 13,
 "stories": [
 "nvidia-huang-probe",
 "nvidia-earnings-volatility",
-"nvidia-huang-return"
+"nvidia-huang-return",
+"nvidia-congressional-hearing"
 ],
-"last_seen": "2026-11-24"
+"last_seen": "2026-12-08"
 },
 "US Treasury": {
 "first_seen": "2026-11-11",
@@ -917,7 +922,7 @@
 },
 "US Government": {
 "first_seen": "2026-11-15",
-"count": 34,
+"count": 35,
 "stories": [
 "us-immigrant-medicare-cuts",
 "india-us-trade-talks",
@@ -928,7 +933,7 @@
 "middle-east-hormuz-clash",
 "us-h1b-audit-2026"
 ],
-"last_seen": "2026-12-06"
+"last_seen": "2026-12-08"
 },
 "NATO": {
 "first_seen": "2026-11-15",
@@ -937,14 +942,6 @@
 "us-ukraine-donbas-nato-proposal"
 ],
 "last_seen": "2026-11-15"
-},
-"USA": {
-"first_seen": "2026-11-16",
-"count": 1,
-"stories": [
-"trilateral-us-china-russia-summit"
-],
-"last_seen": "2026-11-16"
 },
 "Xi Jinping": {
 "first_seen": "2026-11-18",
@@ -1353,13 +1350,95 @@
 "india-canada-trade-pact"
 ],
 "last_seen": "2026-12-07"
+},
+"AfD": {
+"first_seen": "2026-12-08",
+"count": 1,
+"stories": [
+"germany-afd-state-win"
+],
+"last_seen": "2026-12-08"
+},
+"Germany": {
+"first_seen": "2026-12-08",
+"count": 1,
+"stories": [
+"germany-afd-state-win"
+],
+"last_seen": "2026-12-08"
+},
+"NASA": {
+"first_seen": "2026-12-08",
+"count": 1,
+"stories": [
+"nasa-roman-telescope-images"
+],
+"last_seen": "2026-12-08"
+},
+"WhatsApp": {
+"first_seen": "2026-12-08",
+"count": 1,
+"stories": [
+"sebi-whatsapp-scam-alert"
+],
+"last_seen": "2026-12-08"
+},
+"Health Department": {
+"first_seen": "2026-12-08",
+"count": 1,
+"stories": [
+"telangana-nipah-alert"
+],
+"last_seen": "2026-12-08"
 }
 },
 "connections": [
 {
 "text": "Tesla-SpaceX merger talks -> valuation deadlock -> stock price reaction",
 "first_seen": "2026-12-07",
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-08",
+"count": 2
+},
+{
+"text": "Congressional scrutiny -> export controls -> AI stock sentiment",
+"first_seen": "2026-11-30",
+"last_seen": "2026-12-08",
+"count": 6
+},
+{
+"text": "Trade negotiations -> preferential tariff rate -> export protection",
+"first_seen": "2026-11-30",
+"last_seen": "2026-12-08",
+"count": 4
+},
+{
+"text": "Far-right electoral gains -> regional state control -> federal policy tension",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"count": 1
+},
+{
+"text": "Wide-field space telescope -> deep sky imaging -> dark energy research",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"count": 1
+},
+{
+"text": "AI agent standards -> cross-platform context -> enterprise workflow automation",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"count": 1
+},
+{
+"text": "Investment fraud surge -> regulatory intervention -> on-device security warning",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"count": 1
+},
+{
+"text": "Suspected viral deaths -> health department response -> quarantine and monitoring",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
 "count": 1
 },
 {
@@ -1387,20 +1466,8 @@
 "count": 1
 },
 {
-"text": "Congressional scrutiny -> export controls -> AI stock sentiment",
-"first_seen": "2026-11-30",
-"last_seen": "2026-12-06",
-"count": 5
-},
-{
 "text": "AI capabilities -> cryptographic vulnerability -> security upgrade",
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-06",
-"count": 3
-},
-{
-"text": "Trade negotiations -> preferential tariff rate -> export protection",
-"first_seen": "2026-11-30",
 "last_seen": "2026-12-06",
 "count": 3
 },
@@ -1684,36 +1751,6 @@
 "text": "Anthropic IPO -> massive wealth creation -> tech market volatility",
 "first_seen": "2026-11-22",
 "last_seen": "2026-11-22",
-"count": 1
-},
-{
-"text": "Middle East conflict -> crude oil prices -> India import bill",
-"first_seen": "2026-11-22",
-"last_seen": "2026-11-22",
-"count": 2
-},
-{
-"text": "Cross-border law enforcement -> transnational drug ring dismantlement",
-"first_seen": "2026-11-22",
-"last_seen": "2026-11-22",
-"count": 2
-},
-{
-"text": "Generative AI capability -> academic security vulnerability -> administrative resignation",
-"first_seen": "2026-11-22",
-"last_seen": "2026-11-22",
-"count": 2
-},
-{
-"text": "Cross-border law enforcement -> drug network disruption",
-"first_seen": "2026-11-21",
-"last_seen": "2026-11-21",
-"count": 1
-},
-{
-"text": "US protectionist policy -> international data center CapEx restriction",
-"first_seen": "2026-11-21",
-"last_seen": "2026-11-21",
 "count": 1
 }
 ]

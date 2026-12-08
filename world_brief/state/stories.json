@@ -3,10 +3,6 @@
   "first_seen": "2026-10-13",
   "expectations": [
    {
-    "date": "2026-11-27",
-    "text": "Legal treaty text drafting and official signing ceremony"
-   },
-   {
     "date": "2026-11-30",
     "text": "Formal trade agreement execution"
    },
@@ -21,16 +17,16 @@
    {
     "date": "2026-12-06",
     "text": "Formal signing of early-stage India-US bilateral trade agreement"
+   },
+   {
+    "date": "2026-12-08",
+    "text": "Formal signing of early-stage India-US bilateral trade agreement within days"
    }
   ],
   "timeline": [
    {
-    "date": "2026-10-13..2026-11-15",
+    "date": "2026-10-13..2026-11-16",
     "event": "Jaishankar statement; Jaishankar statement on trade deal progress; First tranche finalised; legal drafting underway; First tranche finalised; legal text drafting initiated; Legal drafting underway after first tranche fin"
-   },
-   {
-    "date": "2026-11-16",
-    "event": "Official confirmation of preferential market access"
    },
    {
     "date": "2026-11-19",
@@ -63,17 +59,20 @@
    {
     "date": "2026-12-06",
     "event": "Goyal confirms pact text close to final execution"
+   },
+   {
+    "date": "2026-12-08",
+    "event": "Goyal confirms treaty text near final execution"
    }
   ],
   "title": "India and US Finalize Early Bilateral Trade Tranche",
   "status": "DEVELOPING",
   "stage": "NEGOTIATIONS",
-  "summary": "Commerce Minister Piyush Goyal announced India and the US are finalizing the first phase of a trade agreement to secure lower 17% preferential tariff rates.",
+  "summary": "Commerce Minister Piyush Goyal confirmed India and the US are finalizing the first phase of an early trade agreement to secure 17% preferential tariff caps.",
   "open_questions": [
-   "When will the formal treaty be signed?",
-   "Which specific product lines receive immediate tariff reductions?"
+   "When will the formal treaty signing ceremony take place?"
   ],
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-08"
  },
  "us-tech-market-correction": {
   "first_seen": "2026-11-21",
@@ -136,29 +135,6 @@
   "open_questions": [],
   "last_seen": "2026-11-29"
  },
- "india-nepal-aid": {
-  "first_seen": "2026-11-23",
-  "expectations": [
-   {
-    "date": "2026-11-23",
-    "text": "Implementation of flood recovery projects"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-23",
-    "event": "Aid package announced"
-   }
-  ],
-  "title": "India Announces $1.6 Billion Aid Package for Nepal",
-  "status": "NEW",
-  "stage": "FORMALLY ANNOUNCED",
-  "summary": "India and Nepal finalized a $1.6 billion economic aid package during PM Balendra Shah's visit to New Delhi to support flood recovery.",
-  "open_questions": [
-   "What is the specific timeline for fund disbursement?"
-  ],
-  "last_seen": "2026-11-23"
- },
  "anthropic-ipo-volatility": {
   "first_seen": "2026-11-23",
   "expectations": [
@@ -189,29 +165,6 @@
    "Will tech earnings support trillion-dollar AI valuations?"
   ],
   "last_seen": "2026-11-24"
- },
- "ai-regulation-trend": {
-  "first_seen": "2026-11-23",
-  "expectations": [
-   {
-    "date": "2026-11-23",
-    "text": "Development of international AI policy standards"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-23",
-    "event": "Policy shift announcement"
-   }
-  ],
-  "title": "Australia Moves to Treat AI as Foreign Policy Challenge",
-  "status": "DEVELOPING",
-  "stage": "PROPOSED",
-  "summary": "Australia is moving to treat AI as a key foreign policy issue, citing risks to democratic processes.",
-  "open_questions": [
-   "Will other nations adopt similar frameworks?"
-  ],
-  "last_seen": "2026-11-23"
  },
  "nvidia-huang-return": {
   "first_seen": "2026-11-24",
@@ -782,6 +735,10 @@
    {
     "date": "2026-12-06",
     "text": "Nvidia audit committee report and SEC filing submission"
+   },
+   {
+    "date": "2026-12-08",
+    "text": "Closed-door House Intelligence Committee hearing with CEO Jensen Huang"
    }
   ],
   "timeline": [
@@ -804,17 +761,21 @@
    {
     "date": "2026-12-06",
     "event": "10-Q delay disclosed following CIA Director testimony"
+   },
+   {
+    "date": "2026-12-08",
+    "event": "Nvidia general counsel testimony released by Congress"
    }
   ],
-  "title": "Nvidia Delays 10-Q SEC Filing Amid Scrutiny",
-  "status": "MAJOR CHANGE",
+  "title": "Nvidia Scrutinized Over Undisclosed China Agreements",
+  "status": "DEVELOPING",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Nvidia delayed its 10-Q filing citing material internal control weaknesses, as CIA Director Ratcliffe confirmed intelligence concerns over chip sales to China.",
+  "summary": "Congressional testimony revealed Nvidia made non-public commitments to Chinese regulators, leading to audit delays and investor lawsuits.",
   "open_questions": [
-   "Will SEC or DOJ open formal accounting investigations?",
-   "Will Nvidia executive leadership face restructuring?"
+   "Will SEC or DOJ initiate formal accounting investigations?",
+   "How will CEO Jensen Huang handle upcoming closed House Intelligence testimony?"
   ],
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-08"
  },
  "india-rupee-monthly-gain": {
   "first_seen": "2026-11-30",
@@ -1254,6 +1215,10 @@
    {
     "date": "2026-12-07",
     "text": "Independent operations for both companies"
+   },
+   {
+    "date": "2026-12-08",
+    "text": "Independent operations for both companies going forward"
    }
   ],
   "timeline": [
@@ -1263,13 +1228,13 @@
    }
   ],
   "title": "Tesla and SpaceX Terminate Merger Talks Over Valuation Disagreement",
-  "status": "MAJOR CHANGE",
+  "status": "RESOLVED",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Tesla and SpaceX officially called off talks regarding a history-making mega-merger after failing to reach an agreement on valuation terms.",
+  "summary": "Tesla and SpaceX officially ended merger negotiations after failing to agree on relative share conversion ratios and company valuation terms.",
   "open_questions": [
-   "Will Tesla share prices stabilize following the announcement?"
+   "How will Tesla stock stabilize following the merger collapse?"
   ],
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "invest-telangana-summit-2026": {
   "first_seen": "2026-12-07",
@@ -1339,5 +1304,120 @@
    "What specific tariff reductions will be implemented?"
   ],
   "last_seen": "2026-12-07"
+ },
+ "germany-afd-state-win": {
+  "first_seen": "2026-12-08",
+  "expectations": [
+   {
+    "date": "2026-12-08",
+    "text": "Regional state cabinet formation and local policy adjustments"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-08",
+    "event": "Ulrich Siegmund elected premier of Saxony-Anhalt"
+   }
+  ],
+  "title": "AfD Forms First Far-Right German State Government Since WWII",
+  "status": "NEW",
+  "stage": "IMPLEMENTED",
+  "summary": "Regional lawmakers in Saxony-Anhalt elected AfD candidate Ulrich Siegmund as state premier, marking Germany's first far-right state government since 1945.",
+  "open_questions": [
+   "How will the federal government in Berlin respond to AfD state leadership?"
+  ],
+  "last_seen": "2026-12-08"
+ },
+ "nasa-roman-telescope-images": {
+  "first_seen": "2026-12-08",
+  "expectations": [
+   {
+    "date": "2026-12-08",
+    "text": "Ongoing wide-field dark energy and stellar survey mapping"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-08",
+    "event": "First-light deep space images released"
+   }
+  ],
+  "title": "NASA Releases First Images from Roman Space Telescope",
+  "status": "NEW",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "NASA published debut first-light survey images captured by the Nancy Grace Roman Space Telescope, showing over 300 million stars.",
+  "open_questions": [
+   "What new astronomical discoveries will emerge from the initial survey dataset?"
+  ],
+  "last_seen": "2026-12-08"
+ },
+ "ai-agent-interoperability-standards": {
+  "first_seen": "2026-12-08",
+  "expectations": [
+   {
+    "date": "2026-12-08",
+    "text": "Release of open-source agentic context protocol specifications"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-08",
+    "event": "Joint AI agent interoperability initiative launched"
+   }
+  ],
+  "title": "OpenAI, Microsoft, and Nvidia Form AI Agent Interoperability Standards",
+  "status": "NEW",
+  "stage": "FORMALLY ANNOUNCED",
+  "summary": "Tech giants launched a joint initiative to build open standards for AI agent context sharing and platform interoperability.",
+  "open_questions": [
+   "Which enterprise software vendors will adopt the standards first?"
+  ],
+  "last_seen": "2026-12-08"
+ },
+ "sebi-whatsapp-scam-alert": {
+  "first_seen": "2026-12-08",
+  "expectations": [
+   {
+    "date": "2026-12-08",
+    "text": "Nationwide app update rollout to all WhatsApp users in India"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-08",
+    "event": "Scam Alert tool officially launched in India"
+   }
+  ],
+  "title": "SEBI and Meta Launch WhatsApp Scam Alert in India",
+  "status": "NEW",
+  "stage": "IMPLEMENTED",
+  "summary": "SEBI and Meta introduced an on-device Scam Alert feature on WhatsApp to warn users about potential stock market and investment fraud messages.",
+  "open_questions": [
+   "How effective will the automated alert be in curbing digital investment fraud?"
+  ],
+  "last_seen": "2026-12-08"
+ },
+ "telangana-nipah-alert": {
+  "first_seen": "2026-12-08",
+  "expectations": [
+   {
+    "date": "2026-12-08",
+    "text": "Continued contact tracing and lab sample evaluation"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-08",
+    "event": "21 hospital samples test negative at Gandhi Hospital"
+   }
+  ],
+  "title": "Telangana Steps Up Nipah Surveillance After Suspected Deaths",
+  "status": "NEW",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "Telangana health authorities formed six committees and isolated contacts in Jagtial district following two suspected Nipah virus deaths.",
+  "open_questions": [
+   "Will final reference lab tests confirm Nipah virus in Jagtial?"
+  ],
+  "last_seen": "2026-12-08"
  }
 }
