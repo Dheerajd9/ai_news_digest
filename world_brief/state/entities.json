@@ -42,18 +42,18 @@
 },
 "Nvidia": {
 "first_seen": "2026-10-11",
-"count": 35,
+"count": 36,
 "stories": [
-"anthropic-ipo-prep",
 "nvidia-earnings-volatility",
 "us-tech-market-correction",
 "nvidia-huang-return",
 "nvidia-southeast-asia-halt",
 "nvidia-congressional-hearing",
 "telangana-invest-summit",
-"ai-agent-interoperability-standards"
+"ai-agent-interoperability-standards",
+"us-nvidia-chip-smuggling"
 ],
-"last_seen": "2026-12-08"
+"last_seen": "2026-12-09"
 },
 "US Department of Justice": {
 "first_seen": "2026-10-11",
@@ -224,13 +224,13 @@
 },
 "Meta": {
 "first_seen": "2026-10-12",
-"count": 4,
+"count": 5,
 "stories": [
 "meta-muse-wonder",
 "meta-new-mexico-penalty",
 "sebi-whatsapp-scam-alert"
 ],
-"last_seen": "2026-12-08"
+"last_seen": "2026-12-09"
 },
 "OpenAI": {
 "first_seen": "2026-10-12",
@@ -249,7 +249,7 @@
 },
 "Anthropic": {
 "first_seen": "2026-10-12",
-"count": 43,
+"count": 44,
 "stories": [
 "anthropic-junior-hiring-shift",
 "openai-agents-airgap",
@@ -260,7 +260,7 @@
 "anthropic-crypto-flaw",
 "anthropic-india-lab"
 ],
-"last_seen": "2026-12-06"
+"last_seen": "2026-12-09"
 },
 "Supreme Court of India": {
 "first_seen": "2026-10-12",
@@ -333,7 +333,7 @@
 },
 "Government of India": {
 "first_seen": "2026-10-14",
-"count": 81,
+"count": 82,
 "stories": [
 "india-delimitation-bill",
 "anthropic-india-lab",
@@ -344,7 +344,7 @@
 "india-canada-trade-pact",
 "india-us-trade-talks"
 ],
-"last_seen": "2026-12-08"
+"last_seen": "2026-12-09"
 },
 "S. Jaishankar": {
 "first_seen": "2026-10-14",
@@ -415,7 +415,7 @@
 },
 "SEBI": {
 "first_seen": "2026-10-15",
-"count": 22,
+"count": 23,
 "stories": [
 "razorpay-ipo-approval",
 "sebi-nri-digital-kyc",
@@ -426,7 +426,7 @@
 "sebi-pre-ipo-exchange",
 "sebi-whatsapp-scam-alert"
 ],
-"last_seen": "2026-12-08"
+"last_seen": "2026-12-09"
 },
 "Nirmala Sitharaman": {
 "first_seen": "2026-10-16",
@@ -493,13 +493,13 @@
 },
 "Mark Carney": {
 "first_seen": "2026-10-17",
-"count": 5,
+"count": 6,
 "stories": [
 "canada-express-entry-high-wage",
 "alberta-independence-referendum",
 "india-canada-trade-pact"
 ],
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-09"
 },
 "Air India": {
 "first_seen": "2026-10-17",
@@ -620,14 +620,14 @@
 },
 "Telangana Government": {
 "first_seen": "2026-10-24",
-"count": 5,
+"count": 6,
 "stories": [
 "telangana-drought-response",
 "bayes-cyclone-alert-2026",
 "invest-telangana-summit-2026",
 "telangana-nipah-alert"
 ],
-"last_seen": "2026-12-08"
+"last_seen": "2026-12-09"
 },
 "FPI": {
 "first_seen": "2026-10-25",
@@ -922,18 +922,18 @@
 },
 "US Government": {
 "first_seen": "2026-11-15",
-"count": 35,
+"count": 36,
 "stories": [
-"us-immigrant-medicare-cuts",
 "india-us-trade-talks",
 "starlink-middle-east-conflict",
 "nvidia-congressional-hearing",
 "anthropic-crypto-flaw",
 "us-jobs-nov2026",
 "middle-east-hormuz-clash",
-"us-h1b-audit-2026"
+"us-h1b-audit-2026",
+"us-nvidia-chip-smuggling"
 ],
-"last_seen": "2026-12-08"
+"last_seen": "2026-12-09"
 },
 "NATO": {
 "first_seen": "2026-11-15",
@@ -1345,27 +1345,27 @@
 },
 "Narendra Modi": {
 "first_seen": "2026-12-07",
-"count": 1,
+"count": 2,
 "stories": [
 "india-canada-trade-pact"
 ],
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-09"
 },
 "AfD": {
 "first_seen": "2026-12-08",
-"count": 1,
+"count": 2,
 "stories": [
 "germany-afd-state-win"
 ],
-"last_seen": "2026-12-08"
+"last_seen": "2026-12-09"
 },
 "Germany": {
 "first_seen": "2026-12-08",
-"count": 1,
+"count": 2,
 "stories": [
 "germany-afd-state-win"
 ],
-"last_seen": "2026-12-08"
+"last_seen": "2026-12-09"
 },
 "NASA": {
 "first_seen": "2026-12-08",
@@ -1377,22 +1377,74 @@
 },
 "WhatsApp": {
 "first_seen": "2026-12-08",
-"count": 1,
+"count": 2,
 "stories": [
 "sebi-whatsapp-scam-alert"
 ],
-"last_seen": "2026-12-08"
+"last_seen": "2026-12-09"
 },
 "Health Department": {
 "first_seen": "2026-12-08",
-"count": 1,
+"count": 2,
 "stories": [
 "telangana-nipah-alert"
 ],
-"last_seen": "2026-12-08"
+"last_seen": "2026-12-09"
+},
+"Claude AI": {
+"first_seen": "2026-12-09",
+"count": 1,
+"stories": [
+"anthropic-crypto-flaw"
+],
+"last_seen": "2026-12-09"
+},
+"Megaspeed": {
+"first_seen": "2026-12-09",
+"count": 1,
+"stories": [
+"us-nvidia-chip-smuggling"
+],
+"last_seen": "2026-12-09"
 }
 },
 "connections": [
+{
+"text": "Far-right electoral gains -> regional state control -> federal policy tension",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-09",
+"count": 2
+},
+{
+"text": "Investment fraud surge -> regulatory intervention -> on-device security warning",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-09",
+"count": 2
+},
+{
+"text": "Suspected viral deaths -> health department response -> quarantine and monitoring",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-09",
+"count": 2
+},
+{
+"text": "AI capabilities -> cryptographic vulnerability -> security upgrade",
+"first_seen": "2026-12-03",
+"last_seen": "2026-12-09",
+"count": 4
+},
+{
+"text": "Export controls -> illegal chip diversion -> criminal indictment",
+"first_seen": "2026-12-09",
+"last_seen": "2026-12-09",
+"count": 1
+},
+{
+"text": "Modi-Carney talks -> bilateral trade agreement -> $100 billion investment target",
+"first_seen": "2026-12-09",
+"last_seen": "2026-12-09",
+"count": 1
+},
 {
 "text": "Tesla-SpaceX merger talks -> valuation deadlock -> stock price reaction",
 "first_seen": "2026-12-07",
@@ -1412,12 +1464,6 @@
 "count": 4
 },
 {
-"text": "Far-right electoral gains -> regional state control -> federal policy tension",
-"first_seen": "2026-12-08",
-"last_seen": "2026-12-08",
-"count": 1
-},
-{
 "text": "Wide-field space telescope -> deep sky imaging -> dark energy research",
 "first_seen": "2026-12-08",
 "last_seen": "2026-12-08",
@@ -1425,18 +1471,6 @@
 },
 {
 "text": "AI agent standards -> cross-platform context -> enterprise workflow automation",
-"first_seen": "2026-12-08",
-"last_seen": "2026-12-08",
-"count": 1
-},
-{
-"text": "Investment fraud surge -> regulatory intervention -> on-device security warning",
-"first_seen": "2026-12-08",
-"last_seen": "2026-12-08",
-"count": 1
-},
-{
-"text": "Suspected viral deaths -> health department response -> quarantine and monitoring",
 "first_seen": "2026-12-08",
 "last_seen": "2026-12-08",
 "count": 1
@@ -1464,12 +1498,6 @@
 "first_seen": "2026-12-07",
 "last_seen": "2026-12-07",
 "count": 1
-},
-{
-"text": "AI capabilities -> cryptographic vulnerability -> security upgrade",
-"first_seen": "2026-12-03",
-"last_seen": "2026-12-06",
-"count": 3
 },
 {
 "text": "Labor market contraction -> Fed rate policy -> market valuation",
@@ -1739,18 +1767,6 @@
 "text": "Generative AI capability -> democratic stability -> policy shift",
 "first_seen": "2026-11-23",
 "last_seen": "2026-11-23",
-"count": 1
-},
-{
-"text": "Anthropic IPO drop -> tech sector valuation reassessment -> global equity sell-off",
-"first_seen": "2026-11-22",
-"last_seen": "2026-11-22",
-"count": 2
-},
-{
-"text": "Anthropic IPO -> massive wealth creation -> tech market volatility",
-"first_seen": "2026-11-22",
-"last_seen": "2026-11-22",
 "count": 1
 }
 ]

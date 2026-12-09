@@ -135,106 +135,6 @@
   "open_questions": [],
   "last_seen": "2026-11-29"
  },
- "anthropic-ipo-volatility": {
-  "first_seen": "2026-11-23",
-  "expectations": [
-   {
-    "date": "2026-11-23",
-    "text": "Stabilization of stock price"
-   },
-   {
-    "date": "2026-11-24",
-    "text": "Q4 cloud provider earnings guidance reviews"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-23",
-    "event": "Post-IPO trading"
-   },
-   {
-    "date": "2026-11-24",
-    "event": "Stock dips below IPO price"
-   }
-  ],
-  "title": "Anthropic Post-IPO Slump and Insider Share Sales",
-  "status": "DEVELOPING",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "Anthropic shares slipped below their $83 IPO price as insiders offloaded over $561 million in stock during post-debut trading volatility.",
-  "open_questions": [
-   "Will tech earnings support trillion-dollar AI valuations?"
-  ],
-  "last_seen": "2026-11-24"
- },
- "nvidia-huang-return": {
-  "first_seen": "2026-11-24",
-  "expectations": [
-   {
-    "date": "2026-11-24",
-    "text": "Congressional hearings on executive governance"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-24",
-    "event": "Jensen Huang reinstated as CEO"
-   }
-  ],
-  "title": "Nvidia Reinstates Jensen Huang as CEO After White House Intervention",
-  "status": "MAJOR CHANGE",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "Nvidia board reinstated Jensen Huang as CEO following direct U.S. presidential intervention, sparking a massive Wall Street rally while drawing intense congressional scrutiny.",
-  "open_questions": [
-   "Will Congress pass new restrictions on executive intervention and export rules?"
-  ],
-  "last_seen": "2026-11-24"
- },
- "sebi-ipo-gmp-ban": {
-  "first_seen": "2026-11-24",
-  "expectations": [
-   {
-    "date": "2026-11-24",
-    "text": "Enforced removal of GMP trackers across financial media"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-24",
-    "event": "SEBI issues strict advisory banning GMP publication"
-   }
-  ],
-  "title": "SEBI Bans Publication of IPO Grey Market Premium Figures",
-  "status": "MAJOR CHANGE",
-  "stage": "IMPLEMENTED",
-  "summary": "SEBI ordered market participants and media platforms to immediately halt publishing unofficial IPO Grey Market Premium figures to protect retail investors from fraud.",
-  "open_questions": [
-   "Will unauthorized grey market platforms face immediate legal penalties?"
-  ],
-  "last_seen": "2026-11-24"
- },
- "ukraine-libya-warship-strike": {
-  "first_seen": "2026-11-24",
-  "expectations": [
-   {
-    "date": "2026-11-24",
-    "text": "Heightened Mediterranean naval security patrols"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-24",
-    "event": "Naval drone strike in Libyan port"
-   }
-  ],
-  "title": "Ukraine Strikes Russian Warship in Libya in Geographic War Expansion",
-  "status": "DEVELOPING",
-  "stage": "CONFLICT",
-  "summary": "Ukrainian naval drones successfully struck a Russian warship docked at a naval base in Libya, expanding the conflict into North Africa.",
-  "open_questions": [
-   "How will Russia respond to naval vulnerabilities outside the Black Sea?"
-  ],
-  "last_seen": "2026-11-24"
- },
  "anthropic-ipo-slump": {
   "first_seen": "2026-11-25",
   "expectations": [
@@ -837,6 +737,10 @@
    {
     "date": "2026-12-06",
     "text": "Accelerated corporate adoption of NIST-standard post-quantum cryptography through 2027"
+   },
+   {
+    "date": "2026-12-09",
+    "text": "Accelerated corporate migration to NIST post-quantum encryption standards"
    }
   ],
   "timeline": [
@@ -855,17 +759,20 @@
    {
     "date": "2026-12-06",
     "event": "Joint AI lab statement and NSA post-quantum warning"
+   },
+   {
+    "date": "2026-12-09",
+    "event": "Anthropic updated Usage Policy banning cryptanalysis usage"
    }
   ],
   "title": "AI Models Expose Encryption Flaws, Forcing Post-Quantum Shift",
   "status": "MAJOR CHANGE",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "OpenAI and Anthropic confirmed unreleased AI models discovered weaknesses in standard internet cryptography, accelerating plans to complete post-quantum migration by June 2027.",
+  "summary": "Anthropic officially banned users from using Claude AI to break internet encryption after models demonstrated capabilities to uncover cryptographic flaws.",
   "open_questions": [
-   "How quickly will enterprise networks complete PQC migration?",
-   "Will financial systems experience operational friction during upgrades?"
+   "How quickly will financial networks migrate to post-quantum encryption standards?"
   ],
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-09"
  },
  "kim-china-state-visit": {
   "first_seen": "2026-12-01",
@@ -1288,22 +1195,30 @@
    {
     "date": "2026-12-07",
     "text": "Formal trade pact announcement during Modi's visit"
+   },
+   {
+    "date": "2026-12-09",
+    "text": "Formal trade deal announcement during Modi-Carney bilateral summit"
    }
   ],
   "timeline": [
    {
     "date": "2026-12-07",
     "event": "Trade pact contours finalized ahead of Toronto meeting"
+   },
+   {
+    "date": "2026-12-09",
+    "event": "Diplomatic agreement on key trade contours ahead of summit"
    }
   ],
   "title": "India and Canada Prepare Landmark Trade Agreement",
   "status": "DEVELOPING",
   "stage": "NEGOTIATIONS",
-  "summary": "India and Canada are poised to finalize a bilateral trade agreement targeting $70 billion by 2030 during talks between Modi and Carney.",
+  "summary": "India and Canada are finalizing terms for a bilateral trade pact targeting $100 billion in Canadian investments in India.",
   "open_questions": [
-   "What specific tariff reductions will be implemented?"
+   "What specific tariff reductions will be announced?"
   ],
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-09"
  },
  "germany-afd-state-win": {
   "first_seen": "2026-12-08",
@@ -1311,22 +1226,30 @@
    {
     "date": "2026-12-08",
     "text": "Regional state cabinet formation and local policy adjustments"
+   },
+   {
+    "date": "2026-12-09",
+    "text": "Regional state cabinet formation and state-level policy changes"
    }
   ],
   "timeline": [
    {
     "date": "2026-12-08",
     "event": "Ulrich Siegmund elected premier of Saxony-Anhalt"
+   },
+   {
+    "date": "2026-12-09",
+    "event": "Ulrich Siegmund officially elected premier of Saxony-Anhalt"
    }
   ],
   "title": "AfD Forms First Far-Right German State Government Since WWII",
-  "status": "NEW",
+  "status": "MAJOR CHANGE",
   "stage": "IMPLEMENTED",
-  "summary": "Regional lawmakers in Saxony-Anhalt elected AfD candidate Ulrich Siegmund as state premier, marking Germany's first far-right state government since 1945.",
+  "summary": "Saxony-Anhalt lawmakers elected AfD candidate Ulrich Siegmund as state governor, establishing Germany's first far-right state executive since 1945.",
   "open_questions": [
-   "How will the federal government in Berlin respond to AfD state leadership?"
+   "How will the federal government in Berlin manage policy friction with Saxony-Anhalt?"
   ],
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "nasa-roman-telescope-images": {
   "first_seen": "2026-12-08",
@@ -1380,22 +1303,30 @@
    {
     "date": "2026-12-08",
     "text": "Nationwide app update rollout to all WhatsApp users in India"
+   },
+   {
+    "date": "2026-12-09",
+    "text": "Nationwide app update deployment across Android and iOS"
    }
   ],
   "timeline": [
    {
     "date": "2026-12-08",
     "event": "Scam Alert tool officially launched in India"
+   },
+   {
+    "date": "2026-12-09",
+    "event": "Scam Alert feature officially launched across India"
    }
   ],
   "title": "SEBI and Meta Launch WhatsApp Scam Alert in India",
-  "status": "NEW",
+  "status": "MAJOR CHANGE",
   "stage": "IMPLEMENTED",
-  "summary": "SEBI and Meta introduced an on-device Scam Alert feature on WhatsApp to warn users about potential stock market and investment fraud messages.",
+  "summary": "SEBI and Meta launched an on-device Scam Alert tool on WhatsApp in India to warn users against fraudulent investment chats.",
   "open_questions": [
-   "How effective will the automated alert be in curbing digital investment fraud?"
+   "How effective will automated alerts be in reducing financial fraud rates?"
   ],
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "telangana-nipah-alert": {
   "first_seen": "2026-12-08",
@@ -1403,21 +1334,52 @@
    {
     "date": "2026-12-08",
     "text": "Continued contact tracing and lab sample evaluation"
+   },
+   {
+    "date": "2026-12-09",
+    "text": "Evaluation of isolated contact samples by national reference labs"
    }
   ],
   "timeline": [
    {
     "date": "2026-12-08",
     "event": "21 hospital samples test negative at Gandhi Hospital"
+   },
+   {
+    "date": "2026-12-09",
+    "event": "Palmyra toddy ban enforced and emergency contact isolation expanded"
    }
   ],
   "title": "Telangana Steps Up Nipah Surveillance After Suspected Deaths",
-  "status": "NEW",
+  "status": "DEVELOPING",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Telangana health authorities formed six committees and isolated contacts in Jagtial district following two suspected Nipah virus deaths.",
+  "summary": "Telangana health authorities isolated over 400 contacts and banned palm toddy in Jagtial district after suspected Nipah virus deaths.",
   "open_questions": [
-   "Will final reference lab tests confirm Nipah virus in Jagtial?"
+   "Will final reference laboratory tests confirm Nipah virus in Jagtial?"
   ],
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
+ },
+ "us-nvidia-chip-smuggling": {
+  "first_seen": "2026-12-09",
+  "expectations": [
+   {
+    "date": "2026-12-09",
+    "text": "Further congressional scrutiny and semiconductor export control enforcement"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-09",
+    "event": "Federal criminal indictment filed in US court"
+   }
+  ],
+  "title": "US Indicts Executive for Smuggling Nvidia AI Chips to China",
+  "status": "NEW",
+  "stage": "COURT CASE",
+  "summary": "US Department of Justice charged a Chinese executive with conspiring to illegally route restricted Nvidia AI microchips to Chinese firm Megaspeed.",
+  "open_questions": [
+   "Will US Congress impose tighter export audits on Asian tech distributors?"
+  ],
+  "last_seen": "2026-12-09"
  }
 }
