@@ -1,31 +1,6 @@
 {
  "sent": [
   {
-   "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-   "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-   "at": "2026-12-04T13:11:43+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
-   "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
-   "at": "2026-12-04T13:11:43+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
-   "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
-   "at": "2026-12-04T13:11:43+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
-   "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-   "at": "2026-12-04T13:11:43+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
-   "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
-   "at": "2026-12-04T13:11:43+00:00"
-  },
-  {
    "link": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
    "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
    "at": "2026-12-05T13:13:56+00:00"
@@ -149,6 +124,31 @@
    "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
    "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
    "at": "2026-12-09T13:11:51+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+   "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
+   "at": "2026-12-10T13:11:44+00:00"
+  },
+  {
+   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "at": "2026-12-10T13:11:44+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+   "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
+   "at": "2026-12-10T13:11:44+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+   "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+   "at": "2026-12-10T13:11:44+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+   "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
+   "at": "2026-12-10T13:11:44+00:00"
   }
  ]
 }
