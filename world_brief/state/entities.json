@@ -42,18 +42,18 @@
 },
 "Nvidia": {
 "first_seen": "2026-10-11",
-"count": 36,
+"count": 37,
 "stories": [
-"nvidia-earnings-volatility",
 "us-tech-market-correction",
 "nvidia-huang-return",
 "nvidia-southeast-asia-halt",
 "nvidia-congressional-hearing",
 "telangana-invest-summit",
 "ai-agent-interoperability-standards",
-"us-nvidia-chip-smuggling"
+"us-nvidia-chip-smuggling",
+"nvidia-10q-filing"
 ],
-"last_seen": "2026-12-09"
+"last_seen": "2026-12-10"
 },
 "US Department of Justice": {
 "first_seen": "2026-10-11",
@@ -319,7 +319,7 @@
 },
 "Federal Reserve": {
 "first_seen": "2026-10-14",
-"count": 14,
+"count": 15,
 "stories": [
 "us-cpi-inflation-sept",
 "us-ppi-inflation-sept",
@@ -327,24 +327,25 @@
 "fed-rates-oct-2026",
 "us-jobs-october-2026",
 "us-cpi-inflation-oct-2026",
-"us-jobs-nov2026"
+"us-jobs-nov2026",
+"fed-rate-hike-dec2026"
 ],
-"last_seen": "2026-12-06"
+"last_seen": "2026-12-10"
 },
 "Government of India": {
 "first_seen": "2026-10-14",
-"count": 82,
+"count": 83,
 "stories": [
-"india-delimitation-bill",
 "anthropic-india-lab",
 "rbi-rate-hike-dec2026",
 "pakistan-mine-attack",
 "middle-east-hormuz-clash",
 "telangana-invest-summit",
 "india-canada-trade-pact",
-"india-us-trade-talks"
+"india-us-trade-talks",
+"india-us-trade-g20"
 ],
-"last_seen": "2026-12-09"
+"last_seen": "2026-12-10"
 },
 "S. Jaishankar": {
 "first_seen": "2026-10-14",
@@ -528,11 +529,12 @@
 },
 "Marco Rubio": {
 "first_seen": "2026-10-19",
-"count": 4,
+"count": 5,
 "stories": [
-"india-us-trade-talks"
+"india-us-trade-talks",
+"india-us-trade-g20"
 ],
-"last_seen": "2026-10-23"
+"last_seen": "2026-12-10"
 },
 "Government of Canada": {
 "first_seen": "2026-10-20",
@@ -620,14 +622,14 @@
 },
 "Telangana Government": {
 "first_seen": "2026-10-24",
-"count": 6,
+"count": 7,
 "stories": [
 "telangana-drought-response",
 "bayes-cyclone-alert-2026",
 "invest-telangana-summit-2026",
 "telangana-nipah-alert"
 ],
-"last_seen": "2026-12-09"
+"last_seen": "2026-12-10"
 },
 "FPI": {
 "first_seen": "2026-10-25",
@@ -885,14 +887,15 @@
 },
 "Jensen Huang": {
 "first_seen": "2026-11-08",
-"count": 13,
+"count": 14,
 "stories": [
 "nvidia-huang-probe",
 "nvidia-earnings-volatility",
 "nvidia-huang-return",
-"nvidia-congressional-hearing"
+"nvidia-congressional-hearing",
+"nvidia-10q-filing"
 ],
-"last_seen": "2026-12-08"
+"last_seen": "2026-12-10"
 },
 "US Treasury": {
 "first_seen": "2026-11-11",
@@ -922,18 +925,18 @@
 },
 "US Government": {
 "first_seen": "2026-11-15",
-"count": 36,
+"count": 38,
 "stories": [
-"india-us-trade-talks",
-"starlink-middle-east-conflict",
 "nvidia-congressional-hearing",
 "anthropic-crypto-flaw",
 "us-jobs-nov2026",
 "middle-east-hormuz-clash",
 "us-h1b-audit-2026",
-"us-nvidia-chip-smuggling"
+"us-nvidia-chip-smuggling",
+"fed-rate-hike-dec2026",
+"india-us-trade-g20"
 ],
-"last_seen": "2026-12-09"
+"last_seen": "2026-12-10"
 },
 "NATO": {
 "first_seen": "2026-11-15",
@@ -1385,11 +1388,11 @@
 },
 "Health Department": {
 "first_seen": "2026-12-08",
-"count": 2,
+"count": 3,
 "stories": [
 "telangana-nipah-alert"
 ],
-"last_seen": "2026-12-09"
+"last_seen": "2026-12-10"
 },
 "Claude AI": {
 "first_seen": "2026-12-09",
@@ -1406,9 +1409,47 @@
 "us-nvidia-chip-smuggling"
 ],
 "last_seen": "2026-12-09"
+},
+"South Korea Parliament": {
+"first_seen": "2026-12-10",
+"count": 1,
+"stories": [
+"south-korea-impeachment"
+],
+"last_seen": "2026-12-10"
 }
 },
 "connections": [
+{
+"text": "Trade talks -> preferential tariff rates -> export protection",
+"first_seen": "2026-12-03",
+"last_seen": "2026-12-10",
+"count": 3
+},
+{
+"text": "US rate hike -> stronger dollar -> emerging market currency pressure",
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"count": 1
+},
+{
+"text": "Political crisis -> judicial impeachment -> regional instability",
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"count": 1
+},
+{
+"text": "Chip export probes -> Nvidia filing delay -> congressional grilling",
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"count": 1
+},
+{
+"text": "Suspected viral deaths -> health department response -> quarantine",
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10",
+"count": 1
+},
 {
 "text": "Far-right electoral gains -> regional state control -> federal policy tension",
 "first_seen": "2026-12-08",
@@ -1522,12 +1563,6 @@
 "first_seen": "2026-12-06",
 "last_seen": "2026-12-06",
 "count": 1
-},
-{
-"text": "Trade talks -> preferential tariff rates -> export protection",
-"first_seen": "2026-12-03",
-"last_seen": "2026-12-04",
-"count": 2
 },
 {
 "text": "Strong GDP growth -> higher credit demand -> potential RBI rate hike",
@@ -1744,30 +1779,6 @@
 "first_seen": "2026-11-22",
 "last_seen": "2026-11-23",
 "count": 3
-},
-{
-"text": "Anthropic IPO -> AI valuation scrutiny -> broad tech stock sell-off",
-"first_seen": "2026-11-21",
-"last_seen": "2026-11-23",
-"count": 2
-},
-{
-"text": "India-Nepal diplomatic ties -> regional stability",
-"first_seen": "2026-11-23",
-"last_seen": "2026-11-23",
-"count": 1
-},
-{
-"text": "Anthropic IPO -> tech sector valuation reassessment -> global equity sell-off",
-"first_seen": "2026-11-23",
-"last_seen": "2026-11-23",
-"count": 1
-},
-{
-"text": "Generative AI capability -> democratic stability -> policy shift",
-"first_seen": "2026-11-23",
-"last_seen": "2026-11-23",
-"count": 1
 }
 ]
 }

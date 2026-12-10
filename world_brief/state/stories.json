@@ -135,30 +135,6 @@
   "open_questions": [],
   "last_seen": "2026-11-29"
  },
- "anthropic-ipo-slump": {
-  "first_seen": "2026-11-25",
-  "expectations": [
-   {
-    "date": "2026-11-25",
-    "text": "Secondary market trading stabilization over coming weeks"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-25",
-    "event": "Stock fell below $83 IPO price"
-   }
-  ],
-  "title": "Anthropic Shares Fall Below $83 IPO Price in Post-Debut Slump",
-  "status": "DEVELOPING",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "Anthropic stock plunged below its $83 initial offer price four trading days after its historic Nasdaq listing as early venture backers locked in profits.",
-  "open_questions": [
-   "Will cloud provider earnings support AI stock valuations?",
-   "At what level will institutional buying stabilize the stock?"
-  ],
-  "last_seen": "2026-11-25"
- },
  "us-section-301-tariffs": {
   "first_seen": "2026-11-25",
   "expectations": [
@@ -213,52 +189,6 @@
    "Will federal courts issue an emergency stay halting benefit cutoffs?"
   ],
   "last_seen": "2026-11-29"
- },
- "india-stock-market-rally": {
-  "first_seen": "2026-11-25",
-  "expectations": [
-   {
-    "date": "2026-11-25",
-    "text": "Foreign inflow tracking through upcoming corporate earnings"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-25",
-    "event": "Single-day 1.8% surge following local holiday"
-   }
-  ],
-  "title": "Indian Equities Surge 1.8% as Foreign Investors Return",
-  "status": "MAJOR CHANGE",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "The Sensex jumped 1,502 points to 83,938 and the Nifty 50 surged to 25,819 as heavy foreign fund inflows into banking and tech stocks drove a sharp recovery.",
-  "open_questions": [
-   "Will foreign buying momentum sustain through upcoming US inflation data?"
-  ],
-  "last_seen": "2026-11-25"
- },
- "shenzhou-24-pak-astronaut": {
-  "first_seen": "2026-11-25",
-  "expectations": [
-   {
-    "date": "2026-11-25",
-    "text": "Six-month orbital research mission on board Tiangong"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-25",
-    "event": "Successful docking at Tiangong space station"
-   }
-  ],
-  "title": "China Shenzhou-24 Mission Launches Pakistan's First Astronaut",
-  "status": "NEW",
-  "stage": "OPERATIONAL",
-  "summary": "China successfully launched the Shenzhou-24 crewed spacecraft carrying Pakistani astronaut Muhammad Zeeshan Ali to the Tiangong space station.",
-  "open_questions": [
-   "What joint scientific experiments will the Pakistani astronaut perform on Tiangong?"
-  ],
-  "last_seen": "2026-11-25"
  },
  "nvidia-southeast-asia-halt": {
   "first_seen": "2026-11-26",
@@ -1338,6 +1268,10 @@
    {
     "date": "2026-12-09",
     "text": "Evaluation of isolated contact samples by national reference labs"
+   },
+   {
+    "date": "2026-12-10",
+    "text": "Intensified contact tracing and quarantine protocols"
    }
   ],
   "timeline": [
@@ -1348,16 +1282,20 @@
    {
     "date": "2026-12-09",
     "event": "Palmyra toddy ban enforced and emergency contact isolation expanded"
+   },
+   {
+    "date": "2026-12-10",
+    "event": "Emergency health alert issued"
    }
   ],
-  "title": "Telangana Steps Up Nipah Surveillance After Suspected Deaths",
+  "title": "Telangana Escalates Nipah Surveillance After Fatal Cases",
   "status": "DEVELOPING",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Telangana health authorities isolated over 400 contacts and banned palm toddy in Jagtial district after suspected Nipah virus deaths.",
+  "summary": "Telangana Chief Minister Revanth Reddy ordered strict containment and surveillance after five Nipah-related deaths were reported in the state.",
   "open_questions": [
-   "Will final reference laboratory tests confirm Nipah virus in Jagtial?"
+   "Will reference lab tests confirm broader transmission?"
   ],
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "us-nvidia-chip-smuggling": {
   "first_seen": "2026-12-09",
@@ -1381,5 +1319,97 @@
    "Will US Congress impose tighter export audits on Asian tech distributors?"
   ],
   "last_seen": "2026-12-09"
+ },
+ "fed-rate-hike-dec2026": {
+  "first_seen": "2026-12-10",
+  "expectations": [
+   {
+    "date": "2026-12-10",
+    "text": "Rate increase delivered despite executive pressure"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-10",
+    "event": "FOMC rate hike announced"
+   }
+  ],
+  "title": "US Federal Reserve Raises Interest Rates and Signals More Hikes",
+  "status": "MAJOR CHANGE",
+  "stage": "EFFECTIVE",
+  "summary": "The US Federal Reserve raised benchmark interest rates by 0.25 percentage points and signaled at least two more rate hikes to combat persistent inflation, drawing criticism from President Trump.",
+  "open_questions": [
+   "Will subsequent CPI data force further rate increases in early 2027?"
+  ],
+  "last_seen": "2026-12-10"
+ },
+ "south-korea-impeachment": {
+  "first_seen": "2026-12-10",
+  "expectations": [
+   {
+    "date": "2026-12-10",
+    "text": "Political turmoil following emergency rule disputes"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-10",
+    "event": "Impeachment motion passed"
+   }
+  ],
+  "title": "South Korea Parliament Impeaches Supreme Court Chief Justice",
+  "status": "NEW",
+  "stage": "APPROVED/PASSED",
+  "summary": "South Korea's parliament approved a historic motion to impeach the Supreme Court chief justice over martial law cases.",
+  "open_questions": [
+   "How will the judiciary respond to the constitutional crisis?"
+  ],
+  "last_seen": "2026-12-10"
+ },
+ "nvidia-10q-filing": {
+  "first_seen": "2026-12-10",
+  "expectations": [
+   {
+    "date": "2026-12-10",
+    "text": "Filing completed but regulatory scrutiny continues"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-10",
+    "event": "Delayed 10-Q filed with SEC"
+   }
+  ],
+  "title": "Nvidia Files Delayed 10-Q and Cuts CEO Jensen Huang's Salary",
+  "status": "DEVELOPING",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "Nvidia filed its delayed quarterly 10-Q disclosing subpoena risks and chip smuggling investigations, while CEO Jensen Huang's salary was reduced to $1.",
+  "open_questions": [
+   "What will be the outcome of congressional hearings and SEC probes?"
+  ],
+  "last_seen": "2026-12-10"
+ },
+ "india-us-trade-g20": {
+  "first_seen": "2026-12-10",
+  "expectations": [
+   {
+    "date": "2026-12-10",
+    "text": "Negotiations continuing past G20 summit"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-10",
+    "event": "Trade announcement deferred"
+   }
+  ],
+  "title": "US States India Trade Deal Not Scheduled for G20 Announcement",
+  "status": "DEVELOPING",
+  "stage": "NEGOTIATIONS",
+  "summary": "US Secretary of State Marco Rubio stated that a bilateral trade deal with India is not ready for announcement at the G20 summit.",
+  "open_questions": [
+   "When will the formal trade treaty text be finalized?"
+  ],
+  "last_seen": "2026-12-10"
  }
 }
