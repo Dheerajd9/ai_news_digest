@@ -135,38 +135,6 @@
   "open_questions": [],
   "last_seen": "2026-11-29"
  },
- "us-section-301-tariffs": {
-  "first_seen": "2026-11-25",
-  "expectations": [
-   {
-    "date": "2026-11-25",
-    "text": "Formal publication of Section 301 findings by US Trade Representative"
-   },
-   {
-    "date": "2026-11-26",
-    "text": "Formal trade negotiations between New Delhi and Washington"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-25",
-    "event": "Draft report recommending higher duties on 16 economies"
-   },
-   {
-    "date": "2026-11-26",
-    "event": "USTR formalizes tariff proposal structure"
-   }
-  ],
-  "title": "US Proposes 25% Tariffs on India and 14 Trade Partners",
-  "status": "DEVELOPING",
-  "stage": "PROPOSED",
-  "summary": "The USTR proposed 25% Section 301 tariffs on India and 13 other trading partners, offering a 17% rate if trade pacts are finalized.",
-  "open_questions": [
-   "Which specific export categories will face immediate duties?",
-   "Will India finalize a bilateral trade agreement to secure the 17% rate?"
-  ],
-  "last_seen": "2026-11-26"
- },
  "us-immigrant-medicare-cuts": {
   "first_seen": "2026-11-25",
   "expectations": [
@@ -189,53 +157,6 @@
    "Will federal courts issue an emergency stay halting benefit cutoffs?"
   ],
   "last_seen": "2026-11-29"
- },
- "nvidia-southeast-asia-halt": {
-  "first_seen": "2026-11-26",
-  "expectations": [
-   {
-    "date": "2026-11-26",
-    "text": "Secondary market rerouting of high-end AI accelerators"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-26",
-    "event": "Nvidia issues shipment suspension to regional dealers"
-   }
-  ],
-  "title": "Nvidia Halts AI Server Shipments to Four Southeast Asian Countries",
-  "status": "NEW",
-  "stage": "IMPLEMENTED",
-  "summary": "Nvidia instructed hardware partners to halt server shipments to Malaysia, Singapore, Thailand, and Indonesia following tighter US export controls.",
-  "open_questions": [
-   "Where will displaced B300 chips be redirected?",
-   "How will regional data center projects adapt?"
-  ],
-  "last_seen": "2026-11-26"
- },
- "supreme-court-bank-sanctions": {
-  "first_seen": "2026-11-26",
-  "expectations": [
-   {
-    "date": "2026-11-26",
-    "text": "Compliance hearings in the Supreme Court"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-26",
-    "event": "Supreme Court direct summons issued to bank chiefs"
-   }
-  ],
-  "title": "Supreme Court Orders Bank Chiefs to Grant Sanctions or Appear",
-  "status": "DEVELOPING",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "The Supreme Court directed the heads of HDFC Bank and ICICI Bank to grant prosecution sanctions in the subvention scam or appear personally.",
-  "open_questions": [
-   "Will bank executives grant the required prosecution sanctions?"
-  ],
-  "last_seen": "2026-11-26"
  },
  "apple-hyderabad-store": {
   "first_seen": "2026-11-26",
@@ -551,10 +472,6 @@
   "first_seen": "2026-11-30",
   "expectations": [
    {
-    "date": "2026-11-30",
-    "text": "Congressional testimony outcomes"
-   },
-   {
     "date": "2026-12-02",
     "text": "Congressional hearings on export control enforcement"
    },
@@ -569,6 +486,10 @@
    {
     "date": "2026-12-08",
     "text": "Closed-door House Intelligence Committee hearing with CEO Jensen Huang"
+   },
+   {
+    "date": "2026-12-11",
+    "text": "Stricter export licensing rules from Washington"
    }
   ],
   "timeline": [
@@ -595,17 +516,20 @@
    {
     "date": "2026-12-08",
     "event": "Nvidia general counsel testimony released by Congress"
+   },
+   {
+    "date": "2026-12-11",
+    "event": "Nvidia shifts high-end AI chips to lease-only model"
    }
   ],
-  "title": "Nvidia Scrutinized Over Undisclosed China Agreements",
-  "status": "DEVELOPING",
+  "title": "Nvidia Switches to Hardware Leasing After Capitol Hill Scrutiny",
+  "status": "MAJOR CHANGE",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Congressional testimony revealed Nvidia made non-public commitments to Chinese regulators, leading to audit delays and investor lawsuits.",
+  "summary": "Nvidia announced it will lease rather than sell Vera Rubin systems to curb unauthorized chip diversion to China following closed-door congressional hearings.",
   "open_questions": [
-   "Will SEC or DOJ initiate formal accounting investigations?",
-   "How will CEO Jensen Huang handle upcoming closed House Intelligence testimony?"
+   "Will the US Commerce Department mandate telemetry monitoring on all AI chips?"
   ],
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-11"
  },
  "india-rupee-monthly-gain": {
   "first_seen": "2026-11-30",
@@ -1102,22 +1026,31 @@
    {
     "date": "2026-12-07",
     "text": "Knesset confidence vote this week"
+   },
+   {
+    "date": "2026-12-11",
+    "text": "Cabinet handover and diplomatic re-engagement with Washington"
    }
   ],
   "timeline": [
    {
     "date": "2026-12-07",
     "event": "Eisenkot claims formation of new coalition government"
+   },
+   {
+    "date": "2026-12-11",
+    "event": "Eisenkot officially becomes Prime Minister"
    }
   ],
-  "title": "Gadi Eisenkot Announces New Israeli Government to Oust Netanyahu",
-  "status": "DEVELOPING",
-  "stage": "PROPOSED",
-  "summary": "Former military chief Gadi Eisenkot announced he has formed an emergency government coalition to unseat Benjamin Netanyahu, awaiting Knesset approval.",
+  "title": "Gadi Eisenkot Becomes Israel PM Ousting Netanyahu",
+  "status": "MAJOR CHANGE",
+  "stage": "IMPLEMENTED",
+  "summary": "Gadi Eisenkot took office as Prime Minister of Israel after assembling a coalition that unseated Benjamin Netanyahu, prompting a 7% collapse in crude oil prices on peace hopes.",
   "open_questions": [
-   "Will the new government survive the Knesset vote of confidence?"
+   "Will Netanyahu's protest calls disrupt the new coalition?",
+   "How quickly will ceasefire talks progress in Gaza?"
   ],
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-11"
  },
  "india-canada-trade-pact": {
   "first_seen": "2026-12-07",
@@ -1129,6 +1062,10 @@
    {
     "date": "2026-12-09",
     "text": "Formal trade deal announcement during Modi-Carney bilateral summit"
+   },
+   {
+    "date": "2026-12-11",
+    "text": "Signing of early harvest trade framework"
    }
   ],
   "timeline": [
@@ -1139,16 +1076,20 @@
    {
     "date": "2026-12-09",
     "event": "Diplomatic agreement on key trade contours ahead of summit"
+   },
+   {
+    "date": "2026-12-11",
+    "event": "Modi arrives in Canada following Czech Republic visit"
    }
   ],
-  "title": "India and Canada Prepare Landmark Trade Agreement",
+  "title": "Modi Visits Canada to Seal $100 Billion Bilateral Trade Framework",
   "status": "DEVELOPING",
   "stage": "NEGOTIATIONS",
-  "summary": "India and Canada are finalizing terms for a bilateral trade pact targeting $100 billion in Canadian investments in India.",
+  "summary": "Prime Minister Narendra Modi arrived in Canada for bilateral summits with Mark Carney to finalize a free trade pact targeting $100 billion in investments.",
   "open_questions": [
-   "What specific tariff reductions will be announced?"
+   "What specific tariff reductions will be included in the final communique?"
   ],
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "germany-afd-state-win": {
   "first_seen": "2026-12-08",
@@ -1272,6 +1213,10 @@
    {
     "date": "2026-12-10",
     "text": "Intensified contact tracing and quarantine protocols"
+   },
+   {
+    "date": "2026-12-11",
+    "text": "Ongoing contact quarantine and negative follow-up testing"
    }
   ],
   "timeline": [
@@ -1286,16 +1231,20 @@
    {
     "date": "2026-12-10",
     "event": "Emergency health alert issued"
+   },
+   {
+    "date": "2026-12-11",
+    "event": "Containment perimeters established in two Jagtial villages"
    }
   ],
-  "title": "Telangana Escalates Nipah Surveillance After Fatal Cases",
+  "title": "Telangana Confines Nipah to Jagtial and Karimnagar",
   "status": "DEVELOPING",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Telangana Chief Minister Revanth Reddy ordered strict containment and surveillance after five Nipah-related deaths were reported in the state.",
+  "summary": "Telangana health authorities deployed police checkposts around two Jagtial villages, confirming six cases are strictly quarantined with no infections in Hyderabad.",
   "open_questions": [
-   "Will reference lab tests confirm broader transmission?"
+   "Will isolated contacts complete the 21-day incubation period without transmission?"
   ],
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-11"
  },
  "us-nvidia-chip-smuggling": {
   "first_seen": "2026-12-09",
@@ -1326,22 +1275,30 @@
    {
     "date": "2026-12-10",
     "text": "Rate increase delivered despite executive pressure"
+   },
+   {
+    "date": "2026-12-11",
+    "text": "Hawkish monetary policy stance through Q1 2027"
    }
   ],
   "timeline": [
    {
     "date": "2026-12-10",
     "event": "FOMC rate hike announced"
+   },
+   {
+    "date": "2026-12-11",
+    "event": "November CPI held at 3.7% sparking Wall Street slump"
    }
   ],
-  "title": "US Federal Reserve Raises Interest Rates and Signals More Hikes",
-  "status": "MAJOR CHANGE",
-  "stage": "EFFECTIVE",
-  "summary": "The US Federal Reserve raised benchmark interest rates by 0.25 percentage points and signaled at least two more rate hikes to combat persistent inflation, drawing criticism from President Trump.",
+  "title": "Sticky November Inflation Drives Wall Street Selloff",
+  "status": "DEVELOPING",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "US November CPI stayed sticky at 3.7%, driving a 3% plunge across major US stock indices and reinforcing expectations of higher-for-longer interest rates.",
   "open_questions": [
-   "Will subsequent CPI data force further rate increases in early 2027?"
+   "Will the Fed implement further interest rate hikes in early 2027?"
   ],
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-11"
  },
  "south-korea-impeachment": {
   "first_seen": "2026-12-10",
@@ -1411,5 +1368,28 @@
    "When will the formal trade treaty text be finalized?"
   ],
   "last_seen": "2026-12-10"
+ },
+ "us-h1b-wage-rule": {
+  "first_seen": "2026-12-11",
+  "expectations": [
+   {
+    "date": "2026-12-11",
+    "text": "Legal challenges filed in US federal district courts"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-11",
+    "event": "Final DOL rule published raising H-1B wage minimums"
+   }
+  ],
+  "title": "US Hikes H-1B Prevailing Wages and Halts Kroger Green Cards",
+  "status": "NEW",
+  "stage": "APPROVED/PASSED",
+  "summary": "The US Department of Labor finalized steep increases to H-1B prevailing wage thresholds effective February 2027, while Kroger was barred from green card sponsorships.",
+  "open_questions": [
+   "Will industry groups secure a preliminary injunction against the wage rule?"
+  ],
+  "last_seen": "2026-12-11"
  }
 }
