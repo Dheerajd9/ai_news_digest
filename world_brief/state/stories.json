@@ -158,31 +158,6 @@
   ],
   "last_seen": "2026-11-29"
  },
- "apple-hyderabad-store": {
-  "first_seen": "2026-11-26",
-  "expectations": [
-   {
-    "date": "2026-11-26",
-    "text": "Store opening and retail expansion in South India"
-   },
-   {
-    "date": "2026-11-27",
-    "text": "Retail store opening on Dec 10"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-26",
-    "event": "Official opening date announced for Dec 10"
-   }
-  ],
-  "title": "Apple to Open First Store in Hyderabad on Dec 10",
-  "status": "DEVELOPING",
-  "stage": "CONSTRUCTION STARTED",
-  "summary": "Apple confirmed its 7th India retail store will open in Hyderabad on Dec 10.",
-  "open_questions": [],
-  "last_seen": "2026-11-27"
- },
  "spacex-orbital-data-center": {
   "first_seen": "2026-11-26",
   "expectations": [
@@ -267,24 +242,6 @@
    "How many roles in India and Europe will be directly affected?"
   ],
   "last_seen": "2026-11-29"
- },
- "swiss-ai-cyberattacks": {
-  "first_seen": "2026-11-27",
-  "expectations": [
-   {
-    "date": "2026-11-27",
-    "text": "Government mandates for AI-resistant cybersecurity protocols"
-   }
-  ],
-  "timeline": [],
-  "title": "AI Agents Breach Swiss Critical Infrastructure Systems",
-  "status": "NEW",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "Swiss cybersecurity agency confirmed threat actors used autonomous AI agents in 5 attacks on critical infrastructure, breaching 4 systems.",
-  "open_questions": [
-   "Which specific infrastructure sectors were compromised?"
-  ],
-  "last_seen": "2026-11-27"
  },
  "openai-apple-lawsuit": {
   "first_seen": "2026-11-28",
@@ -970,33 +927,6 @@
   ],
   "last_seen": "2026-12-06"
  },
- "tesla-spacex-merger-off": {
-  "first_seen": "2026-12-07",
-  "expectations": [
-   {
-    "date": "2026-12-07",
-    "text": "Independent operations for both companies"
-   },
-   {
-    "date": "2026-12-08",
-    "text": "Independent operations for both companies going forward"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-07",
-    "event": "Merger talks officially terminated"
-   }
-  ],
-  "title": "Tesla and SpaceX Terminate Merger Talks Over Valuation Disagreement",
-  "status": "RESOLVED",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "Tesla and SpaceX officially ended merger negotiations after failing to agree on relative share conversion ratios and company valuation terms.",
-  "open_questions": [
-   "How will Tesla stock stabilize following the merger collapse?"
-  ],
-  "last_seen": "2026-12-08"
- },
  "invest-telangana-summit-2026": {
   "first_seen": "2026-12-07",
   "expectations": [
@@ -1030,6 +960,10 @@
    {
     "date": "2026-12-11",
     "text": "Cabinet handover and diplomatic re-engagement with Washington"
+   },
+   {
+    "date": "2026-12-12",
+    "text": "Eisenkot White House visit to Washington"
    }
   ],
   "timeline": [
@@ -1040,17 +974,20 @@
    {
     "date": "2026-12-11",
     "event": "Eisenkot officially becomes Prime Minister"
+   },
+   {
+    "date": "2026-12-12",
+    "event": "Brent crude falls to $84.77 on de-escalation expectations"
    }
   ],
-  "title": "Gadi Eisenkot Becomes Israel PM Ousting Netanyahu",
+  "title": "Gadi Eisenkot Becomes Israel PM Lowering Regional War Risk",
   "status": "MAJOR CHANGE",
   "stage": "IMPLEMENTED",
-  "summary": "Gadi Eisenkot took office as Prime Minister of Israel after assembling a coalition that unseated Benjamin Netanyahu, prompting a 7% collapse in crude oil prices on peace hopes.",
+  "summary": "Prime Minister Gadi Eisenkot took office in Israel, lowering market fears of strikes on Iran and driving a 6% plunge in crude oil.",
   "open_questions": [
-   "Will Netanyahu's protest calls disrupt the new coalition?",
-   "How quickly will ceasefire talks progress in Gaza?"
+   "Will ceasefire negotiations in Gaza progress under Eisenkot?"
   ],
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "india-canada-trade-pact": {
   "first_seen": "2026-12-07",
@@ -1066,6 +1003,10 @@
    {
     "date": "2026-12-11",
     "text": "Signing of early harvest trade framework"
+   },
+   {
+    "date": "2026-12-12",
+    "text": "Finalization of early harvest trade treaty in early 2027"
    }
   ],
   "timeline": [
@@ -1080,16 +1021,20 @@
    {
     "date": "2026-12-11",
     "event": "Modi arrives in Canada following Czech Republic visit"
+   },
+   {
+    "date": "2026-12-12",
+    "event": "Signing of mobility and customs agreements in Toronto"
    }
   ],
-  "title": "Modi Visits Canada to Seal $100 Billion Bilateral Trade Framework",
-  "status": "DEVELOPING",
-  "stage": "NEGOTIATIONS",
-  "summary": "Prime Minister Narendra Modi arrived in Canada for bilateral summits with Mark Carney to finalize a free trade pact targeting $100 billion in investments.",
+  "title": "Modi and Carney Reset Ties with Trade and Mobility Accords",
+  "status": "MAJOR CHANGE",
+  "stage": "SIGNED/FINALIZED",
+  "summary": "Prime Minister Narendra Modi visited Canada to sign bilateral mobility, student, and trade pacts targeting $100 billion in investments.",
   "open_questions": [
-   "What specific tariff reductions will be included in the final communique?"
+   "What specific tariff exemptions will feature in the final CEPA treaty?"
   ],
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "germany-afd-state-win": {
   "first_seen": "2026-12-08",
@@ -1217,6 +1162,10 @@
    {
     "date": "2026-12-11",
     "text": "Ongoing contact quarantine and negative follow-up testing"
+   },
+   {
+    "date": "2026-12-12",
+    "text": "Completion of 21-day incubation monitoring in Jagtial"
    }
   ],
   "timeline": [
@@ -1235,16 +1184,20 @@
    {
     "date": "2026-12-11",
     "event": "Containment perimeters established in two Jagtial villages"
+   },
+   {
+    "date": "2026-12-12",
+    "event": "78 patient samples confirm negative for Nipah virus"
    }
   ],
-  "title": "Telangana Confines Nipah to Jagtial and Karimnagar",
-  "status": "DEVELOPING",
+  "title": "Telangana Nipah Samples Test Negative as Containment Holds",
+  "status": "RESOLVED",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Telangana health authorities deployed police checkposts around two Jagtial villages, confirming six cases are strictly quarantined with no infections in Hyderabad.",
+  "summary": "All 78 samples tested negative in Telangana, confirming containment protocols prevented any spread to Hyderabad.",
   "open_questions": [
-   "Will isolated contacts complete the 21-day incubation period without transmission?"
+   "Will quarantined contacts complete the observation window without incident?"
   ],
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "us-nvidia-chip-smuggling": {
   "first_seen": "2026-12-09",
@@ -1391,5 +1344,120 @@
    "Will industry groups secure a preliminary injunction against the wage rule?"
   ],
   "last_seen": "2026-12-11"
+ },
+ "us-government-shutdown-averted": {
+  "first_seen": "2026-12-12",
+  "expectations": [
+   {
+    "date": "2026-12-12",
+    "text": "New spending deadline in mid-March 2027"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-12",
+    "event": "Senate passed funding bill sending it to President Trump"
+   }
+  ],
+  "title": "US Senate Passes Stopgap Bill Averting Federal Shutdown",
+  "status": "RESOLVED",
+  "stage": "APPROVED/PASSED",
+  "summary": "The US Senate approved a stopgap spending bill by 82-14 funding federal agencies through mid-March 2027.",
+  "open_questions": [
+   "Will Congress reach a comprehensive FY27 omnibus agreement before mid-March?"
+  ],
+  "last_seen": "2026-12-12"
+ },
+ "serbia-factory-explosion": {
+  "first_seen": "2026-12-12",
+  "expectations": [
+   {
+    "date": "2026-12-12",
+    "text": "Forensic investigation findings from Serbian authorities"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-12",
+    "event": "Explosion causes widespread structural damage across Barič"
+   }
+  ],
+  "title": "Explosion at Serbian Munitions Plant Kills 7 and Injures Over 1,000",
+  "status": "NEW",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "A massive detonation at the Prva Iskra explosives plant in Barič, Serbia killed at least 7 people and injured over 1,000.",
+  "open_questions": [
+   "Will the investigation uncover evidence of sabotage or industrial failure?"
+  ],
+  "last_seen": "2026-12-12"
+ },
+ "anthropic-nasdaq-100": {
+  "first_seen": "2026-12-12",
+  "expectations": [
+   {
+    "date": "2026-12-12",
+    "text": "Mandatory index fund buying on December 21"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-12",
+    "event": "Nasdaq announces Anthropic index addition effective Dec 21"
+   }
+  ],
+  "title": "Anthropic Selected to Join Nasdaq 100 Benchmark",
+  "status": "NEW",
+  "stage": "FORMALLY ANNOUNCED",
+  "summary": "Anthropic PBC will enter the Nasdaq 100 index on December 21, replacing CoreWeave during the benchmark reconstitution.",
+  "open_questions": [
+   "How much passive index capital will flow into Anthropic stock upon entry?"
+  ],
+  "last_seen": "2026-12-12"
+ },
+ "openai-gpt-astra-revenue": {
+  "first_seen": "2026-12-12",
+  "expectations": [
+   {
+    "date": "2026-12-12",
+    "text": "Initial developer adoption metrics for GPT-6.3 Astra"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-12",
+    "event": "Release of GPT-6.3 Astra reasoning model"
+   }
+  ],
+  "title": "OpenAI Unveils GPT-6.3 Astra Amid Internal Revenue Shortfall",
+  "status": "NEW",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "OpenAI launched GPT-6.3 Astra while internal disclosures revealed a 42% revenue shortfall in November product sales ahead of planned 2027 IPO.",
+  "open_questions": [
+   "Will revenue misses impact OpenAI's planned early 2027 public listing valuation?"
+  ],
+  "last_seen": "2026-12-12"
+ },
+ "state-cyberattack-emergency": {
+  "first_seen": "2026-12-12",
+  "expectations": [
+   {
+    "date": "2026-12-12",
+    "text": "Federal cybersecurity agency technical attribution report"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-12",
+    "event": "First US state declares cyber emergency over benefit systems"
+   }
+  ],
+  "title": "Maryland Declares Emergency Over Automated Benefit Cyberattacks",
+  "status": "NEW",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "Maryland declared a state of emergency as cyberattacks disrupted unemployment insurance portals across more than a dozen US states.",
+  "open_questions": [
+   "Which foreign or domestic actor orchestrated the state IT attacks?"
+  ],
+  "last_seen": "2026-12-12"
  }
 }

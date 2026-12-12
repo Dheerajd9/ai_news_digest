@@ -2,16 +2,17 @@
 "entities": {
 "Donald Trump": {
 "first_seen": "2026-10-11",
-"count": 9,
+"count": 10,
 "stories": [
 "russia-ukraine-energy-truce",
 "russia-diesel-sanctions",
 "russia-oil-sanctions-waiver",
 "us-white-house-chief-of-staff",
 "trilateral-us-china-russia-summit",
-"trump-data-center-tax-proposal"
+"trump-data-center-tax-proposal",
+"us-government-shutdown-averted"
 ],
-"last_seen": "2026-11-21"
+"last_seen": "2026-12-12"
 },
 "Ukraine": {
 "first_seen": "2026-10-11",
@@ -225,33 +226,33 @@
 },
 "OpenAI": {
 "first_seen": "2026-10-12",
-"count": 22,
+"count": 23,
 "stories": [
-"openai-gpt-6-cyber",
 "openai-11b-funding",
 "openai-chatgpt-wallet",
 "openai-apple-lawsuit",
 "openai-revenue-slowdown",
 "anthropic-crypto-flaw",
 "telangana-invest-summit",
-"ai-agent-interoperability-standards"
+"ai-agent-interoperability-standards",
+"openai-gpt-astra-revenue"
 ],
-"last_seen": "2026-12-08"
+"last_seen": "2026-12-12"
 },
 "Anthropic": {
 "first_seen": "2026-10-12",
-"count": 44,
+"count": 45,
 "stories": [
-"anthropic-junior-hiring-shift",
 "openai-agents-airgap",
 "anthropic-power-generators",
 "us-tech-market-correction",
 "anthropic-ipo-volatility",
 "anthropic-ipo-slump",
 "anthropic-crypto-flaw",
-"anthropic-india-lab"
+"anthropic-india-lab",
+"anthropic-nasdaq-100"
 ],
-"last_seen": "2026-12-09"
+"last_seen": "2026-12-12"
 },
 "Supreme Court of India": {
 "first_seen": "2026-10-12",
@@ -325,7 +326,7 @@
 },
 "Government of India": {
 "first_seen": "2026-10-14",
-"count": 84,
+"count": 85,
 "stories": [
 "anthropic-india-lab",
 "rbi-rate-hike-dec2026",
@@ -336,7 +337,7 @@
 "india-us-trade-talks",
 "india-us-trade-g20"
 ],
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-12"
 },
 "S. Jaishankar": {
 "first_seen": "2026-10-14",
@@ -471,7 +472,7 @@
 },
 "Nasdaq": {
 "first_seen": "2026-10-17",
-"count": 32,
+"count": 33,
 "stories": [
 "oil-spike-market-drop",
 "anthropic-ipo-prep",
@@ -479,19 +480,20 @@
 "us-tech-market-correction",
 "anthropic-ipo-volatility",
 "anthropic-ipo-slump",
-"openai-revenue-slowdown"
+"openai-revenue-slowdown",
+"anthropic-nasdaq-100"
 ],
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-12"
 },
 "Mark Carney": {
 "first_seen": "2026-10-17",
-"count": 7,
+"count": 8,
 "stories": [
 "canada-express-entry-high-wage",
 "alberta-independence-referendum",
 "india-canada-trade-pact"
 ],
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-12"
 },
 "Air India": {
 "first_seen": "2026-10-17",
@@ -613,14 +615,14 @@
 },
 "Telangana Government": {
 "first_seen": "2026-10-24",
-"count": 8,
+"count": 9,
 "stories": [
 "telangana-drought-response",
 "bayes-cyclone-alert-2026",
 "invest-telangana-summit-2026",
 "telangana-nipah-alert"
 ],
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-12"
 },
 "FPI": {
 "first_seen": "2026-10-25",
@@ -784,15 +786,16 @@
 },
 "US Congress": {
 "first_seen": "2026-11-02",
-"count": 17,
+"count": 18,
 "stories": [
 "us-midterms-2026",
 "nvidia-huang-probe",
 "india-us-trade-talks",
 "trilateral-us-china-russia-summit",
-"nvidia-congressional-hearing"
+"nvidia-congressional-hearing",
+"us-government-shutdown-averted"
 ],
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-12"
 },
 "Democratic Party": {
 "first_seen": "2026-11-02",
@@ -858,13 +861,13 @@
 },
 "Gadi Eisenkot": {
 "first_seen": "2026-11-08",
-"count": 4,
+"count": 5,
 "stories": [
 "israel-coalition-eisenkot",
 "israel-unity-government-talks",
 "israel-eisenkot-government"
 ],
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-12"
 },
 "Benjamin Netanyahu": {
 "first_seen": "2026-11-08",
@@ -916,18 +919,18 @@
 },
 "US Government": {
 "first_seen": "2026-11-15",
-"count": 41,
+"count": 42,
 "stories": [
-"us-jobs-nov2026",
 "middle-east-hormuz-clash",
 "us-h1b-audit-2026",
 "us-nvidia-chip-smuggling",
 "fed-rate-hike-dec2026",
 "india-us-trade-g20",
 "israel-eisenkot-government",
-"us-h1b-wage-rule"
+"us-h1b-wage-rule",
+"state-cyberattack-emergency"
 ],
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-12"
 },
 "NATO": {
 "first_seen": "2026-11-15",
@@ -952,22 +955,6 @@
 "trilateral-us-china-russia-summit"
 ],
 "last_seen": "2026-11-19"
-},
-"AMD": {
-"first_seen": "2026-11-20",
-"count": 1,
-"stories": [
-"anthropic-ipo-prep"
-],
-"last_seen": "2026-11-20"
-},
-"UN": {
-"first_seen": "2026-11-20",
-"count": 1,
-"stories": [
-"myanmar-rohingya-icj-ruling"
-],
-"last_seen": "2026-11-20"
 },
 "NCB": {
 "first_seen": "2026-11-21",
@@ -1242,12 +1229,12 @@
 },
 "Israel": {
 "first_seen": "2026-11-29",
-"count": 2,
+"count": 3,
 "stories": [
 "israel-unity-government-talks",
 "israel-eisenkot-government"
 ],
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-12"
 },
 "Japan": {
 "first_seen": "2026-11-30",
@@ -1316,11 +1303,11 @@
 },
 "Narendra Modi": {
 "first_seen": "2026-12-07",
-"count": 3,
+"count": 4,
 "stories": [
 "india-canada-trade-pact"
 ],
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-12"
 },
 "AfD": {
 "first_seen": "2026-12-08",
@@ -1356,11 +1343,11 @@
 },
 "Health Department": {
 "first_seen": "2026-12-08",
-"count": 4,
+"count": 5,
 "stories": [
 "telangana-nipah-alert"
 ],
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-12"
 },
 "Claude AI": {
 "first_seen": "2026-12-09",
@@ -1393,9 +1380,97 @@
 "us-h1b-wage-rule"
 ],
 "last_seen": "2026-12-11"
+},
+"US Senate": {
+"first_seen": "2026-12-12",
+"count": 1,
+"stories": [
+"us-government-shutdown-averted"
+],
+"last_seen": "2026-12-12"
+},
+"Brent crude": {
+"first_seen": "2026-12-12",
+"count": 1,
+"stories": [
+"israel-eisenkot-government"
+],
+"last_seen": "2026-12-12"
+},
+"Serbia": {
+"first_seen": "2026-12-12",
+"count": 1,
+"stories": [
+"serbia-factory-explosion"
+],
+"last_seen": "2026-12-12"
+},
+"Prva Iskra": {
+"first_seen": "2026-12-12",
+"count": 1,
+"stories": [
+"serbia-factory-explosion"
+],
+"last_seen": "2026-12-12"
+},
+"Maryland": {
+"first_seen": "2026-12-12",
+"count": 1,
+"stories": [
+"state-cyberattack-emergency"
+],
+"last_seen": "2026-12-12"
 }
 },
 "connections": [
+{
+"text": "Stopgap bill passed -> federal agencies remain open -> visa processing continues",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"count": 1
+},
+{
+"text": "Eisenkot takes power -> lower strike risk on Iran -> oil plunges -> India import bill eases",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"count": 1
+},
+{
+"text": "Diplomatic reset -> mobility agreements -> student visa pathways protected",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"count": 1
+},
+{
+"text": "Village quarantine -> negative test results -> Hyderabad declared safe",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"count": 1
+},
+{
+"text": "Explosives detonation -> chemical hazards -> town evacuation",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"count": 1
+},
+{
+"text": "Nasdaq 100 inclusion -> mandatory ETF purchases -> stock liquidity surge",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"count": 1
+},
+{
+"text": "AI research costs -> product revenue lag -> public market scrutiny",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"count": 1
+},
+{
+"text": "Cyberattacks -> online systems shut down -> unemployment payments delayed",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"count": 1
+},
 {
 "text": "Eisenkot takes power -> Middle East war risk subsides -> crude oil drops 7% -> India import bill eases",
 "first_seen": "2026-12-11",
@@ -1706,54 +1781,6 @@
 "text": "AI capabilities -> autonomous hacking -> critical infrastructure risk",
 "first_seen": "2026-11-27",
 "last_seen": "2026-11-27",
-"count": 1
-},
-{
-"text": "Apple retail expansion -> consumer tech demand in South India",
-"first_seen": "2026-11-27",
-"last_seen": "2026-11-27",
-"count": 1
-},
-{
-"text": "US tariffs -> Indian export cost increase -> trade deficit adjustments",
-"first_seen": "2026-11-26",
-"last_seen": "2026-11-26",
-"count": 1
-},
-{
-"text": "US export controls -> Nvidia regional shipment halt -> data center deal delays",
-"first_seen": "2026-11-26",
-"last_seen": "2026-11-26",
-"count": 1
-},
-{
-"text": "Supreme Court directive -> executive accountability -> financial fraud prosecution",
-"first_seen": "2026-11-26",
-"last_seen": "2026-11-26",
-"count": 1
-},
-{
-"text": "Apple retail expansion -> consumer electronics demand in Telangana",
-"first_seen": "2026-11-26",
-"last_seen": "2026-11-26",
-"count": 1
-},
-{
-"text": "Anthropic IPO drop -> AI valuation reassessment -> broader tech sector volatility",
-"first_seen": "2026-11-24",
-"last_seen": "2026-11-25",
-"count": 2
-},
-{
-"text": "US Section 301 tariffs -> foreign industrial goods cost increase -> US consumer inflation",
-"first_seen": "2026-11-25",
-"last_seen": "2026-11-25",
-"count": 1
-},
-{
-"text": "US immigration policy -> Medicaid eligibility termination -> hospital uncompensated care risk",
-"first_seen": "2026-11-25",
-"last_seen": "2026-11-25",
 "count": 1
 }
 ]
