@@ -1268,6 +1268,19 @@
 "warnings": 0,
 "llm_calls": 4,
 "stories_tracked": 7
+},
+{
+"date": "2026-12-13",
+"edition": "weekly",
+"cited": 0,
+"email_words": 2930,
+"podcast_minutes": 32,
+"corrections": 0,
+"action_required": 0,
+"quiet": false,
+"warnings": 0,
+"llm_calls": 3,
+"stories_tracked": 7
 }
 ],
 "weekly": [
@@ -1387,6 +1400,19 @@
 "quiet_days": 0,
 "verification_warnings": 0,
 "llm_calls": 39
+},
+{
+"week_ending": "2026-12-13",
+"runs": 10,
+"avg_items_to_ai": 491.8,
+"avg_stories_cited": 116.2,
+"avg_email_words": 5614.2,
+"avg_podcast_minutes": 23.9,
+"corrections": 0,
+"action_required": 2,
+"quiet_days": 0,
+"verification_warnings": 0,
+"llm_calls": 41
 }
 ]
 }

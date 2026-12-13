@@ -558,6 +558,10 @@
    {
     "date": "2026-12-13",
     "event": "PQC migration timelines moved forward by AI labs"
+   },
+   {
+    "date": "2026-12-13",
+    "event": "PQC migration timelines formally advanced by frontier AI labs"
    }
   ],
   "title": "OpenAI and Anthropic Accelerate Post-Quantum Cryptography Migration",
@@ -841,12 +845,16 @@
    {
     "date": "2026-12-13",
     "event": "Three commercial oil tankers hit mines in Strait of Hormuz"
+   },
+   {
+    "date": "2026-12-13",
+    "event": "Three tankers struck by naval mines in Hormuz chokepoint"
    }
   ],
   "title": "Three Tankers Damaged by Naval Mines in Strait of Hormuz",
-  "status": "MAJOR CHANGE",
+  "status": "DEVELOPING",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Three commercial tankers were struck by naval mines in the Strait of Hormuz, with 19 Indian crew members confirmed on one damaged vessel, escalating shipping security risks.",
+  "summary": "Three commercial tankers were damaged by naval mines in the Strait of Hormuz, with 19 Indian crew members on one vessel, while crude oil prices plunged on broader supply surplus expectations.",
   "open_questions": [
    "Will international naval coalitions deploy mine-countermeasure operations in the strait?",
    "Will commercial maritime insurance premiums surge further?"
@@ -1028,6 +1036,10 @@
    {
     "date": "2026-12-13",
     "event": "Modi and Carney conclude CEPA trade talks in Ottawa"
+   },
+   {
+    "date": "2026-12-13",
+    "event": "Negotiations formally concluded in Ottawa"
    }
   ],
   "title": "India and Canada Finalize Historic CEPA Free Trade Deal",
@@ -1196,6 +1208,10 @@
    {
     "date": "2026-12-13",
     "event": "Seventh confirmed case reported in Telangana"
+   },
+   {
+    "date": "2026-12-13",
+    "event": "Seventh case confirmed while 78 patient contacts test negative"
    }
   ],
   "title": "Telangana Confirms Seventh Nipah Virus Case",
@@ -1336,22 +1352,30 @@
    {
     "date": "2026-12-11",
     "text": "Legal challenges filed in US federal district courts"
+   },
+   {
+    "date": "2026-12-13",
+    "text": "Legal challenges filed in US federal district courts against DOL wage thresholds"
    }
   ],
   "timeline": [
    {
     "date": "2026-12-11",
     "event": "Final DOL rule published raising H-1B wage minimums"
+   },
+   {
+    "date": "2026-12-13",
+    "event": "Kroger PERM certifications frozen following congressional scrutiny"
    }
   ],
   "title": "US Hikes H-1B Prevailing Wages and Halts Kroger Green Cards",
-  "status": "NEW",
-  "stage": "APPROVED/PASSED",
-  "summary": "The US Department of Labor finalized steep increases to H-1B prevailing wage thresholds effective February 2027, while Kroger was barred from green card sponsorships.",
+  "status": "DEVELOPING",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "The US Department of Labor published higher H-1B wage minimums for February 2027, launched national audits, and froze Kroger PERM filings following corporate layoffs.",
   "open_questions": [
-   "Will industry groups secure a preliminary injunction against the wage rule?"
+   "Will industry groups secure a preliminary injunction against the wage rule in federal court?"
   ],
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-13"
  },
  "us-government-shutdown-averted": {
   "first_seen": "2026-12-12",
@@ -1373,6 +1397,10 @@
    {
     "date": "2026-12-13",
     "event": "Trump signs H.R. 1520 into law"
+   },
+   {
+    "date": "2026-12-13",
+    "event": "Trump signed H.R. 1520 into law"
    }
   ],
   "title": "Trump Signs Stopgap Spending Bill Averting Shutdown to Mid-March",
@@ -1488,10 +1516,14 @@
    {
     "date": "2026-12-13",
     "event": "DGFT issues notification allowing duty-free raw sugar imports"
+   },
+   {
+    "date": "2026-12-13",
+    "event": "DGFT notification implemented for zero-duty raw sugar"
    }
   ],
   "title": "India Allows Duty-Free Raw Sugar Imports Until July 2027",
-  "status": "NEW",
+  "status": "RESOLVED",
   "stage": "IMPLEMENTED",
   "summary": "DGFT classified raw sugar imports under the 'Free' category, eliminating all import tariffs without volume restrictions until July 2027 to stabilize domestic retail prices.",
   "open_questions": [
