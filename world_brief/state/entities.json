@@ -2,7 +2,7 @@
 "entities": {
 "Donald Trump": {
 "first_seen": "2026-10-11",
-"count": 10,
+"count": 11,
 "stories": [
 "russia-ukraine-energy-truce",
 "russia-diesel-sanctions",
@@ -12,7 +12,7 @@
 "trump-data-center-tax-proposal",
 "us-government-shutdown-averted"
 ],
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-13"
 },
 "Ukraine": {
 "first_seen": "2026-10-11",
@@ -112,7 +112,7 @@
 },
 "Iran": {
 "first_seen": "2026-10-11",
-"count": 13,
+"count": 14,
 "stories": [
 "middle-east-escalation",
 "us-israel-iran-strike-plans",
@@ -121,7 +121,7 @@
 "starlink-middle-east-conflict",
 "middle-east-hormuz-clash"
 ],
-"last_seen": "2026-12-05"
+"last_seen": "2026-12-13"
 },
 "US Department of Labor": {
 "first_seen": "2026-10-11",
@@ -226,7 +226,7 @@
 },
 "OpenAI": {
 "first_seen": "2026-10-12",
-"count": 23,
+"count": 24,
 "stories": [
 "openai-11b-funding",
 "openai-chatgpt-wallet",
@@ -237,11 +237,11 @@
 "ai-agent-interoperability-standards",
 "openai-gpt-astra-revenue"
 ],
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-13"
 },
 "Anthropic": {
 "first_seen": "2026-10-12",
-"count": 45,
+"count": 46,
 "stories": [
 "openai-agents-airgap",
 "anthropic-power-generators",
@@ -252,7 +252,7 @@
 "anthropic-india-lab",
 "anthropic-nasdaq-100"
 ],
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-13"
 },
 "Supreme Court of India": {
 "first_seen": "2026-10-12",
@@ -326,18 +326,18 @@
 },
 "Government of India": {
 "first_seen": "2026-10-14",
-"count": 85,
+"count": 88,
 "stories": [
-"anthropic-india-lab",
-"rbi-rate-hike-dec2026",
 "pakistan-mine-attack",
 "middle-east-hormuz-clash",
 "telangana-invest-summit",
 "india-canada-trade-pact",
 "india-us-trade-talks",
-"india-us-trade-g20"
+"india-us-trade-g20",
+"india-sugar-import-waiver",
+"india-sim-binding-mandate"
 ],
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-13"
 },
 "S. Jaishankar": {
 "first_seen": "2026-10-14",
@@ -487,13 +487,13 @@
 },
 "Mark Carney": {
 "first_seen": "2026-10-17",
-"count": 8,
+"count": 9,
 "stories": [
 "canada-express-entry-high-wage",
 "alberta-independence-referendum",
 "india-canada-trade-pact"
 ],
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-13"
 },
 "Air India": {
 "first_seen": "2026-10-17",
@@ -615,14 +615,14 @@
 },
 "Telangana Government": {
 "first_seen": "2026-10-24",
-"count": 9,
+"count": 10,
 "stories": [
 "telangana-drought-response",
 "bayes-cyclone-alert-2026",
 "invest-telangana-summit-2026",
 "telangana-nipah-alert"
 ],
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-13"
 },
 "FPI": {
 "first_seen": "2026-10-25",
@@ -786,7 +786,7 @@
 },
 "US Congress": {
 "first_seen": "2026-11-02",
-"count": 18,
+"count": 19,
 "stories": [
 "us-midterms-2026",
 "nvidia-huang-probe",
@@ -795,7 +795,7 @@
 "nvidia-congressional-hearing",
 "us-government-shutdown-averted"
 ],
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-13"
 },
 "Democratic Party": {
 "first_seen": "2026-11-02",
@@ -1303,11 +1303,11 @@
 },
 "Narendra Modi": {
 "first_seen": "2026-12-07",
-"count": 4,
+"count": 5,
 "stories": [
 "india-canada-trade-pact"
 ],
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-13"
 },
 "AfD": {
 "first_seen": "2026-12-08",
@@ -1335,19 +1335,20 @@
 },
 "WhatsApp": {
 "first_seen": "2026-12-08",
-"count": 2,
+"count": 3,
 "stories": [
-"sebi-whatsapp-scam-alert"
+"sebi-whatsapp-scam-alert",
+"india-sim-binding-mandate"
 ],
-"last_seen": "2026-12-09"
+"last_seen": "2026-12-13"
 },
 "Health Department": {
 "first_seen": "2026-12-08",
-"count": 5,
+"count": 6,
 "stories": [
 "telangana-nipah-alert"
 ],
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-13"
 },
 "Claude AI": {
 "first_seen": "2026-12-09",
@@ -1420,9 +1421,67 @@
 "state-cyberattack-emergency"
 ],
 "last_seen": "2026-12-12"
+},
+"Strait of Hormuz": {
+"first_seen": "2026-12-13",
+"count": 1,
+"stories": [
+"middle-east-hormuz-clash"
+],
+"last_seen": "2026-12-13"
+},
+"DGFT": {
+"first_seen": "2026-12-13",
+"count": 1,
+"stories": [
+"india-sugar-import-waiver"
+],
+"last_seen": "2026-12-13"
 }
 },
 "connections": [
+{
+"text": "Trade deal -> 97% tariff elimination -> Indian textile/MSME export boost",
+"first_seen": "2026-12-13",
+"last_seen": "2026-12-13",
+"count": 1
+},
+{
+"text": "Stopgap bill signed -> federal agencies open -> immigration processing continues",
+"first_seen": "2026-12-13",
+"last_seen": "2026-12-13",
+"count": 1
+},
+{
+"text": "Hormuz mine attacks -> heightened tanker risk -> shipping insurance increases",
+"first_seen": "2026-12-13",
+"last_seen": "2026-12-13",
+"count": 1
+},
+{
+"text": "Duty-free sugar -> increased domestic supply -> stabilized sweetener retail prices",
+"first_seen": "2026-12-13",
+"last_seen": "2026-12-13",
+"count": 1
+},
+{
+"text": "New case -> hospital surveillance expanded -> community containment protocols",
+"first_seen": "2026-12-13",
+"last_seen": "2026-12-13",
+"count": 1
+},
+{
+"text": "SIM binding mandate -> eliminates ghost accounts -> reduces cyber fraud",
+"first_seen": "2026-12-13",
+"last_seen": "2026-12-13",
+"count": 1
+},
+{
+"text": "AI cryptanalysis capabilities -> legacy encryption risk -> accelerated PQC migration",
+"first_seen": "2026-12-13",
+"last_seen": "2026-12-13",
+"count": 1
+},
 {
 "text": "Stopgap bill passed -> federal agencies remain open -> visa processing continues",
 "first_seen": "2026-12-12",
@@ -1739,48 +1798,6 @@
 "text": "Middle East escalation -> bilateral defense pact -> troop deployment",
 "first_seen": "2026-11-29",
 "last_seen": "2026-11-29",
-"count": 1
-},
-{
-"text": "Political deadlock -> security pressures -> coalition formation",
-"first_seen": "2026-11-29",
-"last_seen": "2026-11-29",
-"count": 1
-},
-{
-"text": "Satellite communications -> military operations -> security enforcement",
-"first_seen": "2026-11-29",
-"last_seen": "2026-11-29",
-"count": 1
-},
-{
-"text": "FCC authorization -> orbital data centers -> space-based cloud computing",
-"first_seen": "2026-11-26",
-"last_seen": "2026-11-28",
-"count": 2
-},
-{
-"text": "AI competition -> tech hardware litigation -> supply chain access",
-"first_seen": "2026-11-28",
-"last_seen": "2026-11-28",
-"count": 1
-},
-{
-"text": "US immigration policy -> corporate sponsorship changes -> Indian IT worker mobility",
-"first_seen": "2026-11-27",
-"last_seen": "2026-11-27",
-"count": 1
-},
-{
-"text": "AI adoption -> corporate restructuring -> IT labor market contraction",
-"first_seen": "2026-11-27",
-"last_seen": "2026-11-27",
-"count": 1
-},
-{
-"text": "AI capabilities -> autonomous hacking -> critical infrastructure risk",
-"first_seen": "2026-11-27",
-"last_seen": "2026-11-27",
 "count": 1
 }
 ]

@@ -243,30 +243,6 @@
   ],
   "last_seen": "2026-11-29"
  },
- "openai-apple-lawsuit": {
-  "first_seen": "2026-11-28",
-  "expectations": [
-   {
-    "date": "2026-11-28",
-    "text": "Court scheduling for preliminary hearings in early 2027"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-28",
-    "event": "Countersuit filed in US federal court"
-   }
-  ],
-  "title": "OpenAI Countersues Apple Over AI Trade Secrets and Hardware Suppliers",
-  "status": "NEW",
-  "stage": "COURT CASE",
-  "summary": "OpenAI filed a countersuit against Apple alleging theft of trade secrets via a former employee and anti-competitive pressure on hardware suppliers.",
-  "open_questions": [
-   "Will the court grant preliminary injunctions on hardware supplier exclusivity?",
-   "How will this affect Apple's broader AI integration roadmap?"
-  ],
-  "last_seen": "2026-11-28"
- },
  "sebi-pre-ipo-exchange": {
   "first_seen": "2026-11-28",
   "expectations": [
@@ -552,6 +528,10 @@
    {
     "date": "2026-12-09",
     "text": "Accelerated corporate migration to NIST post-quantum encryption standards"
+   },
+   {
+    "date": "2026-12-13",
+    "text": "Broad industry adoption of post-quantum encryption protocols in 2027"
    }
   ],
   "timeline": [
@@ -574,16 +554,20 @@
    {
     "date": "2026-12-09",
     "event": "Anthropic updated Usage Policy banning cryptanalysis usage"
+   },
+   {
+    "date": "2026-12-13",
+    "event": "PQC migration timelines moved forward by AI labs"
    }
   ],
-  "title": "AI Models Expose Encryption Flaws, Forcing Post-Quantum Shift",
-  "status": "MAJOR CHANGE",
+  "title": "OpenAI and Anthropic Accelerate Post-Quantum Cryptography Migration",
+  "status": "DEVELOPING",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Anthropic officially banned users from using Claude AI to break internet encryption after models demonstrated capabilities to uncover cryptographic flaws.",
+  "summary": "OpenAI and Anthropic accelerated timelines to deploy post-quantum cryptographic standards across their platforms as AI models uncover flaws in legacy encryption.",
   "open_questions": [
-   "How quickly will financial networks migrate to post-quantum encryption standards?"
+   "When will NIST-standard PQC be fully active across all commercial API endpoints?"
   ],
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-13"
  },
  "kim-china-state-visit": {
   "first_seen": "2026-12-01",
@@ -847,16 +831,27 @@
  },
  "middle-east-hormuz-clash": {
   "first_seen": "2026-12-05",
-  "expectations": [],
-  "timeline": [],
-  "title": "US F-16 Downed Near Hormuz as Naval Tensions Rise",
-  "status": "NEW",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "A US F-16 pilot was rescued by a drone boat near Hormuz as US forces intercepted Iranian sea drones and an Indian tanker survived a projectile strike.",
-  "open_questions": [
-   "Will commercial shipping insurance rates spike further in the Gulf?"
+  "expectations": [
+   {
+    "date": "2026-12-13",
+    "text": "Enhanced naval patrols and mine-sweeping operations in Persian Gulf choke points"
+   }
   ],
-  "last_seen": "2026-12-05"
+  "timeline": [
+   {
+    "date": "2026-12-13",
+    "event": "Three commercial oil tankers hit mines in Strait of Hormuz"
+   }
+  ],
+  "title": "Three Tankers Damaged by Naval Mines in Strait of Hormuz",
+  "status": "MAJOR CHANGE",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "Three commercial tankers were struck by naval mines in the Strait of Hormuz, with 19 Indian crew members confirmed on one damaged vessel, escalating shipping security risks.",
+  "open_questions": [
+   "Will international naval coalitions deploy mine-countermeasure operations in the strait?",
+   "Will commercial maritime insurance premiums surge further?"
+  ],
+  "last_seen": "2026-12-13"
  },
  "canada-study-permit-cap": {
   "first_seen": "2026-12-05",
@@ -1007,6 +1002,10 @@
    {
     "date": "2026-12-12",
     "text": "Finalization of early harvest trade treaty in early 2027"
+   },
+   {
+    "date": "2026-12-13",
+    "text": "Legal treaty text ratification in early 2027"
    }
   ],
   "timeline": [
@@ -1025,16 +1024,21 @@
    {
     "date": "2026-12-12",
     "event": "Signing of mobility and customs agreements in Toronto"
+   },
+   {
+    "date": "2026-12-13",
+    "event": "Modi and Carney conclude CEPA trade talks in Ottawa"
    }
   ],
-  "title": "Modi and Carney Reset Ties with Trade and Mobility Accords",
+  "title": "India and Canada Finalize Historic CEPA Free Trade Deal",
   "status": "MAJOR CHANGE",
   "stage": "SIGNED/FINALIZED",
-  "summary": "Prime Minister Narendra Modi visited Canada to sign bilateral mobility, student, and trade pacts targeting $100 billion in investments.",
+  "summary": "Prime Minister Narendra Modi and Prime Minister Mark Carney concluded negotiations on the Comprehensive Economic Partnership Agreement (CEPA), eliminating tariffs on over 97% of Indian goods and securing potash fertilizer access for India.",
   "open_questions": [
-   "What specific tariff exemptions will feature in the final CEPA treaty?"
+   "When will the formal legislative ratification occur in Ottawa and New Delhi?",
+   "How quickly will bilateral trade reach the targeted $50 billion threshold?"
   ],
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-13"
  },
  "germany-afd-state-win": {
   "first_seen": "2026-12-08",
@@ -1148,10 +1152,6 @@
   "first_seen": "2026-12-08",
   "expectations": [
    {
-    "date": "2026-12-08",
-    "text": "Continued contact tracing and lab sample evaluation"
-   },
-   {
     "date": "2026-12-09",
     "text": "Evaluation of isolated contact samples by national reference labs"
    },
@@ -1166,6 +1166,10 @@
    {
     "date": "2026-12-12",
     "text": "Completion of 21-day incubation monitoring in Jagtial"
+   },
+   {
+    "date": "2026-12-13",
+    "text": "Completion of contact surveillance and negative laboratory tests"
    }
   ],
   "timeline": [
@@ -1188,16 +1192,20 @@
    {
     "date": "2026-12-12",
     "event": "78 patient samples confirm negative for Nipah virus"
+   },
+   {
+    "date": "2026-12-13",
+    "event": "Seventh confirmed case reported in Telangana"
    }
   ],
-  "title": "Telangana Nipah Samples Test Negative as Containment Holds",
-  "status": "RESOLVED",
+  "title": "Telangana Confirms Seventh Nipah Virus Case",
+  "status": "DEVELOPING",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "All 78 samples tested negative in Telangana, confirming containment protocols prevented any spread to Hyderabad.",
+  "summary": "Telangana health authorities identified a seventh confirmed case of Nipah virus, maintaining contact tracing and containment operations.",
   "open_questions": [
-   "Will quarantined contacts complete the observation window without incident?"
+   "Will secondary transmission occur outside established isolation perimeters?"
   ],
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-13"
  },
  "us-nvidia-chip-smuggling": {
   "first_seen": "2026-12-09",
@@ -1351,22 +1359,30 @@
    {
     "date": "2026-12-12",
     "text": "New spending deadline in mid-March 2027"
+   },
+   {
+    "date": "2026-12-13",
+    "text": "Fiscal budget showdown in Congress ahead of mid-March 2027 deadline"
    }
   ],
   "timeline": [
    {
     "date": "2026-12-12",
     "event": "Senate passed funding bill sending it to President Trump"
+   },
+   {
+    "date": "2026-12-13",
+    "event": "Trump signs H.R. 1520 into law"
    }
   ],
-  "title": "US Senate Passes Stopgap Bill Averting Federal Shutdown",
+  "title": "Trump Signs Stopgap Spending Bill Averting Shutdown to Mid-March",
   "status": "RESOLVED",
-  "stage": "APPROVED/PASSED",
-  "summary": "The US Senate approved a stopgap spending bill by 82-14 funding federal agencies through mid-March 2027.",
+  "stage": "IMPLEMENTED",
+  "summary": "President Trump signed H.R. 1520 extending US federal government agency funding through mid-March 2027, preventing agency closures and holiday service disruptions.",
   "open_questions": [
-   "Will Congress reach a comprehensive FY27 omnibus agreement before mid-March?"
+   "Will congressional leaders agree on full-year FY 2027 appropriations before mid-March?"
   ],
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-13"
  },
  "serbia-factory-explosion": {
   "first_seen": "2026-12-12",
@@ -1459,5 +1475,51 @@
    "Which foreign or domestic actor orchestrated the state IT attacks?"
   ],
   "last_seen": "2026-12-12"
+ },
+ "india-sugar-import-waiver": {
+  "first_seen": "2026-12-13",
+  "expectations": [
+   {
+    "date": "2026-12-13",
+    "text": "Contracting of overseas raw sugar shipments by domestic mills"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-13",
+    "event": "DGFT issues notification allowing duty-free raw sugar imports"
+   }
+  ],
+  "title": "India Allows Duty-Free Raw Sugar Imports Until July 2027",
+  "status": "NEW",
+  "stage": "IMPLEMENTED",
+  "summary": "DGFT classified raw sugar imports under the 'Free' category, eliminating all import tariffs without volume restrictions until July 2027 to stabilize domestic retail prices.",
+  "open_questions": [
+   "How many million metric tonnes will domestic refiners contract in Q1 2027?"
+  ],
+  "last_seen": "2026-12-13"
+ },
+ "india-sim-binding-mandate": {
+  "first_seen": "2026-12-13",
+  "expectations": [
+   {
+    "date": "2026-12-13",
+    "text": "Platform technical updates rolled out across Android and iOS by Jan 1"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-13",
+    "event": "Regulations announced mandating SIM linkage for messaging apps"
+   }
+  ],
+  "title": "India Mandates SIM Binding for Messaging Apps Starting January 2027",
+  "status": "NEW",
+  "stage": "APPROVED/PASSED",
+  "summary": "Government of India mandated SIM-binding for messaging apps including WhatsApp and Telegram effective January 1, 2027 to curb cyber fraud.",
+  "open_questions": [
+   "How will platforms manage overseas roaming and multi-device desktop synchronization?"
+  ],
+  "last_seen": "2026-12-13"
  }
 }
