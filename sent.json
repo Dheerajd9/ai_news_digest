@@ -1,31 +1,6 @@
 {
  "sent": [
   {
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-   "at": "2026-12-08T13:11:12+00:00"
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNktyWXpSQmxWRlpYek9VVTJWSWxaNEF2ZXpLTGZmeHBCSXg3YkRFd3g5N0FKY3VTY1hwSnY2TUU4RXRocjZ5X2h5THZSazBIbjg2ZzZsM19RNTkzWDhLeEh4MUZzSnhKZF9HaXFKNDZmYjc5clR3QmpObTMwY2NGVC1BeThsUmVmNHdMZnBlZmZSQkJxQzJ5OGZROEN0bmoybTJ5THlFSEN6MzM5b0l5ekd0ZXZSYnBNWkVyRE1HWHZGYWJfRi0xXzlyMDAzMlBOdTRDSjYwc2YtdzdtZWpDY0d0VUgybU1zWkRHUjVpQQ?oc=5",
-   "title": "AI disproves the smooth 4D Poincar\u00e9 conjecture, OpenAI says, as Anthropic's Levent Alp\u00f6ge reaches a similar result with Claude",
-   "at": "2026-12-08T13:11:12+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
-   "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
-   "at": "2026-12-08T13:11:12+00:00"
-  },
-  {
-   "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-   "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-   "at": "2026-12-08T13:11:12+00:00"
-  },
-  {
-   "link": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
-   "title": "California bill would place third-party safety auditors in major AI companies",
-   "at": "2026-12-08T13:11:12+00:00"
-  },
-  {
    "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
    "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
    "at": "2026-12-09T13:11:51+00:00"
@@ -149,6 +124,31 @@
    "link": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
    "title": "Real-world business test shows leading AI agents still cannot turn a profit",
    "at": "2026-12-13T13:11:38+00:00"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdGFWVGRXTlI5bHNYcGhHbWhrMzlTQWxYOUYzOWtZWDBtRG9WMWMwT21qZ1NwYlItOHVIdUg5RGZxYm01a1M5NXBFVFdVRXJkSk1aMERFVmZxdkRCY2dtcF84OTB5TkZubDZKN1l5cnktMFpYdDl1bGxFYjh6SEdURm9NTkVzcHFELTBQV2VGcG0ydkUtMkEwZS1RY0JtbnFoTmVCUHlB?oc=5",
+   "title": "OpenAI Releases GPT-6.3 Astra With Triple Usage and a 24-Hour Persistent Mode",
+   "at": "2026-12-14T13:12:00+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+   "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+   "at": "2026-12-14T13:12:00+00:00"
+  },
+  {
+   "link": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic",
+   "title": "NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks",
+   "at": "2026-12-14T13:12:00+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+   "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+   "at": "2026-12-14T13:12:00+00:00"
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRUR0ZEEtaFlXY1ZfUE1Ib2loLWhYSE43UXRLR1VBMVFJUTRJblN4ejh6QXNfZUhrVFNVendYN2JSWjk2akl4VEhBTnQxblhuYS1idnJjdTZHWXVpVVRZdHpJUnRqQ0w3amhuM2VfcXJ0THRhR3ZCaXdwazNaQ3VFSmFKVzlLTHV1NFQ1WDhMcnp5eEtreUk2X3YtOXhmN2JvWnFkdw?oc=5",
+   "title": "Google\u2019s Gemini Smart Glasses Go on Sale From $395 as First Reviews Arrive",
+   "at": "2026-12-14T13:12:00+00:00"
   }
  ]
 }
