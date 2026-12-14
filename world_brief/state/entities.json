@@ -2,7 +2,7 @@
 "entities": {
 "Donald Trump": {
 "first_seen": "2026-10-11",
-"count": 12,
+"count": 13,
 "stories": [
 "russia-ukraine-energy-truce",
 "russia-diesel-sanctions",
@@ -10,9 +10,10 @@
 "us-white-house-chief-of-staff",
 "trilateral-us-china-russia-summit",
 "trump-data-center-tax-proposal",
-"us-government-shutdown-averted"
+"us-government-shutdown-averted",
+"india-us-trade-talks"
 ],
-"last_seen": "2026-12-13"
+"last_seen": "2026-12-14"
 },
 "Ukraine": {
 "first_seen": "2026-10-11",
@@ -29,7 +30,7 @@
 },
 "Russia": {
 "first_seen": "2026-10-11",
-"count": 10,
+"count": 11,
 "stories": [
 "russia-ukraine-energy-truce",
 "russia-diesel-sanctions",
@@ -37,9 +38,10 @@
 "melania-ukraine-ceasefire",
 "us-ukraine-donbas-nato-proposal",
 "trilateral-us-china-russia-summit",
-"ukraine-libya-warship-strike"
+"ukraine-libya-warship-strike",
+"uk-russia-energy-cyberattack"
 ],
-"last_seen": "2026-11-24"
+"last_seen": "2026-12-14"
 },
 "Nvidia": {
 "first_seen": "2026-10-11",
@@ -68,7 +70,7 @@
 },
 "China": {
 "first_seen": "2026-10-11",
-"count": 7,
+"count": 8,
 "stories": [
 "us-china-chip-smuggling",
 "china-solar-export-controls",
@@ -76,9 +78,10 @@
 "trilateral-us-china-russia-summit",
 "us-china-ai-restrictions",
 "us-section-301-tariffs",
-"shenzhou-24-pak-astronaut"
+"shenzhou-24-pak-astronaut",
+"china-gansu-earthquake"
 ],
-"last_seen": "2026-11-25"
+"last_seen": "2026-12-14"
 },
 "Saudi Arabia": {
 "first_seen": "2026-10-11",
@@ -159,18 +162,18 @@
 },
 "RBI": {
 "first_seen": "2026-10-12",
-"count": 20,
+"count": 21,
 "stories": [
-"yes-bank-at1-verdict",
 "india-cpi-inflation-oct-2026",
 "india-rupee-strength",
 "india-stock-market-rally",
 "sebi-pre-ipo-exchange",
 "india-gdp-q2-growth",
 "india-rupee-monthly-gain",
-"rbi-rate-hike-dec2026"
+"rbi-rate-hike-dec2026",
+"india-cpi-inflation-nov2026"
 ],
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-14"
 },
 "Indian Rupee": {
 "first_seen": "2026-10-12",
@@ -326,18 +329,18 @@
 },
 "Government of India": {
 "first_seen": "2026-10-14",
-"count": 90,
+"count": 92,
 "stories": [
-"pakistan-mine-attack",
 "middle-east-hormuz-clash",
 "telangana-invest-summit",
 "india-canada-trade-pact",
 "india-us-trade-talks",
 "india-us-trade-g20",
 "india-sugar-import-waiver",
-"india-sim-binding-mandate"
+"india-sim-binding-mandate",
+"india-cpi-inflation-nov2026"
 ],
-"last_seen": "2026-12-13"
+"last_seen": "2026-12-14"
 },
 "S. Jaishankar": {
 "first_seen": "2026-10-14",
@@ -408,18 +411,18 @@
 },
 "SEBI": {
 "first_seen": "2026-10-15",
-"count": 23,
+"count": 24,
 "stories": [
-"razorpay-ipo-approval",
 "sebi-nri-digital-kyc",
 "cocacola-india-ipo",
 "fpi-inflows-india-muhurat",
 "makemytrip-india-ipo",
 "sebi-ipo-gmp-ban",
 "sebi-pre-ipo-exchange",
-"sebi-whatsapp-scam-alert"
+"sebi-whatsapp-scam-alert",
+"carlsberg-india-ipo"
 ],
-"last_seen": "2026-12-09"
+"last_seen": "2026-12-14"
 },
 "Nirmala Sitharaman": {
 "first_seen": "2026-10-16",
@@ -861,23 +864,23 @@
 },
 "Gadi Eisenkot": {
 "first_seen": "2026-11-08",
+"count": 6,
+"stories": [
+"israel-coalition-eisenkot",
+"israel-unity-government-talks",
+"israel-eisenkot-government"
+],
+"last_seen": "2026-12-14"
+},
+"Benjamin Netanyahu": {
+"first_seen": "2026-11-08",
 "count": 5,
 "stories": [
 "israel-coalition-eisenkot",
 "israel-unity-government-talks",
 "israel-eisenkot-government"
 ],
-"last_seen": "2026-12-12"
-},
-"Benjamin Netanyahu": {
-"first_seen": "2026-11-08",
-"count": 4,
-"stories": [
-"israel-coalition-eisenkot",
-"israel-unity-government-talks",
-"israel-eisenkot-government"
-],
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-14"
 },
 "Jensen Huang": {
 "first_seen": "2026-11-08",
@@ -919,18 +922,18 @@
 },
 "US Government": {
 "first_seen": "2026-11-15",
-"count": 44,
+"count": 45,
 "stories": [
-"us-h1b-audit-2026",
 "us-nvidia-chip-smuggling",
 "fed-rate-hike-dec2026",
 "india-us-trade-g20",
 "israel-eisenkot-government",
 "us-h1b-wage-rule",
 "state-cyberattack-emergency",
-"us-government-shutdown-averted"
+"us-government-shutdown-averted",
+"india-us-trade-talks"
 ],
-"last_seen": "2026-12-13"
+"last_seen": "2026-12-14"
 },
 "NATO": {
 "first_seen": "2026-11-15",
@@ -942,19 +945,21 @@
 },
 "Xi Jinping": {
 "first_seen": "2026-11-18",
-"count": 2,
+"count": 3,
 "stories": [
-"trilateral-us-china-russia-summit"
+"trilateral-us-china-russia-summit",
+"china-gansu-earthquake"
 ],
-"last_seen": "2026-11-19"
+"last_seen": "2026-12-14"
 },
 "Vladimir Putin": {
 "first_seen": "2026-11-18",
-"count": 2,
+"count": 3,
 "stories": [
-"trilateral-us-china-russia-summit"
+"trilateral-us-china-russia-summit",
+"uk-russia-energy-cyberattack"
 ],
-"last_seen": "2026-11-19"
+"last_seen": "2026-12-14"
 },
 "NCB": {
 "first_seen": "2026-11-21",
@@ -1229,12 +1234,12 @@
 },
 "Israel": {
 "first_seen": "2026-11-29",
-"count": 3,
+"count": 4,
 "stories": [
 "israel-unity-government-talks",
 "israel-eisenkot-government"
 ],
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-14"
 },
 "Japan": {
 "first_seen": "2026-11-30",
@@ -1303,11 +1308,12 @@
 },
 "Narendra Modi": {
 "first_seen": "2026-12-07",
-"count": 6,
+"count": 7,
 "stories": [
-"india-canada-trade-pact"
+"india-canada-trade-pact",
+"india-us-trade-talks"
 ],
-"last_seen": "2026-12-13"
+"last_seen": "2026-12-14"
 },
 "AfD": {
 "first_seen": "2026-12-08",
@@ -1438,9 +1444,69 @@
 "india-sugar-import-waiver"
 ],
 "last_seen": "2026-12-13"
+},
+"Andy Burnham": {
+"first_seen": "2026-12-14",
+"count": 1,
+"stories": [
+"uk-russia-energy-cyberattack"
+],
+"last_seen": "2026-12-14"
+},
+"UK Government": {
+"first_seen": "2026-12-14",
+"count": 1,
+"stories": [
+"uk-russia-energy-cyberattack"
+],
+"last_seen": "2026-12-14"
+},
+"Carlsberg India": {
+"first_seen": "2026-12-14",
+"count": 1,
+"stories": [
+"carlsberg-india-ipo"
+],
+"last_seen": "2026-12-14"
 }
 },
 "connections": [
+{
+"text": "Food inflation spike -> CPI breaches 6% -> RBI rate cuts delayed -> EMIs stay high",
+"first_seen": "2026-12-14",
+"last_seen": "2026-12-14",
+"count": 1
+},
+{
+"text": "India-Canada CEPA finalized -> pressure on US -> expedited US-India trade negotiations",
+"first_seen": "2026-12-14",
+"last_seen": "2026-12-14",
+"count": 1
+},
+{
+"text": "Eisenkot takes office -> institutional accountability -> military leadership restructuring",
+"first_seen": "2026-12-14",
+"last_seen": "2026-12-14",
+"count": 1
+},
+{
+"text": "Russian hybrid warfare -> attacks on UK energy grid -> tightened European sanctions",
+"first_seen": "2026-12-14",
+"last_seen": "2026-12-14",
+"count": 1
+},
+{
+"text": "Sub-zero winter weather -> reduced survival window -> urgent rescue mobilization",
+"first_seen": "2026-12-14",
+"last_seen": "2026-12-14",
+"count": 1
+},
+{
+"text": "Consumer spending growth -> Indian primary market boom -> multinational subsidiary listings",
+"first_seen": "2026-12-14",
+"last_seen": "2026-12-14",
+"count": 1
+},
 {
 "text": "Trade deal -> 97% tariff elimination -> Indian textile/MSME export boost",
 "first_seen": "2026-12-13",
@@ -1763,42 +1829,6 @@
 "text": "FII inflows -> rupee appreciation -> lower import costs",
 "first_seen": "2026-11-30",
 "last_seen": "2026-11-30",
-"count": 1
-},
-{
-"text": "AI power demand -> energy deficit -> nuclear fusion revival",
-"first_seen": "2026-11-30",
-"last_seen": "2026-11-30",
-"count": 1
-},
-{
-"text": "US tariffs -> trade negotiations -> preferential export rates",
-"first_seen": "2026-11-27",
-"last_seen": "2026-11-29",
-"count": 3
-},
-{
-"text": "SEBI regulation -> retail investor protection -> primary market stability",
-"first_seen": "2026-11-24",
-"last_seen": "2026-11-29",
-"count": 3
-},
-{
-"text": "Tech stock rebound -> investor sentiment -> AI market stabilization",
-"first_seen": "2026-11-28",
-"last_seen": "2026-11-29",
-"count": 2
-},
-{
-"text": "AI data center demand -> energy shortage -> nuclear revival",
-"first_seen": "2026-11-29",
-"last_seen": "2026-11-29",
-"count": 1
-},
-{
-"text": "Middle East escalation -> bilateral defense pact -> troop deployment",
-"first_seen": "2026-11-29",
-"last_seen": "2026-11-29",
 "count": 1
 }
 ]

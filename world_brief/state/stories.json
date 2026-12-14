@@ -3,10 +3,6 @@
   "first_seen": "2026-10-13",
   "expectations": [
    {
-    "date": "2026-11-30",
-    "text": "Formal trade agreement execution"
-   },
-   {
     "date": "2026-12-02",
     "text": "Final treaty text signing and publication"
    },
@@ -21,16 +17,16 @@
    {
     "date": "2026-12-08",
     "text": "Formal signing of early-stage India-US bilateral trade agreement within days"
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Finalization of legal text following completion of US tariff investigation reviews"
    }
   ],
   "timeline": [
    {
-    "date": "2026-10-13..2026-11-16",
+    "date": "2026-10-13..2026-11-19",
     "event": "Jaishankar statement; Jaishankar statement on trade deal progress; First tranche finalised; legal drafting underway; First tranche finalised; legal text drafting initiated; Legal drafting underway after first tranche fin"
-   },
-   {
-    "date": "2026-11-19",
-    "event": "Trade talks reach final stage pending US tariff framework"
    },
    {
     "date": "2026-11-28",
@@ -63,100 +59,21 @@
    {
     "date": "2026-12-08",
     "event": "Goyal confirms treaty text near final execution"
+   },
+   {
+    "date": "2026-12-14",
+    "event": "Trump publicly declares bilateral trade pact very close"
    }
   ],
-  "title": "India and US Finalize Early Bilateral Trade Tranche",
+  "title": "Trump and Modi Advance Bilateral Trade Deal at G20",
   "status": "DEVELOPING",
   "stage": "NEGOTIATIONS",
-  "summary": "Commerce Minister Piyush Goyal confirmed India and the US are finalizing the first phase of an early trade agreement to secure 17% preferential tariff caps.",
+  "summary": "President Trump stated a US-India trade deal is very close while Indian commerce officials confirmed talks are in the final stage ahead of bilateral meetings in Miami.",
   "open_questions": [
-   "When will the formal treaty signing ceremony take place?"
+   "Will a preliminary framework be signed before the conclusion of the G20 summit?",
+   "What concessions will India offer on agricultural and medical imports?"
   ],
-  "last_seen": "2026-12-08"
- },
- "us-tech-market-correction": {
-  "first_seen": "2026-11-21",
-  "expectations": [
-   {
-    "date": "2026-11-21",
-    "text": "Upcoming corporate earnings reviews and central bank rate signals"
-   },
-   {
-    "date": "2026-11-22",
-    "text": "Tech sector stabilization dependent on upcoming earnings guidance"
-   },
-   {
-    "date": "2026-11-23",
-    "text": "Stabilization of AI-linked stock prices"
-   },
-   {
-    "date": "2026-11-28",
-    "text": "Upcoming economic data releases to dictate market direction next week"
-   },
-   {
-    "date": "2026-11-29",
-    "text": "Upcoming US employment data to dictate federal rate expectations"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-21",
-    "event": "Nasdaq drops 5.28% and S&P 500 drops 3.70% into correction territory"
-   },
-   {
-    "date": "2026-11-22",
-    "event": "S&P 500 and Nasdaq enter correction territory"
-   },
-   {
-    "date": "2026-11-22",
-    "event": "S&P 500 and Nasdaq enter official correction territory"
-   },
-   {
-    "date": "2026-11-23",
-    "event": "Market stabilization attempts"
-   },
-   {
-    "date": "2026-11-28",
-    "event": "Nasdaq surged 2.31% and S&P 500 rose 1.60% in Black Friday session"
-   },
-   {
-    "date": "2026-11-29",
-    "event": "Nasdaq jumps 2.31% on Black Friday recovery"
-   },
-   {
-    "date": "2026-11-29",
-    "event": "Nasdaq jumped 2.31% and Anthropic rallied 11% on Black Friday"
-   }
-  ],
-  "title": "Wall Street Rebounds as Anthropic and Tech Stocks Rally",
-  "status": "DEVELOPING",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "US markets closed sharply higher led by a 2.31% gain in Nasdaq as Anthropic jumped 11% back above its $83 IPO price, easing post-debut correction fears.",
-  "open_questions": [],
-  "last_seen": "2026-11-29"
- },
- "us-immigrant-medicare-cuts": {
-  "first_seen": "2026-11-25",
-  "expectations": [
-   {
-    "date": "2026-11-25",
-    "text": "Federal court hearings on emergency injunction applications"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-25",
-    "event": "Formal benefit termination notices distributed"
-   }
-  ],
-  "title": "300,000 Legal US Immigrants Face Loss of Federal Health Coverage",
-  "status": "DEVELOPING",
-  "stage": "IMPLEMENTED",
-  "summary": "US health authorities distributed termination notices revoking Medicare and Medicaid access for 300,000 legal immigrants, refugees, and parolees.",
-  "open_questions": [
-   "Will federal courts issue an emergency stay halting benefit cutoffs?"
-  ],
-  "last_seen": "2026-11-29"
+  "last_seen": "2026-12-14"
  },
  "spacex-orbital-data-center": {
   "first_seen": "2026-11-26",
@@ -188,195 +105,6 @@
    "When will prototype orbital compute nodes undergo space testing?"
   ],
   "last_seen": "2026-12-05"
- },
- "ibm-visa-sponsorship-end": {
-  "first_seen": "2026-11-27",
-  "expectations": [
-   {
-    "date": "2026-11-27",
-    "text": "Review of visa sponsorship policies by competitor IT firms"
-   },
-   {
-    "date": "2026-11-29",
-    "text": "Review of visa sponsorship policies by rival IT consulting firms"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-29",
-    "event": "Policy implemented across US consulting divisions"
-   }
-  ],
-  "title": "IBM Ends US Visa and Green Card Sponsorship for Consulting Roles",
-  "status": "DEVELOPING",
-  "stage": "IMPLEMENTED",
-  "summary": "IBM Consulting terminated US visa and green card sponsorship for most consulting roles, prioritizing local hiring.",
-  "open_questions": [
-   "Will other IT consulting competitors follow IBM's lead?"
-  ],
-  "last_seen": "2026-11-29"
- },
- "sap-ai-layoffs-10000": {
-  "first_seen": "2026-11-27",
-  "expectations": [
-   {
-    "date": "2026-11-27",
-    "text": "Finalization of role reassignments and severance packages over coming quarters"
-   },
-   {
-    "date": "2026-11-29",
-    "text": "Finalization of severance and role reassignments over coming quarters"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-29",
-    "event": "Formal announcement of 10,000 global role reductions"
-   }
-  ],
-  "title": "SAP Plans 10,000 Global Job Cuts in AI Restructuring",
-  "status": "DEVELOPING",
-  "stage": "PROPOSED",
-  "summary": "SAP announced plans to eliminate 10,000 positions globally to reallocate capital toward generative AI automation.",
-  "open_questions": [
-   "How many roles in India and Europe will be directly affected?"
-  ],
-  "last_seen": "2026-11-29"
- },
- "sebi-pre-ipo-exchange": {
-  "first_seen": "2026-11-28",
-  "expectations": [
-   {
-    "date": "2026-11-28",
-    "text": "SEBI consultation paper release on pre-IPO trading platform"
-   },
-   {
-    "date": "2026-11-29",
-    "text": "Release of SEBI formal consultation paper"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-28",
-    "event": "SEBI approved 8 IPO documents and announced pre-IPO platform plan"
-   },
-   {
-    "date": "2026-11-29",
-    "event": "Consultation paper announced for pre-IPO platform"
-   },
-   {
-    "date": "2026-11-29",
-    "event": "SEBI Chairman confirmed consultation paper for pre-IPO trading platform"
-   }
-  ],
-  "title": "SEBI Proposes Regulated Pre-IPO Trading Platform",
-  "status": "NEW",
-  "stage": "PROPOSED",
-  "summary": "SEBI announced plans to establish a dedicated, regulated exchange platform for pre-IPO share trading after banning informal Grey Market Premium metrics.",
-  "open_questions": [
-   "What specific eligibility criteria will SEBI mandate for pre-IPO share trading?"
-  ],
-  "last_seen": "2026-11-29"
- },
- "taiwan-nuclear-revival": {
-  "first_seen": "2026-11-29",
-  "expectations": [
-   {
-    "date": "2026-11-29",
-    "text": "Government ministries to draft safety recertification and grid reconnection schedules"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-29",
-    "event": "Nuclear-free policy scrapped via referendum"
-   },
-   {
-    "date": "2026-11-29",
-    "event": "Scrapped nuclear-free homeland policy via national referendum"
-   }
-  ],
-  "title": "Taiwan Voters Back Nuclear Revival in Referendum",
-  "status": "DEVELOPING",
-  "stage": "APPROVED/PASSED",
-  "summary": "Voters in Taiwan overwhelmingly approved a referendum to scrap the 'nuclear-free homeland' policy to power AI data centers and TSMC foundries.",
-  "open_questions": [
-   "What is the timeline for restarting closed nuclear reactors?"
-  ],
-  "last_seen": "2026-11-29"
- },
- "pakistan-saudi-deployment": {
-  "first_seen": "2026-11-29",
-  "expectations": [
-   {
-    "date": "2026-11-29",
-    "text": "Ongoing defense coordination between Islamabad and Riyadh"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-29",
-    "event": "Troops dispatched under bilateral security agreement"
-   },
-   {
-    "date": "2026-11-29",
-    "event": "Military deployment operationalized under bilateral security agreement"
-   }
-  ],
-  "title": "Pakistan Deploys Military Troops to Saudi Arabia",
-  "status": "DEVELOPING",
-  "stage": "IMPLEMENTED",
-  "summary": "Pakistan announced the deployment of combat military troops to Saudi Arabia to bolster air defenses against intensifying Houthi missile strikes.",
-  "open_questions": [
-   "What specific combat support roles will deployed troops undertake?"
-  ],
-  "last_seen": "2026-11-29"
- },
- "israel-unity-government-talks": {
-  "first_seen": "2026-11-29",
-  "expectations": [
-   {
-    "date": "2026-11-29",
-    "text": "Follow-up coalition negotiation sessions in Jerusalem"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-29",
-    "event": "Unity government coalition talks initiated"
-   }
-  ],
-  "title": "Israeli Leaders Hold Talks for National Unity Government",
-  "status": "DEVELOPING",
-  "stage": "NEGOTIATIONS",
-  "summary": "Israeli Prime Minister Benjamin Netanyahu and political rival Gadi Eisenkot held high-level talks on forming a national unity government to break political deadlock.",
-  "open_questions": [
-   "Will opposition factions agree to terms under Netanyahu's leadership?"
-  ],
-  "last_seen": "2026-11-29"
- },
- "starlink-middle-east-conflict": {
-  "first_seen": "2026-11-29",
-  "expectations": [
-   {
-    "date": "2026-11-29",
-    "text": "Enhanced security auditing of deployed satellite communication terminals"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-29",
-    "event": "Media reports detail unauthorized tactical terminal use"
-   }
-  ],
-  "title": "Reports Indicate Iran Utilized Starlink Terminals in Attacks",
-  "status": "NEW",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "Investigations indicated that Iranian forces utilized smuggled SpaceX Starlink satellite terminals to coordinate military operations and drone incursions against US forces.",
-  "open_questions": [
-   "How will SpaceX modify terminal geofencing and security protocols?"
-  ],
-  "last_seen": "2026-11-29"
  },
  "india-gdp-q2-growth": {
   "first_seen": "2026-11-30",
@@ -967,6 +695,10 @@
    {
     "date": "2026-12-12",
     "text": "Eisenkot White House visit to Washington"
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Supreme Court panel appointment in coming days"
    }
   ],
   "timeline": [
@@ -981,16 +713,21 @@
    {
     "date": "2026-12-12",
     "event": "Brent crude falls to $84.77 on de-escalation expectations"
+   },
+   {
+    "date": "2026-12-14",
+    "event": "Unanimous cabinet approval for state commission of inquiry"
    }
   ],
-  "title": "Gadi Eisenkot Becomes Israel PM Lowering Regional War Risk",
+  "title": "Israel Approves Independent State Inquiry Into October 7",
   "status": "MAJOR CHANGE",
   "stage": "IMPLEMENTED",
-  "summary": "Prime Minister Gadi Eisenkot took office in Israel, lowering market fears of strikes on Iran and driving a 6% plunge in crude oil.",
+  "summary": "The cabinet under Prime Minister Gadi Eisenkot voted unanimously to establish a state commission of inquiry into October 7 security failures.",
   "open_questions": [
-   "Will ceasefire negotiations in Gaza progress under Eisenkot?"
+   "Which judicial officials will the Supreme Court Chief Justice name to lead the inquiry panel?",
+   "Will former Prime Minister Benjamin Netanyahu comply with commission subpoenas?"
   ],
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-14"
  },
  "india-canada-trade-pact": {
   "first_seen": "2026-12-07",
@@ -1553,5 +1290,99 @@
    "How will platforms manage overseas roaming and multi-device desktop synchronization?"
   ],
   "last_seen": "2026-12-13"
+ },
+ "india-cpi-inflation-nov2026": {
+  "first_seen": "2026-12-14",
+  "expectations": [
+   {
+    "date": "2026-12-14",
+    "text": "RBI to keep repo rate unchanged at 6.00% or higher through Q1 2027"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-14",
+    "event": "November CPI officially prints at 6.17% breaching RBI ceiling"
+   }
+  ],
+  "title": "India Retail Inflation Hits 25-Month High of 6.17%",
+  "status": "MAJOR CHANGE",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "India's retail inflation rose to 6.17% in November as food inflation climbed to 9.04%, driven by a 117.8% spike in onion prices and pushing the index above the RBI's upper 6% threshold.",
+  "open_questions": [
+   "Will the RBI consider further policy tightening in early 2027?",
+   "How quickly will winter crop arrivals moderate vegetable price spikes?"
+  ],
+  "last_seen": "2026-12-14"
+ },
+ "uk-russia-energy-cyberattack": {
+  "first_seen": "2026-12-14",
+  "expectations": [
+   {
+    "date": "2026-12-14",
+    "text": "Burnham confronts Russian representatives during virtual G20 sessions"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-14",
+    "event": "UK sanctions FSB cyber unit over national power grid attack"
+   }
+  ],
+  "title": "UK Blames Russia for Energy Grid Cyberattack and Imposes Sanctions",
+  "status": "NEW",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "The UK officially attributed a June cyberattack on its energy infrastructure to Russia's FSB, sanctioning the responsible cyber unit and promising confrontation at the G20.",
+  "open_questions": [
+   "Will NATO allies issue coordinated counter-sanctions or joint cyber advisories?",
+   "What response will Russia give during G20 summit sessions?"
+  ],
+  "last_seen": "2026-12-14"
+ },
+ "china-gansu-earthquake": {
+  "first_seen": "2026-12-14",
+  "expectations": [
+   {
+    "date": "2026-12-14",
+    "text": "Completion of search and rescue operations within 72 hours"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-14",
+    "event": "Disaster declaration and nationwide emergency mobilization"
+   }
+  ],
+  "title": "Magnitude 5.8 Earthquake Kills Over 60 in Gansu, China",
+  "status": "NEW",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "A 5.8-magnitude earthquake struck China's Gansu province, killing at least 62 people and trapping dozens in freezing sub-zero conditions.",
+  "open_questions": [
+   "What is the final casualty count as rescue teams reach isolated mountain villages?"
+  ],
+  "last_seen": "2026-12-14"
+ },
+ "carlsberg-india-ipo": {
+  "first_seen": "2026-12-14",
+  "expectations": [
+   {
+    "date": "2026-12-14",
+    "text": "Anchor investor bidding opens on December 16 ahead of public launch"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-14",
+    "event": "Price band and issue dates formally announced"
+   }
+  ],
+  "title": "Carlsberg India Fixes ₹3,673 Crore IPO Price Band",
+  "status": "NEW",
+  "stage": "FORMALLY ANNOUNCED",
+  "summary": "Carlsberg India set its IPO price band at ₹404-425 per share for a ₹3,672.8 crore public issue opening December 17, structured entirely as an Offer for Sale.",
+  "open_questions": [
+   "Will institutional investors fully subscribe to a 100% OFS issue?"
+  ],
+  "last_seen": "2026-12-14"
  }
 }
