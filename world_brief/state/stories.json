@@ -3,10 +3,6 @@
   "first_seen": "2026-10-13",
   "expectations": [
    {
-    "date": "2026-12-02",
-    "text": "Final treaty text signing and publication"
-   },
-   {
     "date": "2026-12-04",
     "text": "Legal treaty text finalization and signing ceremony"
    },
@@ -21,16 +17,16 @@
    {
     "date": "2026-12-14",
     "text": "Finalization of legal text following completion of US tariff investigation reviews"
+   },
+   {
+    "date": "2026-12-15",
+    "text": "Full legal text operationalization and tariff reductions in early 2027"
    }
   ],
   "timeline": [
    {
-    "date": "2026-10-13..2026-11-19",
+    "date": "2026-10-13..2026-11-28",
     "event": "Jaishankar statement; Jaishankar statement on trade deal progress; First tranche finalised; legal drafting underway; First tranche finalised; legal text drafting initiated; Legal drafting underway after first tranche fin"
-   },
-   {
-    "date": "2026-11-28",
-    "event": "Piyush Goyal re-confirmed trade deal near finalization"
    },
    {
     "date": "2026-11-29",
@@ -63,17 +59,20 @@
    {
     "date": "2026-12-14",
     "event": "Trump publicly declares bilateral trade pact very close"
+   },
+   {
+    "date": "2026-12-15",
+    "event": "Interim trade deal officially signed/finalized"
    }
   ],
-  "title": "Trump and Modi Advance Bilateral Trade Deal at G20",
-  "status": "DEVELOPING",
-  "stage": "NEGOTIATIONS",
-  "summary": "President Trump stated a US-India trade deal is very close while Indian commerce officials confirmed talks are in the final stage ahead of bilateral meetings in Miami.",
+  "title": "India and US Finalize Historic Interim Trade Agreement",
+  "status": "MAJOR CHANGE",
+  "stage": "SIGNED/FINALIZED",
+  "summary": "India and the US announced the conclusion of an interim trade deal targeting $500 billion in trade by 2030, easing US tariff threats while protecting India's sensitive dairy and farm sectors.",
   "open_questions": [
-   "Will a preliminary framework be signed before the conclusion of the G20 summit?",
-   "What concessions will India offer on agricultural and medical imports?"
+   "When will formal legislative and tariff implementation take effect in 2027?"
   ],
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  "spacex-orbital-data-center": {
   "first_seen": "2026-11-26",
@@ -105,29 +104,6 @@
    "When will prototype orbital compute nodes undergo space testing?"
   ],
   "last_seen": "2026-12-05"
- },
- "india-gdp-q2-growth": {
-  "first_seen": "2026-11-30",
-  "expectations": [
-   {
-    "date": "2026-11-30",
-    "text": "RBI monetary policy rate hike evaluation"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-30",
-    "event": "7.9% Q2 GDP growth print released"
-   }
-  ],
-  "title": "India Q2 GDP Surges 7.9% on Strong Manufacturing",
-  "status": "MAJOR CHANGE",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "India's real GDP grew 7.9% in Q2 FY27, beating estimates, supported by 14.3% manufacturing growth and robust services.",
-  "open_questions": [
-   "Will the RBI raise repo rates in response to robust economic growth?"
-  ],
-  "last_seen": "2026-11-30"
  },
  "nvidia-congressional-hearing": {
   "first_seen": "2026-11-30",
@@ -191,52 +167,6 @@
    "Will the US Commerce Department mandate telemetry monitoring on all AI chips?"
   ],
   "last_seen": "2026-12-11"
- },
- "india-rupee-monthly-gain": {
-  "first_seen": "2026-11-30",
-  "expectations": [
-   {
-    "date": "2026-11-30",
-    "text": "Rupee stability amid foreign capital movements"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-30",
-    "event": "Monthly close at 92.35 per US dollar"
-   }
-  ],
-  "title": "Indian Rupee Logs Best Month in Eight Years",
-  "status": "MAJOR CHANGE",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "The Indian rupee closed at 92.35 per dollar, achieving its best monthly gain in eight years backed by $16 billion in FII inflows.",
-  "open_questions": [
-   "Will foreign portfolio inflows sustain through December?"
-  ],
-  "last_seen": "2026-11-30"
- },
- "japan-nuclear-fusion-alliance": {
-  "first_seen": "2026-11-30",
-  "expectations": [
-   {
-    "date": "2026-11-30",
-    "text": "Commercial fusion reactor development by 2030s"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-30",
-    "event": "57-firm alliance formation announced"
-   }
-  ],
-  "title": "Japan Forms 57-Company Alliance for Commercial Fusion Reactor",
-  "status": "NEW",
-  "stage": "FORMALLY ANNOUNCED",
-  "summary": "Japan brought together 57 companies to form an industrial alliance aimed at building a commercial nuclear fusion reactor by the 2030s.",
-  "open_questions": [
-   "What is the specific roadmap for prototype magnetic confinement?"
-  ],
-  "last_seen": "2026-11-30"
  },
  "anthropic-crypto-flaw": {
   "first_seen": "2026-12-01",
@@ -1368,21 +1298,98 @@
    {
     "date": "2026-12-14",
     "text": "Anchor investor bidding opens on December 16 ahead of public launch"
+   },
+   {
+    "date": "2026-12-15",
+    "text": "Anchor bidding on Dec 16 followed by public subscription Dec 17-19"
    }
   ],
   "timeline": [
    {
     "date": "2026-12-14",
     "event": "Price band and issue dates formally announced"
+   },
+   {
+    "date": "2026-12-15",
+    "event": "Price band and dates confirmed"
    }
   ],
   "title": "Carlsberg India Fixes ₹3,673 Crore IPO Price Band",
-  "status": "NEW",
+  "status": "DEVELOPING",
   "stage": "FORMALLY ANNOUNCED",
   "summary": "Carlsberg India set its IPO price band at ₹404-425 per share for a ₹3,672.8 crore public issue opening December 17, structured entirely as an Offer for Sale.",
   "open_questions": [
    "Will institutional investors fully subscribe to a 100% OFS issue?"
   ],
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
+ },
+ "uk-meta-whatsapp-ai": {
+  "first_seen": "2026-12-15",
+  "expectations": [
+   {
+    "date": "2026-12-15",
+    "text": "CMA to publish full competition investigation findings in 2027"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-15",
+    "event": "CMA interim enforcement order issued"
+   }
+  ],
+  "title": "UK CMA Orders Meta to Allow Rival AI Agents on WhatsApp",
+  "status": "NEW",
+  "stage": "APPROVED/PASSED",
+  "summary": "The UK Competition and Markets Authority ordered Meta to allow third-party AI agents on WhatsApp after Meta blocked rival assistant Instinct.",
+  "open_questions": [
+   "Will Meta appeal the CMA order or expand agent access globally?"
+  ],
+  "last_seen": "2026-12-15"
+ },
+ "canada-cpi-dec2026": {
+  "first_seen": "2026-12-15",
+  "expectations": [
+   {
+    "date": "2026-12-15",
+    "text": "Bank of Canada rate hold at upcoming January policy meeting"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-15",
+    "event": "November CPI printed at 2.4%"
+   }
+  ],
+  "title": "Canada Inflation Drops to 2.4% in November",
+  "status": "NEW",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "Canadian CPI inflation fell to 2.4% year-over-year in November due to lower gas prices, signalling a likely rate pause by the Bank of Canada.",
+  "open_questions": [
+   "Will the Bank of Canada hold rates steady through Q1 2027?"
+  ],
+  "last_seen": "2026-12-15"
+ },
+ "openai-skydive-agent": {
+  "first_seen": "2026-12-15",
+  "expectations": [
+   {
+    "date": "2026-12-15",
+    "text": "Developer rollouts and workflow integration testing on macOS"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-15",
+    "event": "Skydive voice agent revealed"
+   }
+  ],
+  "title": "OpenAI Unveils Skydive Voice Computer Agent",
+  "status": "NEW",
+  "stage": "ANNOUNCED",
+  "summary": "OpenAI launched Skydive, a real-time voice-activated agent capable of controlling Mac desktop computers directly.",
+  "open_questions": [
+   "When will Skydive support Windows and enterprise administration environments?"
+  ],
+  "last_seen": "2026-12-15"
  }
 }

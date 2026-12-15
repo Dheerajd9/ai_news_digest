@@ -2,7 +2,7 @@
 "entities": {
 "Donald Trump": {
 "first_seen": "2026-10-11",
-"count": 13,
+"count": 14,
 "stories": [
 "russia-ukraine-energy-truce",
 "russia-diesel-sanctions",
@@ -13,7 +13,7 @@
 "us-government-shutdown-averted",
 "india-us-trade-talks"
 ],
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
 },
 "Ukraine": {
 "first_seen": "2026-10-11",
@@ -219,28 +219,29 @@
 },
 "Meta": {
 "first_seen": "2026-10-12",
-"count": 5,
+"count": 6,
 "stories": [
 "meta-muse-wonder",
 "meta-new-mexico-penalty",
-"sebi-whatsapp-scam-alert"
+"sebi-whatsapp-scam-alert",
+"uk-meta-whatsapp-ai"
 ],
-"last_seen": "2026-12-09"
+"last_seen": "2026-12-15"
 },
 "OpenAI": {
 "first_seen": "2026-10-12",
-"count": 25,
+"count": 26,
 "stories": [
-"openai-11b-funding",
 "openai-chatgpt-wallet",
 "openai-apple-lawsuit",
 "openai-revenue-slowdown",
 "anthropic-crypto-flaw",
 "telangana-invest-summit",
 "ai-agent-interoperability-standards",
-"openai-gpt-astra-revenue"
+"openai-gpt-astra-revenue",
+"openai-skydive-agent"
 ],
-"last_seen": "2026-12-13"
+"last_seen": "2026-12-15"
 },
 "Anthropic": {
 "first_seen": "2026-10-12",
@@ -303,15 +304,6 @@
 ],
 "last_seen": "2026-12-08"
 },
-"US Bureau of Labor Statistics": {
-"first_seen": "2026-10-14",
-"count": 4,
-"stories": [
-"us-cpi-inflation-sept",
-"us-ppi-inflation-sept"
-],
-"last_seen": "2026-10-15"
-},
 "Federal Reserve": {
 "first_seen": "2026-10-14",
 "count": 16,
@@ -329,7 +321,7 @@
 },
 "Government of India": {
 "first_seen": "2026-10-14",
-"count": 92,
+"count": 93,
 "stories": [
 "middle-east-hormuz-clash",
 "telangana-invest-summit",
@@ -340,7 +332,7 @@
 "india-sim-binding-mandate",
 "india-cpi-inflation-nov2026"
 ],
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
 },
 "S. Jaishankar": {
 "first_seen": "2026-10-14",
@@ -364,14 +356,6 @@
 "india-us-trade-talks"
 ],
 "last_seen": "2026-11-01"
-},
-"ChatGPT": {
-"first_seen": "2026-10-14",
-"count": 2,
-"stories": [
-"openai-state-lawsuits"
-],
-"last_seen": "2026-10-15"
 },
 "SEC": {
 "first_seen": "2026-10-15",
@@ -411,7 +395,7 @@
 },
 "SEBI": {
 "first_seen": "2026-10-15",
-"count": 24,
+"count": 25,
 "stories": [
 "sebi-nri-digital-kyc",
 "cocacola-india-ipo",
@@ -422,7 +406,7 @@
 "sebi-whatsapp-scam-alert",
 "carlsberg-india-ipo"
 ],
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
 },
 "Nirmala Sitharaman": {
 "first_seen": "2026-10-16",
@@ -490,13 +474,14 @@
 },
 "Mark Carney": {
 "first_seen": "2026-10-17",
-"count": 10,
+"count": 11,
 "stories": [
 "canada-express-entry-high-wage",
 "alberta-independence-referendum",
-"india-canada-trade-pact"
+"india-canada-trade-pact",
+"canada-cpi-dec2026"
 ],
-"last_seen": "2026-12-13"
+"last_seen": "2026-12-15"
 },
 "Air India": {
 "first_seen": "2026-10-17",
@@ -922,7 +907,7 @@
 },
 "US Government": {
 "first_seen": "2026-11-15",
-"count": 45,
+"count": 46,
 "stories": [
 "us-nvidia-chip-smuggling",
 "fed-rate-hike-dec2026",
@@ -933,7 +918,7 @@
 "us-government-shutdown-averted",
 "india-us-trade-talks"
 ],
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
 },
 "NATO": {
 "first_seen": "2026-11-15",
@@ -1017,22 +1002,6 @@
 "india-new-zealand-test-record"
 ],
 "last_seen": "2026-11-22"
-},
-"Government of Nepal": {
-"first_seen": "2026-11-23",
-"count": 1,
-"stories": [
-"india-nepal-aid"
-],
-"last_seen": "2026-11-23"
-},
-"Government of Australia": {
-"first_seen": "2026-11-23",
-"count": 1,
-"stories": [
-"ai-regulation-trend"
-],
-"last_seen": "2026-11-23"
 },
 "IPO": {
 "first_seen": "2026-11-24",
@@ -1308,12 +1277,12 @@
 },
 "Narendra Modi": {
 "first_seen": "2026-12-07",
-"count": 7,
+"count": 8,
 "stories": [
 "india-canada-trade-pact",
 "india-us-trade-talks"
 ],
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
 },
 "AfD": {
 "first_seen": "2026-12-08",
@@ -1341,12 +1310,13 @@
 },
 "WhatsApp": {
 "first_seen": "2026-12-08",
-"count": 3,
+"count": 4,
 "stories": [
 "sebi-whatsapp-scam-alert",
-"india-sim-binding-mandate"
+"india-sim-binding-mandate",
+"uk-meta-whatsapp-ai"
 ],
-"last_seen": "2026-12-13"
+"last_seen": "2026-12-15"
 },
 "Health Department": {
 "first_seen": "2026-12-08",
@@ -1455,22 +1425,61 @@
 },
 "UK Government": {
 "first_seen": "2026-12-14",
-"count": 1,
+"count": 2,
 "stories": [
-"uk-russia-energy-cyberattack"
+"uk-russia-energy-cyberattack",
+"uk-meta-whatsapp-ai"
 ],
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
 },
 "Carlsberg India": {
 "first_seen": "2026-12-14",
-"count": 1,
+"count": 2,
 "stories": [
 "carlsberg-india-ipo"
 ],
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-15"
+},
+"Bank of Canada": {
+"first_seen": "2026-12-15",
+"count": 1,
+"stories": [
+"canada-cpi-dec2026"
+],
+"last_seen": "2026-12-15"
 }
 },
 "connections": [
+{
+"text": "Consumer spending growth -> Indian primary market boom -> multinational subsidiary listings",
+"first_seen": "2026-12-14",
+"last_seen": "2026-12-15",
+"count": 2
+},
+{
+"text": "Trade deal -> 97% tariff elimination -> Indian textile/MSME export boost",
+"first_seen": "2026-12-13",
+"last_seen": "2026-12-15",
+"count": 3
+},
+{
+"text": "Interoperability mandate -> open AI competition -> desktop and mobile agent adoption",
+"first_seen": "2026-12-15",
+"last_seen": "2026-12-15",
+"count": 1
+},
+{
+"text": "Falling gas prices -> lower headline CPI -> central bank interest rate pause",
+"first_seen": "2026-12-15",
+"last_seen": "2026-12-15",
+"count": 1
+},
+{
+"text": "Multimodal AI capabilities -> desktop automation -> shift in software skills",
+"first_seen": "2026-12-15",
+"last_seen": "2026-12-15",
+"count": 1
+},
 {
 "text": "Food inflation spike -> CPI breaches 6% -> RBI rate cuts delayed -> EMIs stay high",
 "first_seen": "2026-12-14",
@@ -1500,18 +1509,6 @@
 "first_seen": "2026-12-14",
 "last_seen": "2026-12-14",
 "count": 1
-},
-{
-"text": "Consumer spending growth -> Indian primary market boom -> multinational subsidiary listings",
-"first_seen": "2026-12-14",
-"last_seen": "2026-12-14",
-"count": 1
-},
-{
-"text": "Trade deal -> 97% tariff elimination -> Indian textile/MSME export boost",
-"first_seen": "2026-12-13",
-"last_seen": "2026-12-13",
-"count": 2
 },
 {
 "text": "Stopgap bill signed -> federal agencies open -> immigration processing continues",
@@ -1812,24 +1809,6 @@
 "first_seen": "2026-12-02",
 "last_seen": "2026-12-03",
 "count": 2
-},
-{
-"text": "AI lab expansion -> public sector deployment -> India tech ecosystem",
-"first_seen": "2026-12-03",
-"last_seen": "2026-12-03",
-"count": 1
-},
-{
-"text": "Warren Buffett passing -> value investing legacy -> institutional market sentiment",
-"first_seen": "2026-12-02",
-"last_seen": "2026-12-02",
-"count": 1
-},
-{
-"text": "FII inflows -> rupee appreciation -> lower import costs",
-"first_seen": "2026-11-30",
-"last_seen": "2026-11-30",
-"count": 1
 }
 ]
 }
