@@ -1,31 +1,6 @@
 {
  "sent": [
   {
-   "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-   "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-   "at": "2026-12-09T13:11:51+00:00"
-  },
-  {
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-   "at": "2026-12-09T13:11:51+00:00"
-  },
-  {
-   "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-   "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-   "at": "2026-12-09T13:11:51+00:00"
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qbEJUWnVzMm1RRjRxdXdkUDFXVjdmZlhYQjVsMGFUU29xcEloLVhWaVE4U2l2YXluN2RSTHhNb1VmMzNvVHl0cmJUT0FiYlUxWkJmSEIzTTl4MXk2WmVydWo3N1haRFhlTzRHOGlYSGtKa2dVS2xr0gF3QVVfeXFMTWpsQlRadXMybVFGNHF1d2RQMVdWN2ZmWFhCNWwwYVRTb3FwSWgtWFZpUThTaXZheW43ZFJMeE1vVWYzM29UeXRyYlRPQWJiVTFaQmZIQjNNOXgxeTZaZXJ1ajc3WFpEWGVPNEc4aVhIa0prZ1VLbGs?oc=5",
-   "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
-   "at": "2026-12-09T13:11:51+00:00"
-  },
-  {
-   "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-   "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-   "at": "2026-12-09T13:11:51+00:00"
-  },
-  {
    "link": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
    "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
    "at": "2026-12-10T13:11:44+00:00"
@@ -149,6 +124,31 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRUR0ZEEtaFlXY1ZfUE1Ib2loLWhYSE43UXRLR1VBMVFJUTRJblN4ejh6QXNfZUhrVFNVendYN2JSWjk2akl4VEhBTnQxblhuYS1idnJjdTZHWXVpVVRZdHpJUnRqQ0w3amhuM2VfcXJ0THRhR3ZCaXdwazNaQ3VFSmFKVzlLTHV1NFQ1WDhMcnp5eEtreUk2X3YtOXhmN2JvWnFkdw?oc=5",
    "title": "Google\u2019s Gemini Smart Glasses Go on Sale From $395 as First Reviews Arrive",
    "at": "2026-12-14T13:12:00+00:00"
+  },
+  {
+   "link": "https://openai.com/index/meet-skydive",
+   "title": "Meet Skydive",
+   "at": "2026-12-15T13:12:04+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+   "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+   "at": "2026-12-15T13:12:04+00:00"
+  },
+  {
+   "link": "https://openai.com/index/preserving-human-understanding",
+   "title": "Preserving human understanding in the age of superintelligence",
+   "at": "2026-12-15T13:12:04+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+   "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
+   "at": "2026-12-15T13:12:04+00:00"
+  },
+  {
+   "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+   "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+   "at": "2026-12-15T13:12:04+00:00"
   }
  ]
 }
