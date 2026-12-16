@@ -109,10 +109,6 @@
   "first_seen": "2026-11-30",
   "expectations": [
    {
-    "date": "2026-12-02",
-    "text": "Congressional hearings on export control enforcement"
-   },
-   {
     "date": "2026-12-04",
     "text": "Nvidia board response to congressional subpoena demands"
    },
@@ -127,6 +123,10 @@
    {
     "date": "2026-12-11",
     "text": "Stricter export licensing rules from Washington"
+   },
+   {
+    "date": "2026-12-16",
+    "text": "Senate testimony by Commerce Secretary Howard Lutnick on Dec 17"
    }
   ],
   "timeline": [
@@ -157,16 +157,21 @@
    {
     "date": "2026-12-11",
     "event": "Nvidia shifts high-end AI chips to lease-only model"
+   },
+   {
+    "date": "2026-12-16",
+    "event": "Stock falls 50% from peak amid expanding hearings"
    }
   ],
-  "title": "Nvidia Switches to Hardware Leasing After Capitol Hill Scrutiny",
+  "title": "Nvidia Stock Halved from Peak as Congress Probes Foreign Disclosures",
   "status": "MAJOR CHANGE",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Nvidia announced it will lease rather than sell Vera Rubin systems to curb unauthorized chip diversion to China following closed-door congressional hearings.",
+  "summary": "Nvidia stock closed down 50% from its record peak at $119 after CEO Jensen Huang disclosed additional personal ties during closed-door congressional investigations.",
   "open_questions": [
-   "Will the US Commerce Department mandate telemetry monitoring on all AI chips?"
+   "Will Commerce Secretary Lutnick face congressional calls to tighten export rules?",
+   "Will the DOJ open a formal investigation into chip export compliance?"
   ],
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-16"
  },
  "anthropic-crypto-flaw": {
   "first_seen": "2026-12-01",
@@ -230,71 +235,6 @@
    "When will NIST-standard PQC be fully active across all commercial API endpoints?"
   ],
   "last_seen": "2026-12-13"
- },
- "kim-china-state-visit": {
-  "first_seen": "2026-12-01",
-  "expectations": [],
-  "timeline": [],
-  "title": "North Korea's Kim Jong Un Arrives in Beijing for State Visit",
-  "status": "NEW",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "Kim Jong Un arrived in Beijing via armored train for a formal state visit with Xi Jinping to bolster economic and diplomatic ties.",
-  "open_questions": [
-   "What specific bilateral trade or defense agreements will be signed?"
-  ],
-  "last_seen": "2026-12-01"
- },
- "rbi-refiner-dollar-window": {
-  "first_seen": "2026-12-01",
-  "expectations": [],
-  "timeline": [],
-  "title": "RBI Modifies Emergency Dollar Support for State Oil Refiners",
-  "status": "NEW",
-  "stage": "IMPLEMENTED",
-  "summary": "The RBI directed state oil refiners to buy 50% of their dollar needs from open markets as $16B in FII inflows strengthened foreign exchange reserves.",
-  "open_questions": [
-   "Will full market dollar sourcing be restored by Q4?"
-  ],
-  "last_seen": "2026-12-01"
- },
- "tata-sons-ipo-plan": {
-  "first_seen": "2026-12-01",
-  "expectations": [],
-  "timeline": [],
-  "title": "Tata Sons Board Clears IPO Listing Plan",
-  "status": "NEW",
-  "stage": "APPROVED/PASSED",
-  "summary": "The Tata Sons board approved an IPO listing plan to comply with RBI upper-layer Core Investment Company regulations and approved ₹11,500 cr for Air India.",
-  "open_questions": [
-   "When will Tata Sons submit its official RHP to SEBI?"
-  ],
-  "last_seen": "2026-12-01"
- },
- "australia-student-visa-hike": {
-  "first_seen": "2026-12-01",
-  "expectations": [],
-  "timeline": [],
-  "title": "Australia Increases Onshore Student Visa Fee to A$4,000",
-  "status": "NEW",
-  "stage": "IMPLEMENTED",
-  "summary": "Australia introduced an AUD $1,500 onshore surcharge, raising total student visa fees to A$4,000 to curb net overseas migration.",
-  "open_questions": [
-   "How significantly will onshore student visa extensions fall?"
-  ],
-  "last_seen": "2026-12-01"
- },
- "canada-ai-cyberattack": {
-  "first_seen": "2026-12-01",
-  "expectations": [],
-  "timeline": [],
-  "title": "Canada Detects Suspected AI-Assisted Cyber Intrusion",
-  "status": "NEW",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "Canada's Office of the Chief Information Officer detected AI-assisted cyber intrusion tools on federal networks, warning of service downtime.",
-  "open_questions": [
-   "Which specific government departments were targeted?"
-  ],
-  "last_seen": "2026-12-01"
  },
  "india-delimitation-bill": {
   "first_seen": "2026-12-02",
@@ -1023,6 +963,10 @@
    {
     "date": "2026-12-13",
     "text": "Legal challenges filed in US federal district courts against DOL wage thresholds"
+   },
+   {
+    "date": "2026-12-16",
+    "text": "Full enforcement across USCIS service centers"
    }
   ],
   "timeline": [
@@ -1033,16 +977,20 @@
    {
     "date": "2026-12-13",
     "event": "Kroger PERM certifications frozen following congressional scrutiny"
+   },
+   {
+    "date": "2026-12-16",
+    "event": "Premium processing clock delay rule officially published"
    }
   ],
-  "title": "US Hikes H-1B Prevailing Wages and Halts Kroger Green Cards",
+  "title": "US Publishes Premium Processing Overhaul for Employment Visas",
   "status": "DEVELOPING",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "The US Department of Labor published higher H-1B wage minimums for February 2027, launched national audits, and froze Kroger PERM filings following corporate layoffs.",
+  "stage": "EFFECTIVE",
+  "summary": "US immigration authorities published final regulations delaying the premium processing clock until all biometrics and background checks clear.",
   "open_questions": [
-   "Will industry groups secure a preliminary injunction against the wage rule in federal court?"
+   "How significantly will processing delays impact OPT and H-1B transition windows in 2027?"
   ],
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-16"
  },
  "us-government-shutdown-averted": {
   "first_seen": "2026-12-12",
@@ -1391,5 +1339,101 @@
    "When will Skydive support Windows and enterprise administration environments?"
   ],
   "last_seen": "2026-12-15"
+ },
+ "russia-ukraine-pow-swap": {
+  "first_seen": "2026-12-16",
+  "expectations": [
+   {
+    "date": "2026-12-16",
+    "text": "Completion of all planned prisoner releases over coming days"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-16",
+    "event": "Largest POW swap begins in Belarus"
+   }
+  ],
+  "title": "Russia and Ukraine Begin Historic 3,404 Prisoner Exchange",
+  "status": "MAJOR CHANGE",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "Russia and Ukraine began their largest prisoner swap of the war in Belarus, releasing 500 troops each side toward a 3,404 total goal under US observation.",
+  "open_questions": [
+   "Will all 3,404 planned prisoner releases complete without disruption?",
+   "Will diplomatic channels in Belarus expand into broader ceasefire talks?"
+  ],
+  "last_seen": "2026-12-16"
+ },
+ "us-states-ai-lawsuit": {
+  "first_seen": "2026-12-16",
+  "expectations": [
+   {
+    "date": "2026-12-16",
+    "text": "Initial court hearings on motion to dismiss in early 2027"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-16",
+    "event": "First coordinated state lawsuits against frontier AI training"
+   }
+  ],
+  "title": "Five US States Sue OpenAI and Anthropic to Halt Model Training",
+  "status": "NEW",
+  "stage": "COURT CASE",
+  "summary": "Attorneys general in five US states filed lawsuits against OpenAI, Anthropic, and other AI companies alleging ultrahazardous activity and seeking training injunctions.",
+  "open_questions": [
+   "Will a state judge grant a preliminary injunction halting AI cluster training?",
+   "Will the federal government intervene to challenge state jurisdiction over AI?"
+  ],
+  "last_seen": "2026-12-16"
+ },
+ "hyderabad-metro-state-takeover": {
+  "first_seen": "2026-12-16",
+  "expectations": [
+   {
+    "date": "2026-12-16",
+    "text": "New state management board to publish operational plan for Phase 2"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-16",
+    "event": "Full public acquisition and management board transfer finalized"
+   }
+  ],
+  "title": "Telangana Government Completes Full Acquisition of Hyderabad Metro",
+  "status": "MAJOR CHANGE",
+  "stage": "IMPLEMENTED",
+  "summary": "Telangana completed the acquisition of L&T's entire stake in Hyderabad Metro Phase 1, assuming 100% public ownership and relieving L&T of ₹13,500 crore debt.",
+  "open_questions": [
+   "When will the state cabinet approve funding for Phase 2 Hitec City metro expansion?",
+   "Will ticket fares be subsidized under state ownership?"
+  ],
+  "last_seen": "2026-12-16"
+ },
+ "sebi-ipo-gmp-ban": {
+  "first_seen": "2026-12-16",
+  "expectations": [
+   {
+    "date": "2026-12-16",
+    "text": "Audits of broker apps and financial portals for compliance"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-16",
+    "event": "Official circular banning GMP disclosures issued"
+   }
+  ],
+  "title": "SEBI Prohibits Registered Entities from Publishing IPO Grey Market Premiums",
+  "status": "NEW",
+  "stage": "IMPLEMENTED",
+  "summary": "SEBI issued binding directives barring stockbrokers, exchanges, and financial portals from publishing unregulated IPO Grey Market Premium figures.",
+  "open_questions": [
+   "Will retail participation in high-valuation IPOs cool without GMP hype?",
+   "How will SEBI enforce bans on anonymous social media tipsters?"
+  ],
+  "last_seen": "2026-12-16"
  }
 }
