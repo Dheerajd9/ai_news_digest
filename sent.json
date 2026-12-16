@@ -1,31 +1,6 @@
 {
  "sent": [
   {
-   "link": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
-   "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
-   "at": "2026-12-10T13:11:44+00:00"
-  },
-  {
-   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "at": "2026-12-10T13:11:44+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
-   "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
-   "at": "2026-12-10T13:11:44+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
-   "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
-   "at": "2026-12-10T13:11:44+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
-   "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
-   "at": "2026-12-10T13:11:44+00:00"
-  },
-  {
    "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
    "title": "The HomeView\u2019s first big update lets you chat with AI assistants like ChatGPT and Claude",
    "at": "2026-12-11T13:16:04+00:00"
@@ -149,6 +124,31 @@
    "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
    "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
    "at": "2026-12-15T13:12:04+00:00"
+  },
+  {
+   "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+   "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+   "at": "2026-12-16T13:12:24+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+   "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+   "at": "2026-12-16T13:12:24+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+   "title": "Deepseek's newest model beat rivals on hacking performance and price",
+   "at": "2026-12-16T13:12:24+00:00"
+  },
+  {
+   "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+   "title": "The New York Times reaches AI licensing deal with Google",
+   "at": "2026-12-16T13:12:24+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
+   "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
+   "at": "2026-12-16T13:12:24+00:00"
   }
  ]
 }
