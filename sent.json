@@ -1,31 +1,6 @@
 {
  "sent": [
   {
-   "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-   "title": "The HomeView\u2019s first big update lets you chat with AI assistants like ChatGPT and Claude",
-   "at": "2026-12-11T13:16:04+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
-   "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
-   "at": "2026-12-11T13:16:04+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
-   "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
-   "at": "2026-12-11T13:16:04+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
-   "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
-   "at": "2026-12-11T13:16:04+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
-   "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
-   "at": "2026-12-11T13:16:04+00:00"
-  },
-  {
    "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
    "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
    "at": "2026-12-12T13:12:42+00:00"
@@ -149,6 +124,31 @@
    "link": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
    "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
    "at": "2026-12-16T13:12:24+00:00"
+  },
+  {
+   "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "at": "2026-12-17T13:14:59+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
+   "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
+   "at": "2026-12-17T13:14:59+00:00"
+  },
+  {
+   "link": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+   "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+   "at": "2026-12-17T13:14:59+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
+   "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
+   "at": "2026-12-17T13:14:59+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
+   "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
+   "at": "2026-12-17T13:14:59+00:00"
   }
  ]
 }
