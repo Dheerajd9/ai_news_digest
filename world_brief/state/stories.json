@@ -109,10 +109,6 @@
   "first_seen": "2026-11-30",
   "expectations": [
    {
-    "date": "2026-12-04",
-    "text": "Nvidia board response to congressional subpoena demands"
-   },
-   {
     "date": "2026-12-06",
     "text": "Nvidia audit committee report and SEC filing submission"
    },
@@ -127,6 +123,10 @@
    {
     "date": "2026-12-16",
     "text": "Senate testimony by Commerce Secretary Howard Lutnick on Dec 17"
+   },
+   {
+    "date": "2026-12-17",
+    "text": "Stricter export licensing and enforcement oversight from Washington"
    }
   ],
   "timeline": [
@@ -161,17 +161,20 @@
    {
     "date": "2026-12-16",
     "event": "Stock falls 50% from peak amid expanding hearings"
+   },
+   {
+    "date": "2026-12-17",
+    "event": "Lutnick Senate testimony"
    }
   ],
-  "title": "Nvidia Stock Halved from Peak as Congress Probes Foreign Disclosures",
+  "title": "Senate Grills Commerce Secretary Lutnick Over Nvidia Chip Export Leaks",
   "status": "MAJOR CHANGE",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Nvidia stock closed down 50% from its record peak at $119 after CEO Jensen Huang disclosed additional personal ties during closed-door congressional investigations.",
+  "summary": "Senate committees questioned Commerce Secretary Howard Lutnick over how restricted Nvidia AI chips reached China, while California police recovered $200M in stolen chips.",
   "open_questions": [
-   "Will Commerce Secretary Lutnick face congressional calls to tighten export rules?",
    "Will the DOJ open a formal investigation into chip export compliance?"
   ],
-  "last_seen": "2026-12-16"
+  "last_seen": "2026-12-17"
  },
  "anthropic-crypto-flaw": {
   "first_seen": "2026-12-01",
@@ -447,17 +450,20 @@
    {
     "date": "2026-12-13",
     "event": "Three tankers struck by naval mines in Hormuz chokepoint"
+   },
+   {
+    "date": "2026-12-17",
+    "event": "Vessel sunk off Djibouti"
    }
   ],
-  "title": "Three Tankers Damaged by Naval Mines in Strait of Hormuz",
+  "title": "Tanker Attacks Escalate Off Djibouti and Basra as Two Indian Crew Go Missing",
   "status": "DEVELOPING",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Three commercial tankers were damaged by naval mines in the Strait of Hormuz, with 19 Indian crew members on one vessel, while crude oil prices plunged on broader supply surplus expectations.",
+  "summary": "Drone and projectile attacks damaged oil tankers near Basra and Djibouti, leaving two Indian crew members missing after a vessel sank.",
   "open_questions": [
-   "Will international naval coalitions deploy mine-countermeasure operations in the strait?",
-   "Will commercial maritime insurance premiums surge further?"
+   "Will international naval coalitions deploy mine-countermeasure operations in the strait?"
   ],
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-17"
  },
  "canada-study-permit-cap": {
   "first_seen": "2026-12-05",
@@ -992,41 +998,6 @@
   ],
   "last_seen": "2026-12-16"
  },
- "us-government-shutdown-averted": {
-  "first_seen": "2026-12-12",
-  "expectations": [
-   {
-    "date": "2026-12-12",
-    "text": "New spending deadline in mid-March 2027"
-   },
-   {
-    "date": "2026-12-13",
-    "text": "Fiscal budget showdown in Congress ahead of mid-March 2027 deadline"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-12",
-    "event": "Senate passed funding bill sending it to President Trump"
-   },
-   {
-    "date": "2026-12-13",
-    "event": "Trump signs H.R. 1520 into law"
-   },
-   {
-    "date": "2026-12-13",
-    "event": "Trump signed H.R. 1520 into law"
-   }
-  ],
-  "title": "Trump Signs Stopgap Spending Bill Averting Shutdown to Mid-March",
-  "status": "RESOLVED",
-  "stage": "IMPLEMENTED",
-  "summary": "President Trump signed H.R. 1520 extending US federal government agency funding through mid-March 2027, preventing agency closures and holiday service disruptions.",
-  "open_questions": [
-   "Will congressional leaders agree on full-year FY 2027 appropriations before mid-March?"
-  ],
-  "last_seen": "2026-12-13"
- },
  "serbia-factory-explosion": {
   "first_seen": "2026-12-12",
   "expectations": [
@@ -1118,33 +1089,6 @@
    "Which foreign or domestic actor orchestrated the state IT attacks?"
   ],
   "last_seen": "2026-12-12"
- },
- "india-sugar-import-waiver": {
-  "first_seen": "2026-12-13",
-  "expectations": [
-   {
-    "date": "2026-12-13",
-    "text": "Contracting of overseas raw sugar shipments by domestic mills"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-13",
-    "event": "DGFT issues notification allowing duty-free raw sugar imports"
-   },
-   {
-    "date": "2026-12-13",
-    "event": "DGFT notification implemented for zero-duty raw sugar"
-   }
-  ],
-  "title": "India Allows Duty-Free Raw Sugar Imports Until July 2027",
-  "status": "RESOLVED",
-  "stage": "IMPLEMENTED",
-  "summary": "DGFT classified raw sugar imports under the 'Free' category, eliminating all import tariffs without volume restrictions until July 2027 to stabilize domestic retail prices.",
-  "open_questions": [
-   "How many million metric tonnes will domestic refiners contract in Q1 2027?"
-  ],
-  "last_seen": "2026-12-13"
  },
  "india-sim-binding-mandate": {
   "first_seen": "2026-12-13",
@@ -1400,17 +1344,20 @@
    {
     "date": "2026-12-16",
     "event": "Full public acquisition and management board transfer finalized"
+   },
+   {
+    "date": "2026-12-17",
+    "event": "Acquisition officially completed"
    }
   ],
-  "title": "Telangana Government Completes Full Acquisition of Hyderabad Metro",
+  "title": "Telangana Government Completes Acquisition of Hyderabad Metro",
   "status": "MAJOR CHANGE",
   "stage": "IMPLEMENTED",
-  "summary": "Telangana completed the acquisition of L&T's entire stake in Hyderabad Metro Phase 1, assuming 100% public ownership and relieving L&T of ₹13,500 crore debt.",
+  "summary": "Telangana finalized the complete takeover of L&T's stake in Hyderabad Metro Phase 1, assuming ₹13,538 crore project debt.",
   "open_questions": [
-   "When will the state cabinet approve funding for Phase 2 Hitec City metro expansion?",
-   "Will ticket fares be subsidized under state ownership?"
+   "When will the state cabinet approve funding for Phase 2 Hitec City metro expansion?"
   ],
-  "last_seen": "2026-12-16"
+  "last_seen": "2026-12-17"
  },
  "sebi-ipo-gmp-ban": {
   "first_seen": "2026-12-16",
@@ -1424,6 +1371,10 @@
    {
     "date": "2026-12-16",
     "event": "Official circular banning GMP disclosures issued"
+   },
+   {
+    "date": "2026-12-17",
+    "event": "Directive enforcement active across market intermediaries"
    }
   ],
   "title": "SEBI Prohibits Registered Entities from Publishing IPO Grey Market Premiums",
@@ -1431,9 +1382,77 @@
   "stage": "IMPLEMENTED",
   "summary": "SEBI issued binding directives barring stockbrokers, exchanges, and financial portals from publishing unregulated IPO Grey Market Premium figures.",
   "open_questions": [
-   "Will retail participation in high-valuation IPOs cool without GMP hype?",
-   "How will SEBI enforce bans on anonymous social media tipsters?"
+   "Will retail participation in high-valuation IPOs cool without GMP hype?"
   ],
-  "last_seen": "2026-12-16"
+  "last_seen": "2026-12-17"
+ },
+ "google-ftc-ai-settlement": {
+  "first_seen": "2026-12-17",
+  "expectations": [
+   {
+    "date": "2026-12-17",
+    "text": "Opt-out settings rolled out across Google Workspace for Education accounts"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-17",
+    "event": "Google signs $1B FTC settlement"
+   }
+  ],
+  "title": "Google Agrees to $1 Billion FTC Settlement Over Children's AI Search",
+  "status": "NEW",
+  "stage": "SIGNED/FINALIZED",
+  "summary": "Google agreed to a $1 billion settlement with the FTC, allowing schools and parents to turn off AI Search features for children.",
+  "open_questions": [
+   "How quickly will schools update Google Workspace accounts with opt-out controls?"
+  ],
+  "last_seen": "2026-12-17"
+ },
+ "us-epstein-files-veto": {
+  "first_seen": "2026-12-17",
+  "expectations": [
+   {
+    "date": "2026-12-17",
+    "text": "House of Representatives veto override vote on Thursday"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-17",
+    "event": "Presidential veto issued"
+   }
+  ],
+  "title": "Trump Vetoes Epstein Files Bill Triggering House Override Attempt",
+  "status": "NEW",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "President Donald Trump vetoed a bipartisan bill mandating the release of remaining Jeffrey Epstein documents, prompting the House to schedule an override vote.",
+  "open_questions": [
+   "Will the House secure the two-thirds majority required to override the veto?"
+  ],
+  "last_seen": "2026-12-17"
+ },
+ "india-eu-trade-deal": {
+  "first_seen": "2026-12-17",
+  "expectations": [
+   {
+    "date": "2026-12-17",
+    "text": "Treaty text ratification in early 2027"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-17",
+    "event": "Bilateral agreement formally executed"
+   }
+  ],
+  "title": "India and EU Sign Landmark Trade Agreement",
+  "status": "NEW",
+  "stage": "SIGNED/FINALIZED",
+  "summary": "India and the EU signed a historic bilateral trade agreement granting preferential access to 99.5% of Indian exports.",
+  "open_questions": [
+   "When will legislative ratification complete in Brussels and New Delhi?"
+  ],
+  "last_seen": "2026-12-17"
  }
 }
