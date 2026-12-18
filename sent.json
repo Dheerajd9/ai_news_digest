@@ -1,31 +1,6 @@
 {
  "sent": [
   {
-   "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
-   "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
-   "at": "2026-12-12T13:12:42+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
-   "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
-   "at": "2026-12-12T13:12:42+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
-   "title": "Midjourney is back with a major V9 update to its AI image generator",
-   "at": "2026-12-12T13:12:42+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
-   "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
-   "at": "2026-12-12T13:12:42+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
-   "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
-   "at": "2026-12-12T13:12:42+00:00"
-  },
-  {
    "link": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
    "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
    "at": "2026-12-13T13:11:38+00:00"
@@ -149,6 +124,31 @@
    "link": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
    "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
    "at": "2026-12-17T13:14:59+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+   "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+   "at": "2026-12-18T13:12:17+00:00"
+  },
+  {
+   "link": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/",
+   "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
+   "at": "2026-12-18T13:12:17+00:00"
+  },
+  {
+   "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "title": "Meta\u2019s Muse wants to be the voice of your app",
+   "at": "2026-12-18T13:12:17+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+   "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+   "at": "2026-12-18T13:12:17+00:00"
+  },
+  {
+   "link": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
+   "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
+   "at": "2026-12-18T13:12:17+00:00"
   }
  ]
 }
