@@ -2,7 +2,7 @@
 "entities": {
 "Donald Trump": {
 "first_seen": "2026-10-11",
-"count": 15,
+"count": 16,
 "stories": [
 "russia-diesel-sanctions",
 "russia-oil-sanctions-waiver",
@@ -13,7 +13,7 @@
 "india-us-trade-talks",
 "us-epstein-files-veto"
 ],
-"last_seen": "2026-12-17"
+"last_seen": "2026-12-18"
 },
 "Ukraine": {
 "first_seen": "2026-10-11",
@@ -46,7 +46,7 @@
 },
 "Nvidia": {
 "first_seen": "2026-10-11",
-"count": 40,
+"count": 41,
 "stories": [
 "us-tech-market-correction",
 "nvidia-huang-return",
@@ -57,7 +57,7 @@
 "us-nvidia-chip-smuggling",
 "nvidia-10q-filing"
 ],
-"last_seen": "2026-12-17"
+"last_seen": "2026-12-18"
 },
 "US Department of Justice": {
 "first_seen": "2026-10-11",
@@ -107,7 +107,7 @@
 },
 "Iran": {
 "first_seen": "2026-10-11",
-"count": 16,
+"count": 17,
 "stories": [
 "middle-east-escalation",
 "us-israel-iran-strike-plans",
@@ -116,7 +116,7 @@
 "starlink-middle-east-conflict",
 "middle-east-hormuz-clash"
 ],
-"last_seen": "2026-12-17"
+"last_seen": "2026-12-18"
 },
 "US Department of Labor": {
 "first_seen": "2026-10-11",
@@ -314,7 +314,7 @@
 },
 "Government of India": {
 "first_seen": "2026-10-14",
-"count": 94,
+"count": 95,
 "stories": [
 "telangana-invest-summit",
 "india-canada-trade-pact",
@@ -325,7 +325,7 @@
 "india-cpi-inflation-nov2026",
 "india-eu-trade-deal"
 ],
-"last_seen": "2026-12-17"
+"last_seen": "2026-12-18"
 },
 "S. Jaishankar": {
 "first_seen": "2026-10-14",
@@ -401,23 +401,6 @@
 ],
 "last_seen": "2026-12-17"
 },
-"Nirmala Sitharaman": {
-"first_seen": "2026-10-16",
-"count": 2,
-"stories": [
-"india-us-trade-talks"
-],
-"last_seen": "2026-10-18"
-},
-"CERT-In": {
-"first_seen": "2026-10-16",
-"count": 3,
-"stories": [
-"cert-in-ai-agent-breach",
-"us-banks-block-ai-agents"
-],
-"last_seen": "2026-10-18"
-},
 "Canada IRCC": {
 "first_seen": "2026-10-16",
 "count": 5,
@@ -425,30 +408,6 @@
 "canada-express-entry-high-wage"
 ],
 "last_seen": "2026-10-19"
-},
-"JPMorgan Chase": {
-"first_seen": "2026-10-16",
-"count": 3,
-"stories": [
-"us-banks-block-ai-agents"
-],
-"last_seen": "2026-10-18"
-},
-"Citigroup": {
-"first_seen": "2026-10-16",
-"count": 3,
-"stories": [
-"us-banks-block-ai-agents"
-],
-"last_seen": "2026-10-18"
-},
-"Lindsey Graham": {
-"first_seen": "2026-10-17",
-"count": 2,
-"stories": [
-"russia-oil-sanctions-waiver"
-],
-"last_seen": "2026-10-18"
 },
 "Nasdaq": {
 "first_seen": "2026-10-17",
@@ -769,7 +728,7 @@
 },
 "US Congress": {
 "first_seen": "2026-11-02",
-"count": 23,
+"count": 25,
 "stories": [
 "us-midterms-2026",
 "nvidia-huang-probe",
@@ -779,7 +738,7 @@
 "us-government-shutdown-averted",
 "us-epstein-files-veto"
 ],
-"last_seen": "2026-12-17"
+"last_seen": "2026-12-18"
 },
 "Democratic Party": {
 "first_seen": "2026-11-02",
@@ -903,7 +862,7 @@
 },
 "US Government": {
 "first_seen": "2026-11-15",
-"count": 50,
+"count": 51,
 "stories": [
 "israel-eisenkot-government",
 "us-h1b-wage-rule",
@@ -914,7 +873,7 @@
 "us-states-ai-lawsuit",
 "google-ftc-ai-settlement"
 ],
-"last_seen": "2026-12-17"
+"last_seen": "2026-12-18"
 },
 "NATO": {
 "first_seen": "2026-11-15",
@@ -1035,30 +994,6 @@
 "india-us-trade-talks"
 ],
 "last_seen": "2026-12-06"
-},
-"Supermicro": {
-"first_seen": "2026-11-26",
-"count": 1,
-"stories": [
-"nvidia-southeast-asia-halt"
-],
-"last_seen": "2026-11-26"
-},
-"Dell": {
-"first_seen": "2026-11-26",
-"count": 1,
-"stories": [
-"nvidia-southeast-asia-halt"
-],
-"last_seen": "2026-11-26"
-},
-"Supreme Court": {
-"first_seen": "2026-11-26",
-"count": 1,
-"stories": [
-"supreme-court-bank-sanctions"
-],
-"last_seen": "2026-11-26"
 },
 "Apple": {
 "first_seen": "2026-11-26",
@@ -1372,9 +1307,47 @@
 "hyderabad-metro-state-takeover"
 ],
 "last_seen": "2026-12-17"
+},
+"Bank of Japan": {
+"first_seen": "2026-12-18",
+"count": 1,
+"stories": [
+"bank-of-japan-rate-hike-1995"
+],
+"last_seen": "2026-12-18"
 }
 },
 "connections": [
+{
+"text": "Veto of transparency bill -> bipartisan pushback -> congressional override -> mandatory DOJ disclosures",
+"first_seen": "2026-12-18",
+"last_seen": "2026-12-18",
+"count": 1
+},
+{
+"text": "BOJ rate hike -> yen appreciation -> carry trade unwind -> pressure on global risk assets",
+"first_seen": "2026-12-18",
+"last_seen": "2026-12-18",
+"count": 1
+},
+{
+"text": "Hormuz tanker strikes -> heightened maritime risk -> oil price volatility -> higher Indian import costs",
+"first_seen": "2026-12-18",
+"last_seen": "2026-12-18",
+"count": 1
+},
+{
+"text": "Lutnick hearing -> regulatory relief -> tech stock surge -> Indian IT stability",
+"first_seen": "2026-12-18",
+"last_seen": "2026-12-18",
+"count": 1
+},
+{
+"text": "Trade pact terms clarified -> domestic farm protections maintained -> export uncertainty reduced",
+"first_seen": "2026-12-18",
+"last_seen": "2026-12-18",
+"count": 1
+},
 {
 "text": "PPP financial unviability -> state buyout -> expansion into Hitec City",
 "first_seen": "2026-12-16",
@@ -1703,36 +1676,6 @@
 "text": "AI agent standards -> cross-platform context -> enterprise workflow automation",
 "first_seen": "2026-12-08",
 "last_seen": "2026-12-08",
-"count": 1
-},
-{
-"text": "Invest Telangana Summit -> Adani data center investment -> regional job creation",
-"first_seen": "2026-12-07",
-"last_seen": "2026-12-07",
-"count": 1
-},
-{
-"text": "Eisenkot government formation -> Knesset confidence vote -> political shift in Israel",
-"first_seen": "2026-12-07",
-"last_seen": "2026-12-07",
-"count": 1
-},
-{
-"text": "Modi-Carney talks -> bilateral trade agreement -> $70 billion target",
-"first_seen": "2026-12-07",
-"last_seen": "2026-12-07",
-"count": 1
-},
-{
-"text": "RBI repo rate hike -> higher retail loan EMIs -> slower consumer spending",
-"first_seen": "2026-12-07",
-"last_seen": "2026-12-07",
-"count": 1
-},
-{
-"text": "Labor market contraction -> Fed rate policy -> market valuation",
-"first_seen": "2026-12-06",
-"last_seen": "2026-12-06",
 "count": 1
 }
 ]

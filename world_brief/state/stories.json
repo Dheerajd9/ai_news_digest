@@ -3,10 +3,6 @@
   "first_seen": "2026-10-13",
   "expectations": [
    {
-    "date": "2026-12-04",
-    "text": "Legal treaty text finalization and signing ceremony"
-   },
-   {
     "date": "2026-12-06",
     "text": "Formal signing of early-stage India-US bilateral trade agreement"
    },
@@ -21,16 +17,16 @@
    {
     "date": "2026-12-15",
     "text": "Full legal text operationalization and tariff reductions in early 2027"
+   },
+   {
+    "date": "2026-12-18",
+    "text": "Tariff notification rollout in early 2027"
    }
   ],
   "timeline": [
    {
-    "date": "2026-10-13..2026-11-28",
+    "date": "2026-10-13..2026-11-29",
     "event": "Jaishankar statement; Jaishankar statement on trade deal progress; First tranche finalised; legal drafting underway; First tranche finalised; legal text drafting initiated; Legal drafting underway after first tranche fin"
-   },
-   {
-    "date": "2026-11-29",
-    "event": "Negotiations advance toward final legal text"
    },
    {
     "date": "2026-11-29",
@@ -63,16 +59,20 @@
    {
     "date": "2026-12-15",
     "event": "Interim trade deal officially signed/finalized"
+   },
+   {
+    "date": "2026-12-18",
+    "event": "Detailed tariff boundaries and sector exemptions clarified"
    }
   ],
-  "title": "India and US Finalize Historic Interim Trade Agreement",
-  "status": "MAJOR CHANGE",
+  "title": "India Outlines Safeguards and 17% Tariff Boundary in US Trade Pact",
+  "status": "DEVELOPING",
   "stage": "SIGNED/FINALIZED",
-  "summary": "India and the US announced the conclusion of an interim trade deal targeting $500 billion in trade by 2030, easing US tariff threats while protecting India's sensitive dairy and farm sectors.",
+  "summary": "Indian officials clarified that 70% of exports face no tariff friction with the US, while only 30% encounter a 17% duty, leaving domestic agriculture fully shielded.",
   "open_questions": [
-   "When will formal legislative and tariff implementation take effect in 2027?"
+   "When will formal legal notifications take effect in Washington and New Delhi?"
   ],
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-18"
  },
  "spacex-orbital-data-center": {
   "first_seen": "2026-11-26",
@@ -109,10 +109,6 @@
   "first_seen": "2026-11-30",
   "expectations": [
    {
-    "date": "2026-12-06",
-    "text": "Nvidia audit committee report and SEC filing submission"
-   },
-   {
     "date": "2026-12-08",
     "text": "Closed-door House Intelligence Committee hearing with CEO Jensen Huang"
    },
@@ -127,6 +123,10 @@
    {
     "date": "2026-12-17",
     "text": "Stricter export licensing and enforcement oversight from Washington"
+   },
+   {
+    "date": "2026-12-18",
+    "text": "Commerce department draft rules on GPU telemetry controls"
    }
   ],
   "timeline": [
@@ -165,16 +165,20 @@
    {
     "date": "2026-12-17",
     "event": "Lutnick Senate testimony"
+   },
+   {
+    "date": "2026-12-18",
+    "event": "Senate hearing testimony completed"
    }
   ],
-  "title": "Senate Grills Commerce Secretary Lutnick Over Nvidia Chip Export Leaks",
+  "title": "Commerce Secretary Lutnick Deflects Blame in Senate Nvidia Hearing",
   "status": "MAJOR CHANGE",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Senate committees questioned Commerce Secretary Howard Lutnick over how restricted Nvidia AI chips reached China, while California police recovered $200M in stolen chips.",
+  "summary": "Lutnick testified that Nvidia did not directly export banned chips to China, sparking a $1.5 trillion tech relief rally while proposing software locks on GPUs.",
   "open_questions": [
-   "Will the DOJ open a formal investigation into chip export compliance?"
+   "Will Commerce formally mandate remote kill-switches on export GPUs?"
   ],
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  "anthropic-crypto-flaw": {
   "first_seen": "2026-12-01",
@@ -238,87 +242,6 @@
    "When will NIST-standard PQC be fully active across all commercial API endpoints?"
   ],
   "last_seen": "2026-12-13"
- },
- "india-delimitation-bill": {
-  "first_seen": "2026-12-02",
-  "expectations": [
-   {
-    "date": "2026-12-02",
-    "text": "Rajya Sabha debate and voting"
-   },
-   {
-    "date": "2026-12-03",
-    "text": "State-level boundary implementation"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-02",
-    "event": "Lok Sabha passage of Delimitation Bill"
-   },
-   {
-    "date": "2026-12-03",
-    "event": "Parliamentary passage of Delimitation and Quota Bills"
-   }
-  ],
-  "title": "India Parliament Passes Delimitation and Women's Quota Bills",
-  "status": "MAJOR CHANGE",
-  "stage": "APPROVED/PASSED",
-  "summary": "India's Parliament officially concluded its session after passing milestone constitutional amendments to expand parliamentary seats and reserve one-third for women.",
-  "open_questions": [
-   "Will state boundary mapping commissions face legal challenges?"
-  ],
-  "last_seen": "2026-12-03"
- },
- "us-supreme-court-ar15": {
-  "first_seen": "2026-12-02",
-  "expectations": [
-   {
-    "date": "2026-12-02",
-    "text": "Formal Supreme Court ruling later in the term"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-02",
-    "event": "Supreme Court hears oral arguments"
-   },
-   {
-    "date": "2026-12-03",
-    "event": "Supreme Court oral arguments"
-   }
-  ],
-  "title": "US Supreme Court Hears Landmark AR-15 Ban Arguments",
-  "status": "NEW",
-  "stage": "COURT CASE",
-  "summary": "The US Supreme Court heard oral arguments in a major Second Amendment case reviewing the constitutionality of state-level semi-automatic AR-15 style rifle bans.",
-  "open_questions": [
-   "Will the Supreme Court strike down state-level semi-automatic rifle bans?"
-  ],
-  "last_seen": "2026-12-03"
- },
- "anthropic-india-lab": {
-  "first_seen": "2026-12-03",
-  "expectations": [
-   {
-    "date": "2026-12-03",
-    "text": "Operational launch in early 2027"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-03",
-    "event": "India AI lab announcement"
-   }
-  ],
-  "title": "Anthropic to Establish Applied Frontier AI Lab in India",
-  "status": "NEW",
-  "stage": "FORMALLY ANNOUNCED",
-  "summary": "Anthropic announced plans to launch an applied frontier AI lab in India in early 2027 focused on public sector benefits and work orchestration.",
-  "open_questions": [
-   "What specific public sector projects will the lab undertake first?"
-  ],
-  "last_seen": "2026-12-03"
  },
  "rbi-rate-hike-dec2026": {
   "first_seen": "2026-12-04",
@@ -440,6 +363,10 @@
    {
     "date": "2026-12-13",
     "text": "Enhanced naval patrols and mine-sweeping operations in Persian Gulf choke points"
+   },
+   {
+    "date": "2026-12-18",
+    "text": "Elevated war-risk insurance premiums across Persian Gulf routes"
    }
   ],
   "timeline": [
@@ -454,16 +381,20 @@
    {
     "date": "2026-12-17",
     "event": "Vessel sunk off Djibouti"
+   },
+   {
+    "date": "2026-12-18",
+    "event": "Up to eight commercial vessels attacked in single wave"
    }
   ],
-  "title": "Tanker Attacks Escalate Off Djibouti and Basra as Two Indian Crew Go Missing",
+  "title": "Iranian Forces Attack Multiple Tankers Near Strait of Hormuz",
   "status": "DEVELOPING",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Drone and projectile attacks damaged oil tankers near Basra and Djibouti, leaving two Indian crew members missing after a vessel sank.",
+  "summary": "Iranian forces struck up to eight tankers in and around the Strait of Hormuz, maintaining high geopolitical risk premiums in crude markets.",
   "open_questions": [
-   "Will international naval coalitions deploy mine-countermeasure operations in the strait?"
+   "Will western naval forces initiate armed convoy escorts in the Persian Gulf?"
   ],
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  "canada-study-permit-cap": {
   "first_seen": "2026-12-05",
@@ -1415,22 +1346,30 @@
    {
     "date": "2026-12-17",
     "text": "House of Representatives veto override vote on Thursday"
+   },
+   {
+    "date": "2026-12-18",
+    "text": "DOJ to formulate compliance and redaction timelines in early 2027"
    }
   ],
   "timeline": [
    {
     "date": "2026-12-17",
     "event": "Presidential veto issued"
+   },
+   {
+    "date": "2026-12-18",
+    "event": "Two-thirds veto override enacted by Congress"
    }
   ],
-  "title": "Trump Vetoes Epstein Files Bill Triggering House Override Attempt",
-  "status": "NEW",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "President Donald Trump vetoed a bipartisan bill mandating the release of remaining Jeffrey Epstein documents, prompting the House to schedule an override vote.",
+  "title": "Congress Enacts Epstein Transparency Law Over Trump Veto",
+  "status": "RESOLVED",
+  "stage": "EFFECTIVE",
+  "summary": "Congress voted overwhelmingly in both chambers to override President Donald Trump's veto, enacting the Epstein Files Transparency Act into law.",
   "open_questions": [
-   "Will the House secure the two-thirds majority required to override the veto?"
+   "When will the Department of Justice begin releasing the archives?"
   ],
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  "india-eu-trade-deal": {
   "first_seen": "2026-12-17",
@@ -1454,5 +1393,28 @@
    "When will legislative ratification complete in Brussels and New Delhi?"
   ],
   "last_seen": "2026-12-17"
+ },
+ "bank-of-japan-rate-hike-1995": {
+  "first_seen": "2026-12-18",
+  "expectations": [
+   {
+    "date": "2026-12-18",
+    "text": "BOJ policy review in Q1 2027"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-18",
+    "event": "Policy rate lifted to 31-year high"
+   }
+  ],
+  "title": "Bank of Japan Hikes Interest Rates to 31-Year High",
+  "status": "NEW",
+  "stage": "IMPLEMENTED",
+  "summary": "The Bank of Japan raised its policy rate to the highest level since 1995 following a 2.5% consumer inflation print.",
+  "open_questions": [
+   "Will further rate increases unwind global yen carry trades in 2027?"
+  ],
+  "last_seen": "2026-12-18"
  }
 }
