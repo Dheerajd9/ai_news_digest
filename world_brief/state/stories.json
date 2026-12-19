@@ -29,10 +29,6 @@
     "event": "Jaishankar statement; Jaishankar statement on trade deal progress; First tranche finalised; legal drafting underway; First tranche finalised; legal text drafting initiated; Legal drafting underway after first tranche fin"
    },
    {
-    "date": "2026-11-29",
-    "event": "Negotiations advanced to final treaty text drafting"
-   },
-   {
     "date": "2026-11-30",
     "event": "US trade delegation visit to New Delhi"
    },
@@ -63,16 +59,20 @@
    {
     "date": "2026-12-18",
     "event": "Detailed tariff boundaries and sector exemptions clarified"
+   },
+   {
+    "date": "2026-12-19",
+    "event": "Official trade strategy briefings released"
    }
   ],
-  "title": "India Outlines Safeguards and 17% Tariff Boundary in US Trade Pact",
+  "title": "India Outlines Safeguards and Tariff Boundaries in Western Trade Pacts",
   "status": "DEVELOPING",
   "stage": "SIGNED/FINALIZED",
-  "summary": "Indian officials clarified that 70% of exports face no tariff friction with the US, while only 30% encounter a 17% duty, leaving domestic agriculture fully shielded.",
+  "summary": "Indian officials highlighted that trade deals with the US, EU, and Canada will grant Indian exporters a tariff edge over China, unlocking $150 billion in exports and 40 lakh jobs.",
   "open_questions": [
-   "When will formal legal notifications take effect in Washington and New Delhi?"
+   "When will formal legislative ratification complete in New Delhi and Washington?"
   ],
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-19"
  },
  "spacex-orbital-data-center": {
   "first_seen": "2026-11-26",
@@ -131,12 +131,8 @@
   ],
   "timeline": [
    {
-    "date": "2026-11-30",
-    "event": "Congressional hearing schedule confirmed"
-   },
-   {
-    "date": "2026-12-02",
-    "event": "Jensen Huang completes 12-hour Capitol Hill grilling"
+    "date": "2026-11-30..2026-12-02",
+    "event": "Congressional hearing schedule confirmed; Jensen Huang completes 12-hour Capitol Hill grilling"
    },
    {
     "date": "2026-12-03",
@@ -169,16 +165,20 @@
    {
     "date": "2026-12-18",
     "event": "Senate hearing testimony completed"
+   },
+   {
+    "date": "2026-12-19",
+    "event": "Congressional hearings completed"
    }
   ],
   "title": "Commerce Secretary Lutnick Deflects Blame in Senate Nvidia Hearing",
   "status": "MAJOR CHANGE",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Lutnick testified that Nvidia did not directly export banned chips to China, sparking a $1.5 trillion tech relief rally while proposing software locks on GPUs.",
+  "summary": "Lutnick testified in Congress regarding Nvidia chip export compliance, prompting a tech stock relief rally while lawmakers scrutinized enforcement gaps.",
   "open_questions": [
    "Will Commerce formally mandate remote kill-switches on export GPUs?"
   ],
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-19"
  },
  "anthropic-crypto-flaw": {
   "first_seen": "2026-12-01",
@@ -274,53 +274,6 @@
   ],
   "last_seen": "2026-12-07"
  },
- "openai-revenue-slowdown": {
-  "first_seen": "2026-12-04",
-  "expectations": [
-   {
-    "date": "2026-12-04",
-    "text": "Upcoming financial disclosures ahead of potential public flotation"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-04",
-    "event": "Revenue miss reports prompt Wall Street AI pullback"
-   }
-  ],
-  "title": "OpenAI Reportedly Misses Internal Revenue Targets",
-  "status": "NEW",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "Reports that OpenAI is trailing internal revenue goals triggered a selloff in tech futures, renewing scrutiny on capital returns for AI infrastructure.",
-  "open_questions": [
-   "What is OpenAI's revised full-year revenue projection?",
-   "Will cloud providers adjust their AI capex timelines?"
-  ],
-  "last_seen": "2026-12-04"
- },
- "canada-climate-pivot": {
-  "first_seen": "2026-12-04",
-  "expectations": [
-   {
-    "date": "2026-12-04",
-    "text": "Senate review of Bill C-39 in Ottawa"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-04",
-    "event": "Bill C-39 passes Canadian House of Commons"
-   }
-  ],
-  "title": "Canada Abandons 2030 Climate Goals for Major Projects Bill",
-  "status": "NEW",
-  "stage": "APPROVED/PASSED",
-  "summary": "Mark Carney conceded Canada will miss its 2030 climate emissions target, while the House passed Bill C-39 to fast-track energy infrastructure projects.",
-  "open_questions": [
-   "Will the Canadian Senate pass Bill C-39 without amendments?"
-  ],
-  "last_seen": "2026-12-04"
- },
  "us-jobs-nov2026": {
   "first_seen": "2026-12-05",
   "expectations": [
@@ -367,6 +320,10 @@
    {
     "date": "2026-12-18",
     "text": "Elevated war-risk insurance premiums across Persian Gulf routes"
+   },
+   {
+    "date": "2026-12-19",
+    "text": "Elevated war-risk insurance premiums across maritime trade routes"
    }
   ],
   "timeline": [
@@ -385,16 +342,20 @@
    {
     "date": "2026-12-18",
     "event": "Up to eight commercial vessels attacked in single wave"
+   },
+   {
+    "date": "2026-12-19",
+    "event": "Attacks on Saudi energy facilities reported"
    }
   ],
-  "title": "Iranian Forces Attack Multiple Tankers Near Strait of Hormuz",
+  "title": "Houthi Forces Target Saudi Energy Infrastructure as Regional Tensions Persist",
   "status": "DEVELOPING",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Iranian forces struck up to eight tankers in and around the Strait of Hormuz, maintaining high geopolitical risk premiums in crude markets.",
+  "summary": "Houthi forces launched drone and missile attacks targeting refineries and power stations across Saudi Arabia, maintaining high geopolitical risk premiums.",
   "open_questions": [
-   "Will western naval forces initiate armed convoy escorts in the Persian Gulf?"
+   "Will coalition naval forces expand air defense escorts across the region?"
   ],
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-19"
  },
  "canada-study-permit-cap": {
   "first_seen": "2026-12-05",
@@ -964,16 +925,20 @@
    {
     "date": "2026-12-12",
     "event": "Nasdaq announces Anthropic index addition effective Dec 21"
+   },
+   {
+    "date": "2026-12-19",
+    "event": "Market cap crosses $2 trillion threshold"
    }
   ],
-  "title": "Anthropic Selected to Join Nasdaq 100 Benchmark",
-  "status": "NEW",
+  "title": "Anthropic Crosses $2 Trillion Valuation Ahead of Nasdaq-100 Entry",
+  "status": "MAJOR CHANGE",
   "stage": "FORMALLY ANNOUNCED",
-  "summary": "Anthropic PBC will enter the Nasdaq 100 index on December 21, replacing CoreWeave during the benchmark reconstitution.",
+  "summary": "Anthropic shares jumped 12% to close above a $2 trillion market capitalization ahead of its scheduled addition to the Nasdaq-100 index on December 21.",
   "open_questions": [
    "How much passive index capital will flow into Anthropic stock upon entry?"
   ],
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-19"
  },
  "openai-gpt-astra-revenue": {
   "first_seen": "2026-12-12",
@@ -1416,5 +1381,28 @@
    "Will further rate increases unwind global yen carry trades in 2027?"
   ],
   "last_seen": "2026-12-18"
+ },
+ "us-somali-refugee-deportation": {
+  "first_seen": "2026-12-19",
+  "expectations": [
+   {
+    "date": "2026-12-19",
+    "text": "Legal challenges filed in federal district courts"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-19",
+    "event": "Directive issued by State Department"
+   }
+  ],
+  "title": "US State Department Moves to Deport Thousands of Somali Refugees",
+  "status": "NEW",
+  "stage": "EFFECTIVE",
+  "summary": "Secretary of State Marco Rubio determined that thousands of Somali nationals without permanent residence represent a national security threat, initiating deportation proceedings.",
+  "open_questions": [
+   "How many individuals will face immediate removal proceedings?"
+  ],
+  "last_seen": "2026-12-19"
  }
 }
