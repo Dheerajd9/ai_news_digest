@@ -74,37 +74,6 @@
   ],
   "last_seen": "2026-12-19"
  },
- "spacex-orbital-data-center": {
-  "first_seen": "2026-11-26",
-  "expectations": [
-   {
-    "date": "2026-11-26",
-    "text": "Initial satellite launch scheduling and orbital testing"
-   },
-   {
-    "date": "2026-11-28",
-    "text": "Prototype launch and thermal compute testing in orbit"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-11-26",
-    "event": "FCC regulatory approval granted"
-   },
-   {
-    "date": "2026-11-28",
-    "event": "FCC regulatory approval formalized"
-   }
-  ],
-  "title": "FCC Approves 1 Million SpaceX Data Center Satellites",
-  "status": "MAJOR CHANGE",
-  "stage": "APPROVED/PASSED",
-  "summary": "FCC granted regulatory authorization for SpaceX to deploy up to 1 million satellites for orbital AI computing clusters.",
-  "open_questions": [
-   "When will prototype orbital compute nodes undergo space testing?"
-  ],
-  "last_seen": "2026-12-05"
- },
  "nvidia-congressional-hearing": {
   "first_seen": "2026-11-30",
   "expectations": [
@@ -296,19 +265,6 @@
    "Will the Fed hold or cut rates at its December meeting?"
   ],
   "last_seen": "2026-12-06"
- },
- "pakistan-mine-attack": {
-  "first_seen": "2026-12-05",
-  "expectations": [],
-  "timeline": [],
-  "title": "Militants Attack Balochistan Gold Mine Taking Foreign Hostages",
-  "status": "NEW",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "Militants killed 5 personnel and seized foreign hostages at Barrick Gold's Reko Diq mine before Pakistani forces rescued 950 workers.",
-  "open_questions": [
-   "Will foreign mining consortiums alter project investment timelines?"
-  ],
-  "last_seen": "2026-12-05"
  },
  "middle-east-hormuz-clash": {
   "first_seen": "2026-12-05",
@@ -865,6 +821,10 @@
    {
     "date": "2026-12-16",
     "text": "Full enforcement across USCIS service centers"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "USCIS and DOL enforcement actions through Q1 2027"
    }
   ],
   "timeline": [
@@ -879,16 +839,20 @@
    {
     "date": "2026-12-16",
     "event": "Premium processing clock delay rule officially published"
+   },
+   {
+    "date": "2026-12-20",
+    "event": "Federal audits launched across 16 STEM OPT employers"
    }
   ],
-  "title": "US Publishes Premium Processing Overhaul for Employment Visas",
+  "title": "US Audits STEM OPT Employers as Indian Tech Returnees Rise",
   "status": "DEVELOPING",
   "stage": "EFFECTIVE",
-  "summary": "US immigration authorities published final regulations delaying the premium processing clock until all biometrics and background checks clear.",
+  "summary": "US authorities launched audits across 16 STEM OPT employers while 14,000 Indian tech professionals returned home in 2026.",
   "open_questions": [
-   "How significantly will processing delays impact OPT and H-1B transition windows in 2027?"
+   "Will compliance audits lead to formal visa revocations for remote workers?"
   ],
-  "last_seen": "2026-12-16"
+  "last_seen": "2026-12-20"
  },
  "serbia-factory-explosion": {
   "first_seen": "2026-12-12",
@@ -896,22 +860,30 @@
    {
     "date": "2026-12-12",
     "text": "Forensic investigation findings from Serbian authorities"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Forensic investigation findings from international team in early 2027"
    }
   ],
   "timeline": [
    {
     "date": "2026-12-12",
     "event": "Explosion causes widespread structural damage across Barič"
+   },
+   {
+    "date": "2026-12-20",
+    "event": "US intelligence attributes blast to Russian GRU"
    }
   ],
-  "title": "Explosion at Serbian Munitions Plant Kills 7 and Injures Over 1,000",
-  "status": "NEW",
+  "title": "US Intelligence Links Russian GRU to Serbian Plant Blast",
+  "status": "DEVELOPING",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "A massive detonation at the Prva Iskra explosives plant in Barič, Serbia killed at least 7 people and injured over 1,000.",
+  "summary": "US intelligence reports connected Russia's GRU to the explosion at Serbia's Prva Iskra explosives plant.",
   "open_questions": [
-   "Will the investigation uncover evidence of sabotage or industrial failure?"
+   "Will Serbia formally accuse Russia following international assistance?"
   ],
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-20"
  },
  "anthropic-nasdaq-100": {
   "first_seen": "2026-12-12",
@@ -933,12 +905,12 @@
   ],
   "title": "Anthropic Crosses $2 Trillion Valuation Ahead of Nasdaq-100 Entry",
   "status": "MAJOR CHANGE",
-  "stage": "FORMALLY ANNOUNCED",
-  "summary": "Anthropic shares jumped 12% to close above a $2 trillion market capitalization ahead of its scheduled addition to the Nasdaq-100 index on December 21.",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "Anthropic reached a $2 trillion market cap ahead of its December 21 inclusion in the Nasdaq-100 index.",
   "open_questions": [
-   "How much passive index capital will flow into Anthropic stock upon entry?"
+   "How much passive index capital will flow into Anthropic on Dec 21?"
   ],
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "openai-gpt-astra-revenue": {
   "first_seen": "2026-12-12",
@@ -1404,5 +1376,44 @@
    "How many individuals will face immediate removal proceedings?"
   ],
   "last_seen": "2026-12-19"
+ },
+ "spacex-tesla-merger": {
+  "first_seen": "2026-12-20",
+  "expectations": [],
+  "timeline": [
+   {
+    "date": "2026-12-20",
+    "event": "Merger talks formally terminated"
+   }
+  ],
+  "title": "SpaceX and Tesla End Merger Talks",
+  "status": "RESOLVED",
+  "stage": "IMPLEMENTED",
+  "summary": "SpaceX officially terminated merger negotiations with Tesla to pursue an independent growth strategy.",
+  "open_questions": [],
+  "last_seen": "2026-12-20"
+ },
+ "india-pakistan-border-clash": {
+  "first_seen": "2026-12-20",
+  "expectations": [
+   {
+    "date": "2026-12-20",
+    "text": "Flag meeting between BSF and Pakistan Rangers"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-20",
+    "event": "Diplomats summoned by New Delhi and Islamabad"
+   }
+  ],
+  "title": "India and Pakistan Summon Envoys Over Punjab Border Shooting",
+  "status": "NEW",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "India's BSF shot dead an armed Pakistani intruder along the Punjab border, prompting mutual diplomatic summonses.",
+  "open_questions": [
+   "Will border patrols intensify along the Ferozepur sector?"
+  ],
+  "last_seen": "2026-12-20"
  }
 }

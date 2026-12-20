@@ -31,18 +31,18 @@
 },
 "Russia": {
 "first_seen": "2026-10-11",
-"count": 12,
+"count": 13,
 "stories": [
-"russia-diesel-sanctions",
 "russia-frees-hubbard",
 "melania-ukraine-ceasefire",
 "us-ukraine-donbas-nato-proposal",
 "trilateral-us-china-russia-summit",
 "ukraine-libya-warship-strike",
 "uk-russia-energy-cyberattack",
-"russia-ukraine-pow-swap"
+"russia-ukraine-pow-swap",
+"serbia-factory-explosion"
 ],
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-20"
 },
 "Nvidia": {
 "first_seen": "2026-10-11",
@@ -58,16 +58,6 @@
 "nvidia-10q-filing"
 ],
 "last_seen": "2026-12-19"
-},
-"US Department of Justice": {
-"first_seen": "2026-10-11",
-"count": 3,
-"stories": [
-"us-china-chip-smuggling",
-"us-h1b-fee-lawsuit",
-"openai-spy-device-case"
-],
-"last_seen": "2026-10-20"
 },
 "China": {
 "first_seen": "2026-10-11",
@@ -130,18 +120,18 @@
 },
 "USCIS": {
 "first_seen": "2026-10-11",
-"count": 24,
+"count": 25,
 "stories": [
-"us-h1b-fee-lawsuit",
 "us-h1b-extension-deference-rule",
 "us-ead-extension-end",
 "vance-h1b-rhetoric",
 "us-h1b-deference-change",
 "us-immigrant-medicare-cuts",
 "ibm-visa-sponsorship-end",
-"us-h1b-audit-2026"
+"us-h1b-audit-2026",
+"us-h1b-wage-rule"
 ],
-"last_seen": "2026-12-06"
+"last_seen": "2026-12-20"
 },
 "Amazon": {
 "first_seen": "2026-10-11",
@@ -190,7 +180,7 @@
 },
 "DHS": {
 "first_seen": "2026-10-12",
-"count": 13,
+"count": 14,
 "stories": [
 "us-h1b-fee-lawsuit",
 "us-perm-h1b-freeze",
@@ -199,7 +189,7 @@
 "us-h1b-deference-change",
 "us-h1b-wage-rule"
 ],
-"last_seen": "2026-12-16"
+"last_seen": "2026-12-20"
 },
 "Microsoft": {
 "first_seen": "2026-10-12",
@@ -239,7 +229,7 @@
 },
 "Anthropic": {
 "first_seen": "2026-10-12",
-"count": 49,
+"count": 50,
 "stories": [
 "anthropic-power-generators",
 "us-tech-market-correction",
@@ -250,7 +240,7 @@
 "anthropic-nasdaq-100",
 "us-states-ai-lawsuit"
 ],
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "Supreme Court of India": {
 "first_seen": "2026-10-12",
@@ -298,18 +288,18 @@
 },
 "Government of India": {
 "first_seen": "2026-10-14",
-"count": 96,
+"count": 98,
 "stories": [
-"telangana-invest-summit",
-"india-canada-trade-pact",
 "india-us-trade-talks",
 "india-us-trade-g20",
 "india-sugar-import-waiver",
 "india-sim-binding-mandate",
 "india-cpi-inflation-nov2026",
-"india-eu-trade-deal"
+"india-eu-trade-deal",
+"us-h1b-wage-rule",
+"india-pakistan-border-clash"
 ],
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "S. Jaishankar": {
 "first_seen": "2026-10-14",
@@ -387,7 +377,7 @@
 },
 "Nasdaq": {
 "first_seen": "2026-10-17",
-"count": 34,
+"count": 35,
 "stories": [
 "oil-spike-market-drop",
 "anthropic-ipo-prep",
@@ -398,7 +388,7 @@
 "openai-revenue-slowdown",
 "anthropic-nasdaq-100"
 ],
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "Mark Carney": {
 "first_seen": "2026-10-17",
@@ -449,44 +439,45 @@
 },
 "Tesla": {
 "first_seen": "2026-10-21",
-"count": 7,
+"count": 8,
 "stories": [
 "tesla-spacex-merger-talks",
 "tesla-cybertruck-sunset",
 "spacex-tesla-merger-talks",
-"tesla-spacex-merger-off"
+"tesla-spacex-merger-off",
+"spacex-tesla-merger"
 ],
-"last_seen": "2026-12-08"
+"last_seen": "2026-12-20"
 },
 "SpaceX": {
 "first_seen": "2026-10-21",
-"count": 16,
+"count": 17,
 "stories": [
-"starlink-ukraine-speeds",
 "starlink-ukraine-throttling",
 "spacex-apollo-ai-compute",
 "spacex-starship-upper-catch",
 "anthropic-ipo-prep",
 "spacex-orbital-data-center",
 "starlink-middle-east-conflict",
-"tesla-spacex-merger-off"
+"tesla-spacex-merger-off",
+"spacex-tesla-merger"
 ],
-"last_seen": "2026-12-08"
+"last_seen": "2026-12-20"
 },
 "Elon Musk": {
 "first_seen": "2026-10-21",
-"count": 13,
+"count": 14,
 "stories": [
-"starlink-ukraine-speeds",
 "starlink-ukraine-throttling",
 "spacex-apollo-ai-compute",
 "tesla-cybertruck-sunset",
 "spacex-tesla-merger-talks",
 "spacex-starship-upper-catch",
 "starlink-middle-east-conflict",
-"tesla-spacex-merger-off"
+"tesla-spacex-merger-off",
+"spacex-tesla-merger"
 ],
-"last_seen": "2026-12-08"
+"last_seen": "2026-12-20"
 },
 "Houthi": {
 "first_seen": "2026-10-22",
@@ -823,18 +814,18 @@
 },
 "US Government": {
 "first_seen": "2026-11-15",
-"count": 53,
+"count": 54,
 "stories": [
-"us-h1b-wage-rule",
 "state-cyberattack-emergency",
 "us-government-shutdown-averted",
 "india-us-trade-talks",
 "russia-ukraine-pow-swap",
 "us-states-ai-lawsuit",
 "google-ftc-ai-settlement",
-"us-somali-refugee-deportation"
+"us-somali-refugee-deportation",
+"serbia-factory-explosion"
 ],
-"last_seen": "2026-12-19"
+"last_seen": "2026-12-20"
 },
 "NATO": {
 "first_seen": "2026-11-15",
@@ -939,13 +930,14 @@
 },
 "Pakistan": {
 "first_seen": "2026-11-25",
-"count": 4,
+"count": 5,
 "stories": [
 "shenzhou-24-pak-astronaut",
 "pakistan-saudi-deployment",
-"pakistan-mine-attack"
+"pakistan-mine-attack",
+"india-pakistan-border-clash"
 ],
-"last_seen": "2026-12-05"
+"last_seen": "2026-12-20"
 },
 "USTR": {
 "first_seen": "2026-11-26",
@@ -1182,11 +1174,11 @@
 },
 "Serbia": {
 "first_seen": "2026-12-12",
-"count": 1,
+"count": 2,
 "stories": [
 "serbia-factory-explosion"
 ],
-"last_seen": "2026-12-12"
+"last_seen": "2026-12-20"
 },
 "Prva Iskra": {
 "first_seen": "2026-12-12",
@@ -1287,6 +1279,36 @@
 }
 },
 "connections": [
+{
+"text": "Corporate strategy -> independent capital -> Starship priority",
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20",
+"count": 1
+},
+{
+"text": "GRU operations -> European defense supply -> ammunition disruptions",
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20",
+"count": 1
+},
+{
+"text": "Workplace audits -> visa compliance risk -> return migration to India",
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20",
+"count": 1
+},
+{
+"text": "Index addition -> passive fund buying -> stock concentration",
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20",
+"count": 1
+},
+{
+"text": "Border infiltration -> BSF response -> diplomatic friction",
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20",
+"count": 1
+},
 {
 "text": "Trade pact terms -> export growth -> manufacturing job creation",
 "first_seen": "2026-12-19",
@@ -1616,36 +1638,6 @@
 "first_seen": "2026-12-08",
 "last_seen": "2026-12-09",
 "count": 2
-},
-{
-"text": "Investment fraud surge -> regulatory intervention -> on-device security warning",
-"first_seen": "2026-12-08",
-"last_seen": "2026-12-09",
-"count": 2
-},
-{
-"text": "Suspected viral deaths -> health department response -> quarantine and monitoring",
-"first_seen": "2026-12-08",
-"last_seen": "2026-12-09",
-"count": 2
-},
-{
-"text": "AI capabilities -> cryptographic vulnerability -> security upgrade",
-"first_seen": "2026-12-03",
-"last_seen": "2026-12-09",
-"count": 4
-},
-{
-"text": "Export controls -> illegal chip diversion -> criminal indictment",
-"first_seen": "2026-12-09",
-"last_seen": "2026-12-09",
-"count": 1
-},
-{
-"text": "Modi-Carney talks -> bilateral trade agreement -> $100 billion investment target",
-"first_seen": "2026-12-09",
-"last_seen": "2026-12-09",
-"count": 1
 }
 ]
 }
