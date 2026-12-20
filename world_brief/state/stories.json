@@ -25,12 +25,8 @@
   ],
   "timeline": [
    {
-    "date": "2026-10-13..2026-11-29",
+    "date": "2026-10-13..2026-11-30",
     "event": "Jaishankar statement; Jaishankar statement on trade deal progress; First tranche finalised; legal drafting underway; First tranche finalised; legal text drafting initiated; Legal drafting underway after first tranche fin"
-   },
-   {
-    "date": "2026-11-30",
-    "event": "US trade delegation visit to New Delhi"
    },
    {
     "date": "2026-12-02",
@@ -63,6 +59,10 @@
    {
     "date": "2026-12-19",
     "event": "Official trade strategy briefings released"
+   },
+   {
+    "date": "2026-12-20",
+    "event": "Trade strategy briefings released"
    }
   ],
   "title": "India Outlines Safeguards and Tariff Boundaries in Western Trade Pacts",
@@ -72,7 +72,7 @@
   "open_questions": [
    "When will formal legislative ratification complete in New Delhi and Washington?"
   ],
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "nvidia-congressional-hearing": {
   "first_seen": "2026-11-30",
@@ -100,12 +100,8 @@
   ],
   "timeline": [
    {
-    "date": "2026-11-30..2026-12-02",
-    "event": "Congressional hearing schedule confirmed; Jensen Huang completes 12-hour Capitol Hill grilling"
-   },
-   {
-    "date": "2026-12-03",
-    "event": "Senate Banking Committee testimony"
+    "date": "2026-11-30..2026-12-03",
+    "event": "Congressional hearing schedule confirmed; Jensen Huang completes 12-hour Capitol Hill grilling; Senate Banking Committee testimony"
    },
    {
     "date": "2026-12-04",
@@ -138,6 +134,10 @@
    {
     "date": "2026-12-19",
     "event": "Congressional hearings completed"
+   },
+   {
+    "date": "2026-12-20",
+    "event": "Senate testimony completed"
    }
   ],
   "title": "Commerce Secretary Lutnick Deflects Blame in Senate Nvidia Hearing",
@@ -147,7 +147,7 @@
   "open_questions": [
    "Will Commerce formally mandate remote kill-switches on export GPUs?"
   ],
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "anthropic-crypto-flaw": {
   "first_seen": "2026-12-01",
@@ -311,7 +311,7 @@
   "open_questions": [
    "Will coalition naval forces expand air defense escorts across the region?"
   ],
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "canada-study-permit-cap": {
   "first_seen": "2026-12-05",
@@ -1225,7 +1225,7 @@
   "open_questions": [
    "When will the state cabinet approve funding for Phase 2 Hitec City metro expansion?"
   ],
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-20"
  },
  "sebi-ipo-gmp-ban": {
   "first_seen": "2026-12-16",

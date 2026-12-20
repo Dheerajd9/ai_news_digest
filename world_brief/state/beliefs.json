@@ -9,7 +9,7 @@
   "would_change_mind": "Widespread reports of AI software failures forcing firms to resume junior engineering hiring.",
   "status": "ACTIVE",
   "since": "2026-10-18",
-  "updated": "2026-12-13"
+  "updated": "2026-12-20"
  },
  {
   "id": "energy-driven-inflation-stickiness",
@@ -21,7 +21,7 @@
   "would_change_mind": "Sustained closure of Persian Gulf chokepoints pushing crude back above $95/bbl.",
   "status": "REVISED",
   "since": "2026-10-18",
-  "updated": "2026-12-13"
+  "updated": "2026-12-20"
  },
  {
   "id": "us-administrative-visa-squeeze",
@@ -33,7 +33,7 @@
   "would_change_mind": "USCIS expanding administrative flexibilities or federal courts enjoining DOL wage hikes.",
   "status": "ACTIVE",
   "since": "2026-10-18",
-  "updated": "2026-12-13"
+  "updated": "2026-12-20"
  },
  {
   "id": "ai-energy-nuclear-shift",
@@ -45,6 +45,6 @@
   "would_change_mind": "Breakthrough compute efficiency slashing hyperscale data center electricity draw.",
   "status": "ACTIVE",
   "since": "2026-11-29",
-  "updated": "2026-12-13"
+  "updated": "2026-12-20"
  }
 ]
