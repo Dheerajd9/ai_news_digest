@@ -1,31 +1,6 @@
 {
  "sent": [
   {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdGFWVGRXTlI5bHNYcGhHbWhrMzlTQWxYOUYzOWtZWDBtRG9WMWMwT21qZ1NwYlItOHVIdUg5RGZxYm01a1M5NXBFVFdVRXJkSk1aMERFVmZxdkRCY2dtcF84OTB5TkZubDZKN1l5cnktMFpYdDl1bGxFYjh6SEdURm9NTkVzcHFELTBQV2VGcG0ydkUtMkEwZS1RY0JtbnFoTmVCUHlB?oc=5",
-   "title": "OpenAI Releases GPT-6.3 Astra With Triple Usage and a 24-Hour Persistent Mode",
-   "at": "2026-12-14T13:12:00+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
-   "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
-   "at": "2026-12-14T13:12:00+00:00"
-  },
-  {
-   "link": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic",
-   "title": "NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks",
-   "at": "2026-12-14T13:12:00+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
-   "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
-   "at": "2026-12-14T13:12:00+00:00"
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRUR0ZEEtaFlXY1ZfUE1Ib2loLWhYSE43UXRLR1VBMVFJUTRJblN4ejh6QXNfZUhrVFNVendYN2JSWjk2akl4VEhBTnQxblhuYS1idnJjdTZHWXVpVVRZdHpJUnRqQ0w3amhuM2VfcXJ0THRhR3ZCaXdwazNaQ3VFSmFKVzlLTHV1NFQ1WDhMcnp5eEtreUk2X3YtOXhmN2JvWnFkdw?oc=5",
-   "title": "Google\u2019s Gemini Smart Glasses Go on Sale From $395 as First Reviews Arrive",
-   "at": "2026-12-14T13:12:00+00:00"
-  },
-  {
    "link": "https://openai.com/index/meet-skydive",
    "title": "Meet Skydive",
    "at": "2026-12-15T13:12:04+00:00"
@@ -149,6 +124,31 @@
    "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
    "title": "Anthropic wants to solve biology. It needs scientists\u2019 help.",
    "at": "2026-12-19T13:13:24+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+   "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+   "at": "2026-12-20T13:11:50+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+   "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+   "at": "2026-12-20T13:11:50+00:00"
+  },
+  {
+   "link": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
+   "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+   "at": "2026-12-20T13:11:50+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+   "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+   "at": "2026-12-20T13:11:50+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+   "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+   "at": "2026-12-20T13:11:50+00:00"
   }
  ]
 }
