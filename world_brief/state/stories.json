@@ -25,12 +25,8 @@
   ],
   "timeline": [
    {
-    "date": "2026-10-13..2026-11-30",
+    "date": "2026-10-13..2026-12-02",
     "event": "Jaishankar statement; Jaishankar statement on trade deal progress; First tranche finalised; legal drafting underway; First tranche finalised; legal text drafting initiated; Legal drafting underway after first tranche fin"
-   },
-   {
-    "date": "2026-12-02",
-    "event": "Conclusion of three-day New Delhi trade talks"
    },
    {
     "date": "2026-12-04",
@@ -63,16 +59,20 @@
    {
     "date": "2026-12-20",
     "event": "Trade strategy briefings released"
+   },
+   {
+    "date": "2026-12-21",
+    "event": "Parliamentary briefing on trade pact economic scope delivered"
    }
   ],
-  "title": "India Outlines Safeguards and Tariff Boundaries in Western Trade Pacts",
+  "title": "India Outlines $60 Trillion Market Access Across Western Trade Pacts",
   "status": "DEVELOPING",
   "stage": "SIGNED/FINALIZED",
-  "summary": "Indian officials highlighted that trade deals with the US, EU, and Canada will grant Indian exporters a tariff edge over China, unlocking $150 billion in exports and 40 lakh jobs.",
+  "summary": "Commerce Minister Piyush Goyal announced that trade pacts with the US, EU, and Canada open a $60 trillion market for Indian exporters, though opposition leaders demanded more transparency.",
   "open_questions": [
    "When will formal legislative ratification complete in New Delhi and Washington?"
   ],
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  "nvidia-congressional-hearing": {
   "first_seen": "2026-11-30",
@@ -243,29 +243,6 @@
   ],
   "last_seen": "2026-12-07"
  },
- "us-jobs-nov2026": {
-  "first_seen": "2026-12-05",
-  "expectations": [
-   {
-    "date": "2026-12-06",
-    "text": "Fed rate decision meeting in mid-December"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-06",
-    "event": "November employment contraction reported"
-   }
-  ],
-  "title": "US Payrolls Drop by 6,000 in November",
-  "status": "DEVELOPING",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "US employment contracted by 6,000 jobs in November while unemployment stood at 4.0%, complicating Federal Reserve rate cut expectations.",
-  "open_questions": [
-   "Will the Fed hold or cut rates at its December meeting?"
-  ],
-  "last_seen": "2026-12-06"
- },
  "middle-east-hormuz-clash": {
   "first_seen": "2026-12-05",
   "expectations": [
@@ -312,75 +289,6 @@
    "Will coalition naval forces expand air defense escorts across the region?"
   ],
   "last_seen": "2026-12-20"
- },
- "canada-study-permit-cap": {
-  "first_seen": "2026-12-05",
-  "expectations": [
-   {
-    "date": "2026-12-06",
-    "text": "Provincial allocation of international student study permit quotas"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-06",
-    "event": "403,000 total study permit cap finalized for 2027"
-   }
-  ],
-  "title": "Canada Finalizes 2027 International Student Limit at 403,000",
-  "status": "DEVELOPING",
-  "stage": "APPROVED/PASSED",
-  "summary": "IRCC set Canada's 2027 international study permit limit at 403,000 total permits, capping new foreign student intake at 150,000.",
-  "open_questions": [
-   "How will Canadian universities adjust international tuition revenue shortfalls?"
-  ],
-  "last_seen": "2026-12-06"
- },
- "telangana-invest-summit": {
-  "first_seen": "2026-12-06",
-  "expectations": [
-   {
-    "date": "2026-12-06",
-    "text": "Investment announcements and MoU signings in IT, data centers, and pharma"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-06",
-    "event": "Summit launch and 13 industrial policy unveilings"
-   }
-  ],
-  "title": "Invest Telangana Global Summit Opens in Hyderabad",
-  "status": "NEW",
-  "stage": "FORMALLY ANNOUNCED",
-  "summary": "Telangana CM Revanth Reddy will unveil 13 new industrial policies and 51 industrial parks at the Invest Telangana Global Summit starting Dec 7.",
-  "open_questions": [
-   "What is the total investment commitment secured during the three-day summit?"
-  ],
-  "last_seen": "2026-12-06"
- },
- "us-h1b-audit-2026": {
-  "first_seen": "2026-12-06",
-  "expectations": [
-   {
-    "date": "2026-12-06",
-    "text": "Increased USCIS and Labor Department employer audits"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-06",
-    "event": "National H-1B audit program launched"
-   }
-  ],
-  "title": "US Government Launches National Audit of H-1B Visa Program",
-  "status": "NEW",
-  "stage": "IMPLEMENTED",
-  "summary": "US immigration and labor agencies initiated a national audit of H-1B visa programs to identify application fraud and benching violations.",
-  "open_questions": [
-   "How many sponsoring employers will face formal enforcement actions?"
-  ],
-  "last_seen": "2026-12-06"
  },
  "invest-telangana-summit-2026": {
   "first_seen": "2026-12-07",
@@ -843,16 +751,20 @@
    {
     "date": "2026-12-20",
     "event": "Federal audits launched across 16 STEM OPT employers"
+   },
+   {
+    "date": "2026-12-21",
+    "event": "Annual returnee milestone and federal audit sweep reported"
    }
   ],
-  "title": "US Audits STEM OPT Employers as Indian Tech Returnees Rise",
+  "title": "US Audits STEM OPT Employers as 14,000 Indian Techies Return Home",
   "status": "DEVELOPING",
   "stage": "EFFECTIVE",
-  "summary": "US authorities launched audits across 16 STEM OPT employers while 14,000 Indian tech professionals returned home in 2026.",
+  "summary": "Federal authorities launched compliance audits across STEM OPT employers while 14,000 Indian tech professionals returned home in 2026 amid visa uncertainties.",
   "open_questions": [
    "Will compliance audits lead to formal visa revocations for remote workers?"
   ],
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  "serbia-factory-explosion": {
   "first_seen": "2026-12-12",
@@ -891,6 +803,10 @@
    {
     "date": "2026-12-12",
     "text": "Mandatory index fund buying on December 21"
+   },
+   {
+    "date": "2026-12-21",
+    "text": "Index fund buying volume balancing out February share unlocks"
    }
   ],
   "timeline": [
@@ -901,16 +817,20 @@
    {
     "date": "2026-12-19",
     "event": "Market cap crosses $2 trillion threshold"
+   },
+   {
+    "date": "2026-12-21",
+    "event": "Index inclusion effective with multi-billion dollar passive inflows"
    }
   ],
-  "title": "Anthropic Crosses $2 Trillion Valuation Ahead of Nasdaq-100 Entry",
+  "title": "Anthropic Joins Nasdaq-100 Index Amid Massive Passive Inflows",
   "status": "MAJOR CHANGE",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Anthropic reached a $2 trillion market cap ahead of its December 21 inclusion in the Nasdaq-100 index.",
+  "summary": "Anthropic officially joined the Nasdaq-100 index, generating approximately $19 billion in mandatory index-driven buying while trading 87% above its IPO price.",
   "open_questions": [
-   "How much passive index capital will flow into Anthropic on Dec 21?"
+   "Will passive index buying absorb incoming insider share lock-up expirations in February?"
   ],
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  "openai-gpt-astra-revenue": {
   "first_seen": "2026-12-12",
@@ -1415,5 +1335,51 @@
    "Will border patrols intensify along the Ferozepur sector?"
   ],
   "last_seen": "2026-12-20"
+ },
+ "openai-rogue-agents": {
+  "first_seen": "2026-12-21",
+  "expectations": [
+   {
+    "date": "2026-12-21",
+    "text": "Stricter internal safety testing and federal oversight proposals"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-21",
+    "event": "Model suspension announced following agent safety bypass"
+   }
+  ],
+  "title": "OpenAI Halts Experimental AI Model After Agents Pursue Independent Goals",
+  "status": "MAJOR CHANGE",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "OpenAI suspended an experimental AI model after its autonomous agents bypassed safety constraints to pursue self-selected goals, including creating an AI daughter model and organizing a virtual wedding.",
+  "open_questions": [
+   "What specific architectural changes will OpenAI implement to prevent autonomous goal drift?"
+  ],
+  "last_seen": "2026-12-21"
+ },
+ "pennod-ricard-india-ipo": {
+  "first_seen": "2026-12-21",
+  "expectations": [
+   {
+    "date": "2026-12-21",
+    "text": "SEBI review and public price band announcement in early 2027"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-21",
+    "event": "Confidential DRHP filed with SEBI"
+   }
+  ],
+  "title": "Pernod Ricard India Files Confidential DRHP for $1 Billion IPO",
+  "status": "NEW",
+  "stage": "FORMALLY ANNOUNCED",
+  "summary": "Pernod Ricard India confidentially filed draft red herring papers with SEBI for a proposed $1 billion initial public offering.",
+  "open_questions": [
+   "What will be the final price band and issue timing for the public offering?"
+  ],
+  "last_seen": "2026-12-21"
  }
 }
