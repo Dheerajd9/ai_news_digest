@@ -1,81 +1,6 @@
 {
  "sent": [
   {
-   "link": "https://openai.com/index/meet-skydive",
-   "title": "Meet Skydive",
-   "at": "2026-12-15T13:12:04+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
-   "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
-   "at": "2026-12-15T13:12:04+00:00"
-  },
-  {
-   "link": "https://openai.com/index/preserving-human-understanding",
-   "title": "Preserving human understanding in the age of superintelligence",
-   "at": "2026-12-15T13:12:04+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
-   "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
-   "at": "2026-12-15T13:12:04+00:00"
-  },
-  {
-   "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-   "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-   "at": "2026-12-15T13:12:04+00:00"
-  },
-  {
-   "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-   "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-   "at": "2026-12-16T13:12:24+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
-   "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
-   "at": "2026-12-16T13:12:24+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
-   "title": "Deepseek's newest model beat rivals on hacking performance and price",
-   "at": "2026-12-16T13:12:24+00:00"
-  },
-  {
-   "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-   "title": "The New York Times reaches AI licensing deal with Google",
-   "at": "2026-12-16T13:12:24+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
-   "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
-   "at": "2026-12-16T13:12:24+00:00"
-  },
-  {
-   "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-   "title": "Google launches Titanium, its first dedicated frontier cyber model",
-   "at": "2026-12-17T13:14:59+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
-   "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
-   "at": "2026-12-17T13:14:59+00:00"
-  },
-  {
-   "link": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
-   "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
-   "at": "2026-12-17T13:14:59+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
-   "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
-   "at": "2026-12-17T13:14:59+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
-   "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
-   "at": "2026-12-17T13:14:59+00:00"
-  },
-  {
    "link": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
    "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
    "at": "2026-12-18T13:12:17+00:00"
@@ -149,6 +74,31 @@
    "link": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
    "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
    "at": "2026-12-20T13:11:50+00:00"
+  },
+  {
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "at": "2026-12-22T16:13:07+00:00"
+  },
+  {
+   "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+   "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+   "at": "2026-12-22T16:13:07+00:00"
+  },
+  {
+   "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "title": "Meta Muses can now talk to each other",
+   "at": "2026-12-22T16:13:07+00:00"
+  },
+  {
+   "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "title": "Bringing real-time security oversight to AI agents",
+   "at": "2026-12-22T16:13:07+00:00"
+  },
+  {
+   "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "at": "2026-12-22T16:13:07+00:00"
   }
  ]
 }
