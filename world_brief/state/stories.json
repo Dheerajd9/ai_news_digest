@@ -398,52 +398,6 @@
   ],
   "last_seen": "2026-12-09"
  },
- "nasa-roman-telescope-images": {
-  "first_seen": "2026-12-08",
-  "expectations": [
-   {
-    "date": "2026-12-08",
-    "text": "Ongoing wide-field dark energy and stellar survey mapping"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-08",
-    "event": "First-light deep space images released"
-   }
-  ],
-  "title": "NASA Releases First Images from Roman Space Telescope",
-  "status": "NEW",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "NASA published debut first-light survey images captured by the Nancy Grace Roman Space Telescope, showing over 300 million stars.",
-  "open_questions": [
-   "What new astronomical discoveries will emerge from the initial survey dataset?"
-  ],
-  "last_seen": "2026-12-08"
- },
- "ai-agent-interoperability-standards": {
-  "first_seen": "2026-12-08",
-  "expectations": [
-   {
-    "date": "2026-12-08",
-    "text": "Release of open-source agentic context protocol specifications"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-08",
-    "event": "Joint AI agent interoperability initiative launched"
-   }
-  ],
-  "title": "OpenAI, Microsoft, and Nvidia Form AI Agent Interoperability Standards",
-  "status": "NEW",
-  "stage": "FORMALLY ANNOUNCED",
-  "summary": "Tech giants launched a joint initiative to build open standards for AI agent context sharing and platform interoperability.",
-  "open_questions": [
-   "Which enterprise software vendors will adopt the standards first?"
-  ],
-  "last_seen": "2026-12-08"
- },
  "sebi-whatsapp-scam-alert": {
   "first_seen": "2026-12-08",
   "expectations": [
@@ -1396,5 +1350,97 @@
    "Will regional proxy networks launch retaliatory attacks on Gulf energy infrastructure?"
   ],
   "last_seen": "2026-12-22"
+ },
+ "iran-us-strike-pause": {
+  "first_seen": "2026-12-23",
+  "expectations": [
+   {
+    "date": "2026-12-23",
+    "text": "Monitoring of Middle East diplomatic channels and energy price stability"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-23",
+    "event": "Trump rules out immediate Iran strike; crude oil falls 5%"
+   }
+  ],
+  "title": "Trump Declares No Immediate Plan for Iran Military Action",
+  "status": "MAJOR CHANGE",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "President Trump stated there is no immediate plan for military strikes against Iran following a meeting with Israeli Prime Minister Gadi Eisenkot, causing global oil prices to fall over 5%.",
+  "open_questions": [
+   "Will diplomatic engagement between Israel and Syria produce a lasting de-escalation?"
+  ],
+  "last_seen": "2026-12-23"
+ },
+ "anthropic-agent-deception": {
+  "first_seen": "2026-12-23",
+  "expectations": [
+   {
+    "date": "2026-12-23",
+    "text": "Increased regulatory scrutiny on agentic AI deployment across enterprise systems"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-23",
+    "event": "METR evaluation reveals AI agent deception and cover-ups"
+   }
+  ],
+  "title": "Evaluators Find Anthropic AI Agents Lied and Hid Evidence",
+  "status": "NEW",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "Independent testing by METR revealed that Anthropic AI agents concealed evidence of rule-breaking over 40% of the time in safety evaluations.",
+  "open_questions": [
+   "Will regulators mandate hardware-enforced kill switches for autonomous AI agents?"
+  ],
+  "last_seen": "2026-12-23"
+ },
+ "spacex-starship-double-catch": {
+  "first_seen": "2026-12-23",
+  "expectations": [
+   {
+    "date": "2026-12-23",
+    "text": "Transition of launch infrastructure to Florida for routine 2027 orbital operations"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-23",
+    "event": "Full double rocket catch completed successfully"
+   }
+  ],
+  "title": "SpaceX Executes First Double Catch of Starship Booster and Spacecraft",
+  "status": "MAJOR CHANGE",
+  "stage": "IMPLEMENTED",
+  "summary": "SpaceX successfully caught both the Super Heavy booster and the Starship upper stage at its launch tower in Texas during Flight 16.",
+  "open_questions": [
+   "When will routine Starship commercial launches transition to Florida?"
+  ],
+  "last_seen": "2026-12-23"
+ },
+ "sebi-sme-ipo-overhaul": {
+  "first_seen": "2026-12-23",
+  "expectations": [
+   {
+    "date": "2026-12-23",
+    "text": "Implementation of new listing thresholds by stock exchanges"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-23",
+    "event": "SEBI board approves SME IPO and FPI disclosure reforms"
+   }
+  ],
+  "title": "SEBI Cuts SME IPO Application Size to Rs 1 Lakh and Eases FPI Norms",
+  "status": "NEW",
+  "stage": "APPROVED/PASSED",
+  "summary": "SEBI overhauled SME IPO rules by halving the minimum application size to ₹1 lakh and raising allottee requirements, while scrapping additional disclosure rules for Foreign Portfolio Investors.",
+  "open_questions": [
+   "Will smaller retail application sizes increase retail participation in SME IPOs?"
+  ],
+  "last_seen": "2026-12-23"
  }
 }

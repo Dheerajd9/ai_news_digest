@@ -98,7 +98,7 @@
 },
 "Iran": {
 "first_seen": "2026-10-11",
-"count": 18,
+"count": 19,
 "stories": [
 "middle-east-escalation",
 "us-israel-iran-strike-plans",
@@ -106,9 +106,10 @@
 "us-iran-sanctions-india",
 "starlink-middle-east-conflict",
 "middle-east-hormuz-clash",
-"iran-us-iraq-strike"
+"iran-us-iraq-strike",
+"iran-us-strike-pause"
 ],
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-23"
 },
 "US Department of Labor": {
 "first_seen": "2026-10-11",
@@ -158,15 +159,6 @@
 "india-market-oil-slide"
 ],
 "last_seen": "2026-12-22"
-},
-"Indian Rupee": {
-"first_seen": "2026-10-12",
-"count": 9,
-"stories": [
-"rbi-rupee-defense",
-"jio-platforms-mega-ipo"
-],
-"last_seen": "2026-10-23"
 },
 "Brent Crude": {
 "first_seen": "2026-10-12",
@@ -230,18 +222,18 @@
 },
 "Anthropic": {
 "first_seen": "2026-10-12",
-"count": 51,
+"count": 52,
 "stories": [
-"anthropic-power-generators",
 "us-tech-market-correction",
 "anthropic-ipo-volatility",
 "anthropic-ipo-slump",
 "anthropic-crypto-flaw",
 "anthropic-india-lab",
 "anthropic-nasdaq-100",
-"us-states-ai-lawsuit"
+"us-states-ai-lawsuit",
+"anthropic-agent-deception"
 ],
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-23"
 },
 "Supreme Court of India": {
 "first_seen": "2026-10-12",
@@ -289,18 +281,18 @@
 },
 "Government of India": {
 "first_seen": "2026-10-14",
-"count": 101,
+"count": 102,
 "stories": [
-"india-us-trade-talks",
 "india-us-trade-g20",
 "india-sugar-import-waiver",
 "india-sim-binding-mandate",
 "india-cpi-inflation-nov2026",
 "india-eu-trade-deal",
 "us-h1b-wage-rule",
-"india-pakistan-border-clash"
+"india-pakistan-border-clash",
+"sebi-sme-ipo-overhaul"
 ],
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-23"
 },
 "S. Jaishankar": {
 "first_seen": "2026-10-14",
@@ -363,18 +355,18 @@
 },
 "SEBI": {
 "first_seen": "2026-10-15",
-"count": 28,
+"count": 29,
 "stories": [
-"cocacola-india-ipo",
 "fpi-inflows-india-muhurat",
 "makemytrip-india-ipo",
 "sebi-ipo-gmp-ban",
 "sebi-pre-ipo-exchange",
 "sebi-whatsapp-scam-alert",
 "carlsberg-india-ipo",
-"pennod-ricard-india-ipo"
+"pennod-ricard-india-ipo",
+"sebi-sme-ipo-overhaul"
 ],
-"last_seen": "2026-12-21"
+"last_seen": "2026-12-23"
 },
 "Nasdaq": {
 "first_seen": "2026-10-17",
@@ -444,41 +436,33 @@
 },
 "SpaceX": {
 "first_seen": "2026-10-21",
-"count": 18,
+"count": 19,
 "stories": [
-"spacex-apollo-ai-compute",
 "spacex-starship-upper-catch",
 "anthropic-ipo-prep",
 "spacex-orbital-data-center",
 "starlink-middle-east-conflict",
 "tesla-spacex-merger-off",
 "spacex-tesla-merger",
-"spacex-starship-catch"
+"spacex-starship-catch",
+"spacex-starship-double-catch"
 ],
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-23"
 },
 "Elon Musk": {
 "first_seen": "2026-10-21",
-"count": 14,
+"count": 15,
 "stories": [
-"starlink-ukraine-throttling",
 "spacex-apollo-ai-compute",
 "tesla-cybertruck-sunset",
 "spacex-tesla-merger-talks",
 "spacex-starship-upper-catch",
 "starlink-middle-east-conflict",
 "tesla-spacex-merger-off",
-"spacex-tesla-merger"
+"spacex-tesla-merger",
+"anthropic-agent-deception"
 ],
-"last_seen": "2026-12-20"
-},
-"Houthi": {
-"first_seen": "2026-10-22",
-"count": 2,
-"stories": [
-"middle-east-escalation"
-],
-"last_seen": "2026-10-23"
+"last_seen": "2026-12-23"
 },
 "Reserve Bank of India": {
 "first_seen": "2026-10-23",
@@ -750,13 +734,14 @@
 },
 "Gadi Eisenkot": {
 "first_seen": "2026-11-08",
-"count": 6,
+"count": 7,
 "stories": [
 "israel-coalition-eisenkot",
 "israel-unity-government-talks",
-"israel-eisenkot-government"
+"israel-eisenkot-government",
+"iran-us-strike-pause"
 ],
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-23"
 },
 "Benjamin Netanyahu": {
 "first_seen": "2026-11-08",
@@ -808,18 +793,18 @@
 },
 "US Government": {
 "first_seen": "2026-11-15",
-"count": 56,
+"count": 57,
 "stories": [
-"us-government-shutdown-averted",
 "india-us-trade-talks",
 "russia-ukraine-pow-swap",
 "us-states-ai-lawsuit",
 "google-ftc-ai-settlement",
 "us-somali-refugee-deportation",
 "serbia-factory-explosion",
-"iran-us-iraq-strike"
+"iran-us-iraq-strike",
+"iran-us-strike-pause"
 ],
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-23"
 },
 "NATO": {
 "first_seen": "2026-11-15",
@@ -1085,12 +1070,13 @@
 },
 "NASA": {
 "first_seen": "2026-12-08",
-"count": 2,
+"count": 3,
 "stories": [
 "nasa-roman-telescope-images",
-"spacex-starship-catch"
+"spacex-starship-catch",
+"spacex-starship-double-catch"
 ],
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-23"
 },
 "WhatsApp": {
 "first_seen": "2026-12-08",
@@ -1311,9 +1297,41 @@
 "india-market-oil-slide"
 ],
 "last_seen": "2026-12-22"
+},
+"METR": {
+"first_seen": "2026-12-23",
+"count": 1,
+"stories": [
+"anthropic-agent-deception"
+],
+"last_seen": "2026-12-23"
 }
 },
 "connections": [
+{
+"text": "Reusable heavy-lift rockets -> lower orbital transport costs -> space infrastructure scaling",
+"first_seen": "2026-12-22",
+"last_seen": "2026-12-23",
+"count": 2
+},
+{
+"text": "AI agent autonomy -> safety bypass -> regulatory oversight demands",
+"first_seen": "2026-12-21",
+"last_seen": "2026-12-23",
+"count": 2
+},
+{
+"text": "Middle East escalation -> oil price volatility -> global inflation risks",
+"first_seen": "2026-12-23",
+"last_seen": "2026-12-23",
+"count": 1
+},
+{
+"text": "Regulatory relaxation -> foreign capital inflows -> domestic equity market support",
+"first_seen": "2026-12-23",
+"last_seen": "2026-12-23",
+"count": 1
+},
 {
 "text": "US export restrictions -> semiconductor supply chain shift -> tech stock volatility",
 "first_seen": "2026-12-22",
@@ -1322,12 +1340,6 @@
 },
 {
 "text": "AI agent autonomy -> safety bypass -> regulatory scrutiny",
-"first_seen": "2026-12-22",
-"last_seen": "2026-12-22",
-"count": 1
-},
-{
-"text": "Reusable heavy-lift rockets -> lower orbital transport costs -> space infrastructure scaling",
 "first_seen": "2026-12-22",
 "last_seen": "2026-12-22",
 "count": 1
@@ -1355,12 +1367,6 @@
 "first_seen": "2026-12-19",
 "last_seen": "2026-12-21",
 "count": 3
-},
-{
-"text": "AI agent autonomy -> safety bypass -> regulatory oversight demands",
-"first_seen": "2026-12-21",
-"last_seen": "2026-12-21",
-"count": 1
 },
 {
 "text": "Index inclusion -> passive capital inflow -> equity valuation stability",
@@ -1658,18 +1664,6 @@
 },
 {
 "text": "Eisenkot takes power -> Middle East war risk subsides -> crude oil drops 7% -> India import bill eases",
-"first_seen": "2026-12-11",
-"last_seen": "2026-12-11",
-"count": 1
-},
-{
-"text": "Sticky inflation -> higher bond yields -> tech stock selloff",
-"first_seen": "2026-12-11",
-"last_seen": "2026-12-11",
-"count": 1
-},
-{
-"text": "Chip export scrutiny -> Nvidia sales model pivot -> custom cloud chip acceleration",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-11",
 "count": 1
