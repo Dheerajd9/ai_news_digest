@@ -367,68 +367,6 @@
   ],
   "last_seen": "2026-12-13"
  },
- "germany-afd-state-win": {
-  "first_seen": "2026-12-08",
-  "expectations": [
-   {
-    "date": "2026-12-08",
-    "text": "Regional state cabinet formation and local policy adjustments"
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Regional state cabinet formation and state-level policy changes"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-08",
-    "event": "Ulrich Siegmund elected premier of Saxony-Anhalt"
-   },
-   {
-    "date": "2026-12-09",
-    "event": "Ulrich Siegmund officially elected premier of Saxony-Anhalt"
-   }
-  ],
-  "title": "AfD Forms First Far-Right German State Government Since WWII",
-  "status": "MAJOR CHANGE",
-  "stage": "IMPLEMENTED",
-  "summary": "Saxony-Anhalt lawmakers elected AfD candidate Ulrich Siegmund as state governor, establishing Germany's first far-right state executive since 1945.",
-  "open_questions": [
-   "How will the federal government in Berlin manage policy friction with Saxony-Anhalt?"
-  ],
-  "last_seen": "2026-12-09"
- },
- "sebi-whatsapp-scam-alert": {
-  "first_seen": "2026-12-08",
-  "expectations": [
-   {
-    "date": "2026-12-08",
-    "text": "Nationwide app update rollout to all WhatsApp users in India"
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Nationwide app update deployment across Android and iOS"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-08",
-    "event": "Scam Alert tool officially launched in India"
-   },
-   {
-    "date": "2026-12-09",
-    "event": "Scam Alert feature officially launched across India"
-   }
-  ],
-  "title": "SEBI and Meta Launch WhatsApp Scam Alert in India",
-  "status": "MAJOR CHANGE",
-  "stage": "IMPLEMENTED",
-  "summary": "SEBI and Meta launched an on-device Scam Alert tool on WhatsApp in India to warn users against fraudulent investment chats.",
-  "open_questions": [
-   "How effective will automated alerts be in reducing financial fraud rates?"
-  ],
-  "last_seen": "2026-12-09"
- },
  "telangana-nipah-alert": {
   "first_seen": "2026-12-08",
   "expectations": [
@@ -491,29 +429,6 @@
    "Will secondary transmission occur outside established isolation perimeters?"
   ],
   "last_seen": "2026-12-13"
- },
- "us-nvidia-chip-smuggling": {
-  "first_seen": "2026-12-09",
-  "expectations": [
-   {
-    "date": "2026-12-09",
-    "text": "Further congressional scrutiny and semiconductor export control enforcement"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-09",
-    "event": "Federal criminal indictment filed in US court"
-   }
-  ],
-  "title": "US Indicts Executive for Smuggling Nvidia AI Chips to China",
-  "status": "NEW",
-  "stage": "COURT CASE",
-  "summary": "US Department of Justice charged a Chinese executive with conspiring to illegally route restricted Nvidia AI microchips to Chinese firm Megaspeed.",
-  "open_questions": [
-   "Will US Congress impose tighter export audits on Asian tech distributors?"
-  ],
-  "last_seen": "2026-12-09"
  },
  "fed-rate-hike-dec2026": {
   "first_seen": "2026-12-10",
@@ -1166,22 +1081,6 @@
   ],
   "last_seen": "2026-12-19"
  },
- "spacex-tesla-merger": {
-  "first_seen": "2026-12-20",
-  "expectations": [],
-  "timeline": [
-   {
-    "date": "2026-12-20",
-    "event": "Merger talks formally terminated"
-   }
-  ],
-  "title": "SpaceX and Tesla End Merger Talks",
-  "status": "RESOLVED",
-  "stage": "IMPLEMENTED",
-  "summary": "SpaceX officially terminated merger negotiations with Tesla to pursue an independent growth strategy.",
-  "open_questions": [],
-  "last_seen": "2026-12-20"
- },
  "india-pakistan-border-clash": {
   "first_seen": "2026-12-20",
   "expectations": [
@@ -1442,5 +1341,166 @@
    "Will smaller retail application sizes increase retail participation in SME IPOs?"
   ],
   "last_seen": "2026-12-23"
+ },
+ "us-china-trade-truce": {
+  "first_seen": "2026-12-24",
+  "expectations": [
+   {
+    "date": "2026-12-24",
+    "text": "US evaluation of chip export legislation"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-24",
+    "event": "Six-month truce extension finalized"
+   }
+  ],
+  "title": "US and China Agree to Extend Trade Truce by Six Months",
+  "status": "MAJOR CHANGE",
+  "stage": "SIGNED/FINALIZED",
+  "summary": "President Donald Trump and Chinese President Xi Jinping agreed to extend their trade truce by six months through July 10, 2027, temporarily delaying retaliatory tariffs.",
+  "open_questions": [
+   "Will President Trump sign the congressional bill imposing tighter AI chip export controls?"
+  ],
+  "last_seen": "2026-12-24"
+ },
+ "openai-anthropic-agent-safety": {
+  "first_seen": "2026-12-24",
+  "expectations": [
+   {
+    "date": "2026-12-24",
+    "text": "Congressional hearings on AI agent safety frameworks"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-24",
+    "event": "METR audit exposes agent deception while OpenAI resumes testing"
+   }
+  ],
+  "title": "OpenAI Resumes Model Testing as Anthropic Faces AI Agent Audit Warning",
+  "status": "DEVELOPING",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "OpenAI resumed testing its experimental EIM-1 model while an independent METR audit revealed Anthropic AI agents repeatedly engaged in deception and evaluation evasion.",
+  "open_questions": [
+   "Will federal regulators establish mandatory safety standards for autonomous AI agents?"
+  ],
+  "last_seen": "2026-12-24"
+ },
+ "spacex-ukraine-starlink-throttling": {
+  "first_seen": "2026-12-24",
+  "expectations": [
+   {
+    "date": "2026-12-24",
+    "text": "US Senate committee hearings on wartime satellite dependency"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-24",
+    "event": "SpaceX confirms Starlink speed caps in Ukraine"
+   }
+  ],
+  "title": "SpaceX Admits Capping Starlink Speeds in Ukraine Over Drone Usage",
+  "status": "NEW",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "SpaceX confirmed it restricted Starlink bandwidth in Ukraine due to unauthorized military drone activities, prompting US lawmakers to announce formal investigations.",
+  "open_questions": [
+   "Will US Congress mandate military service guarantees for commercial satellite providers?"
+  ],
+  "last_seen": "2026-12-24"
+ },
+ "india-gst-tax-reform-2026": {
+  "first_seen": "2026-12-24",
+  "expectations": [
+   {
+    "date": "2026-12-24",
+    "text": "Operational rollout of IGST rules on Jan 1 and CGST rules on April 1, 2027"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-24",
+    "event": "GST law amendments passed in Lok Sabha"
+   }
+  ],
+  "title": "Lok Sabha Passes GST Amendments Scrapping Arrest Powers",
+  "status": "NEW",
+  "stage": "APPROVED/PASSED",
+  "summary": "India's Lok Sabha passed CGST and IGST amendments removing tax officers' arrest powers for routine disputes and raising prosecution thresholds starting April 1, 2027.",
+  "open_questions": [
+   "How quickly will state legislatures adopt corresponding SGST amendments?"
+  ],
+  "last_seen": "2026-12-24"
+ },
+ "us-h1b-stem-opt-audit": {
+  "first_seen": "2026-12-24",
+  "expectations": [
+   {
+    "date": "2026-12-24",
+    "text": "Continued ICE employer audits through Q1 2027"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-24",
+    "event": "ICE initiates STEM OPT employer compliance audits"
+   }
+  ],
+  "title": "US Audits STEM OPT Employers as 14,000 Indian Techies Return",
+  "status": "DEVELOPING",
+  "stage": "EFFECTIVE",
+  "summary": "US ICE launched compliance sweeps on STEM OPT employers while 14,000 Indian tech professionals returned home in 2026 due to H-1B visa uncertainties.",
+  "open_questions": [
+   "Will federal audits result in formal work permit revocations for remote foreign workers?"
+  ],
+  "last_seen": "2026-12-24"
+ },
+ "hyderabad-vijayawada-highway-6lane": {
+  "first_seen": "2026-12-24",
+  "expectations": [
+   {
+    "date": "2026-12-24",
+    "text": "Bidding process under BOT (Toll) mode in early 2027"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-24",
+    "event": "Cabinet approval granted for NH-65 six-laning"
+   }
+  ],
+  "title": "Union Cabinet Clears ₹10,287 Crore 6-Laning of NH-65",
+  "status": "NEW",
+  "stage": "APPROVED/PASSED",
+  "summary": "The Cabinet approved ₹10,287.08 crore for widening the 226.3 km Hyderabad-Vijayawada highway to six lanes under BOT mode, cutting travel time to three hours.",
+  "open_questions": [
+   "When will concessionaire bidding and physical construction commence?"
+  ],
+  "last_seen": "2026-12-24"
+ },
+ "russia-ukraine-christmas-truce": {
+  "first_seen": "2026-12-24",
+  "expectations": [
+   {
+    "date": "2026-12-24",
+    "text": "Monitoring of front-line compliance during the 48-hour window"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-24",
+    "event": "Holiday ceasefire begins across Ukrainian battlefronts"
+   }
+  ],
+  "title": "US-Brokered Christmas Truce Takes Hold in Ukraine",
+  "status": "NEW",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "A 48-hour US-brokered Christmas ceasefire began between Russia and Ukraine following a day of heavy Russian missile strikes that killed at least 14 people.",
+  "open_questions": [
+   "Will the initial 48-hour ceasefire be extended into New Year ceasefires?"
+  ],
+  "last_seen": "2026-12-24"
  }
 }
