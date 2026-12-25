@@ -2,22 +2,22 @@
 "entities": {
 "Donald Trump": {
 "first_seen": "2026-10-11",
-"count": 17,
+"count": 19,
 "stories": [
-"russia-oil-sanctions-waiver",
-"us-white-house-chief-of-staff",
 "trilateral-us-china-russia-summit",
 "trump-data-center-tax-proposal",
 "us-government-shutdown-averted",
 "india-us-trade-talks",
 "us-epstein-files-veto",
-"us-china-trade-truce"
+"us-china-trade-truce",
+"us-china-chip-export-bill",
+"us-white-collar-offshoring-directive"
 ],
-"last_seen": "2026-12-24"
+"last_seen": "2026-12-25"
 },
 "Ukraine": {
 "first_seen": "2026-10-11",
-"count": 12,
+"count": 13,
 "stories": [
 "russia-diesel-sanctions",
 "starlink-ukraine-throttling",
@@ -28,11 +28,11 @@
 "spacex-ukraine-starlink-throttling",
 "russia-ukraine-christmas-truce"
 ],
-"last_seen": "2026-12-24"
+"last_seen": "2026-12-25"
 },
 "Russia": {
 "first_seen": "2026-10-11",
-"count": 14,
+"count": 15,
 "stories": [
 "melania-ukraine-ceasefire",
 "us-ukraine-donbas-nato-proposal",
@@ -43,11 +43,11 @@
 "serbia-factory-explosion",
 "russia-ukraine-christmas-truce"
 ],
-"last_seen": "2026-12-24"
+"last_seen": "2026-12-25"
 },
 "Nvidia": {
 "first_seen": "2026-10-11",
-"count": 44,
+"count": 45,
 "stories": [
 "nvidia-huang-return",
 "nvidia-southeast-asia-halt",
@@ -58,22 +58,22 @@
 "nvidia-10q-filing",
 "us-china-chip-export-bill"
 ],
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-25"
 },
 "China": {
 "first_seen": "2026-10-11",
-"count": 9,
+"count": 10,
 "stories": [
-"china-solar-export-controls",
 "kim-china-summit-bridge",
 "trilateral-us-china-russia-summit",
 "us-china-ai-restrictions",
 "us-section-301-tariffs",
 "shenzhou-24-pak-astronaut",
 "china-gansu-earthquake",
-"us-china-trade-truce"
+"us-china-trade-truce",
+"us-china-chip-export-bill"
 ],
-"last_seen": "2026-12-24"
+"last_seen": "2026-12-25"
 },
 "Saudi Arabia": {
 "first_seen": "2026-10-11",
@@ -209,7 +209,7 @@
 },
 "OpenAI": {
 "first_seen": "2026-10-12",
-"count": 30,
+"count": 31,
 "stories": [
 "anthropic-crypto-flaw",
 "telangana-invest-summit",
@@ -220,7 +220,7 @@
 "openai-rogue-agents",
 "openai-anthropic-agent-safety"
 ],
-"last_seen": "2026-12-24"
+"last_seen": "2026-12-25"
 },
 "Anthropic": {
 "first_seen": "2026-10-12",
@@ -283,26 +283,18 @@
 },
 "Government of India": {
 "first_seen": "2026-10-14",
-"count": 105,
+"count": 108,
 "stories": [
-"india-cpi-inflation-nov2026",
-"india-eu-trade-deal",
 "us-h1b-wage-rule",
 "india-pakistan-border-clash",
 "sebi-sme-ipo-overhaul",
 "india-gst-tax-reform-2026",
 "us-h1b-stem-opt-audit",
-"hyderabad-vijayawada-highway-6lane"
+"hyderabad-vijayawada-highway-6lane",
+"us-white-collar-offshoring-directive",
+"quest-global-straive-ipo"
 ],
-"last_seen": "2026-12-24"
-},
-"S. Jaishankar": {
-"first_seen": "2026-10-14",
-"count": 6,
-"stories": [
-"india-us-trade-talks"
-],
-"last_seen": "2026-10-25"
+"last_seen": "2026-12-25"
 },
 "United States Government": {
 "first_seen": "2026-10-14",
@@ -357,18 +349,18 @@
 },
 "SEBI": {
 "first_seen": "2026-10-15",
-"count": 29,
+"count": 30,
 "stories": [
-"fpi-inflows-india-muhurat",
 "makemytrip-india-ipo",
 "sebi-ipo-gmp-ban",
 "sebi-pre-ipo-exchange",
 "sebi-whatsapp-scam-alert",
 "carlsberg-india-ipo",
 "pennod-ricard-india-ipo",
-"sebi-sme-ipo-overhaul"
+"sebi-sme-ipo-overhaul",
+"quest-global-straive-ipo"
 ],
-"last_seen": "2026-12-23"
+"last_seen": "2026-12-25"
 },
 "Nasdaq": {
 "first_seen": "2026-10-17",
@@ -486,7 +478,7 @@
 },
 "Telangana Government": {
 "first_seen": "2026-10-24",
-"count": 15,
+"count": 16,
 "stories": [
 "telangana-drought-response",
 "bayes-cyclone-alert-2026",
@@ -495,7 +487,7 @@
 "hyderabad-metro-state-takeover",
 "hyderabad-vijayawada-highway-6lane"
 ],
-"last_seen": "2026-12-24"
+"last_seen": "2026-12-25"
 },
 "FPI": {
 "first_seen": "2026-10-25",
@@ -540,14 +532,6 @@
 "shenzhou-24-pak-astronaut"
 ],
 "last_seen": "2026-11-25"
-},
-"Starlink": {
-"first_seen": "2026-10-25",
-"count": 2,
-"stories": [
-"starlink-ukraine-throttling"
-],
-"last_seen": "2026-10-25"
 },
 "Brazil": {
 "first_seen": "2026-10-25",
@@ -661,18 +645,18 @@
 },
 "US Congress": {
 "first_seen": "2026-11-02",
-"count": 29,
+"count": 31,
 "stories": [
-"nvidia-huang-probe",
 "india-us-trade-talks",
 "trilateral-us-china-russia-summit",
 "nvidia-congressional-hearing",
 "us-government-shutdown-averted",
 "us-epstein-files-veto",
 "us-china-chip-export-bill",
-"spacex-ukraine-starlink-throttling"
+"spacex-ukraine-starlink-throttling",
+"openai-rogue-agents"
 ],
-"last_seen": "2026-12-24"
+"last_seen": "2026-12-25"
 },
 "Democratic Party": {
 "first_seen": "2026-11-02",
@@ -797,18 +781,18 @@
 },
 "US Government": {
 "first_seen": "2026-11-15",
-"count": 59,
+"count": 61,
 "stories": [
-"us-states-ai-lawsuit",
 "google-ftc-ai-settlement",
 "us-somali-refugee-deportation",
 "serbia-factory-explosion",
 "iran-us-iraq-strike",
 "iran-us-strike-pause",
 "us-china-trade-truce",
-"russia-ukraine-christmas-truce"
+"russia-ukraine-christmas-truce",
+"us-white-collar-offshoring-directive"
 ],
-"last_seen": "2026-12-24"
+"last_seen": "2026-12-25"
 },
 "NATO": {
 "first_seen": "2026-11-15",
@@ -1306,11 +1290,12 @@
 },
 "Sam Altman": {
 "first_seen": "2026-12-24",
-"count": 1,
+"count": 2,
 "stories": [
-"openai-anthropic-agent-safety"
+"openai-anthropic-agent-safety",
+"openai-rogue-agents"
 ],
-"last_seen": "2026-12-24"
+"last_seen": "2026-12-25"
 },
 "Lok Sabha": {
 "first_seen": "2026-12-24",
@@ -1330,19 +1315,49 @@
 },
 "NHAI": {
 "first_seen": "2026-12-24",
-"count": 1,
+"count": 2,
 "stories": [
 "hyderabad-vijayawada-highway-6lane"
 ],
-"last_seen": "2026-12-24"
+"last_seen": "2026-12-25"
 }
 },
 "connections": [
 {
 "text": "AI agent autonomy -> safety bypass -> regulatory oversight demands",
 "first_seen": "2026-12-21",
-"last_seen": "2026-12-24",
-"count": 3
+"last_seen": "2026-12-25",
+"count": 4
+},
+{
+"text": "Highway infrastructure upgrade -> reduced logistics transit time -> regional trade growth",
+"first_seen": "2026-12-24",
+"last_seen": "2026-12-25",
+"count": 2
+},
+{
+"text": "Ceasefire agreement -> temporary frontline pause -> regional stability risk",
+"first_seen": "2026-12-24",
+"last_seen": "2026-12-25",
+"count": 2
+},
+{
+"text": "US export restrictions -> semiconductor supply chain shift -> tech stock volatility",
+"first_seen": "2026-12-22",
+"last_seen": "2026-12-25",
+"count": 2
+},
+{
+"text": "Trade pact terms -> export growth -> manufacturing job creation",
+"first_seen": "2026-12-19",
+"last_seen": "2026-12-25",
+"count": 4
+},
+{
+"text": "Index addition -> passive fund buying -> stock concentration",
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-25",
+"count": 2
 },
 {
 "text": "Workplace audits -> visa compliance risk -> return migration to India",
@@ -1369,18 +1384,6 @@
 "count": 1
 },
 {
-"text": "Highway infrastructure upgrade -> reduced logistics transit time -> regional trade growth",
-"first_seen": "2026-12-24",
-"last_seen": "2026-12-24",
-"count": 1
-},
-{
-"text": "Ceasefire agreement -> temporary frontline pause -> regional stability risk",
-"first_seen": "2026-12-24",
-"last_seen": "2026-12-24",
-"count": 1
-},
-{
 "text": "Reusable heavy-lift rockets -> lower orbital transport costs -> space infrastructure scaling",
 "first_seen": "2026-12-22",
 "last_seen": "2026-12-23",
@@ -1396,12 +1399,6 @@
 "text": "Regulatory relaxation -> foreign capital inflows -> domestic equity market support",
 "first_seen": "2026-12-23",
 "last_seen": "2026-12-23",
-"count": 1
-},
-{
-"text": "US export restrictions -> semiconductor supply chain shift -> tech stock volatility",
-"first_seen": "2026-12-22",
-"last_seen": "2026-12-22",
 "count": 1
 },
 {
@@ -1423,12 +1420,6 @@
 "count": 1
 },
 {
-"text": "Trade pact terms -> export growth -> manufacturing job creation",
-"first_seen": "2026-12-19",
-"last_seen": "2026-12-21",
-"count": 3
-},
-{
 "text": "Index inclusion -> passive capital inflow -> equity valuation stability",
 "first_seen": "2026-12-21",
 "last_seen": "2026-12-21",
@@ -1448,12 +1439,6 @@
 },
 {
 "text": "GRU operations -> European defense supply -> ammunition disruptions",
-"first_seen": "2026-12-20",
-"last_seen": "2026-12-20",
-"count": 1
-},
-{
-"text": "Index addition -> passive fund buying -> stock concentration",
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
 "count": 1

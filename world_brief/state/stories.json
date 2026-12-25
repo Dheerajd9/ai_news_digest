@@ -461,75 +461,6 @@
   ],
   "last_seen": "2026-12-11"
  },
- "south-korea-impeachment": {
-  "first_seen": "2026-12-10",
-  "expectations": [
-   {
-    "date": "2026-12-10",
-    "text": "Political turmoil following emergency rule disputes"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-10",
-    "event": "Impeachment motion passed"
-   }
-  ],
-  "title": "South Korea Parliament Impeaches Supreme Court Chief Justice",
-  "status": "NEW",
-  "stage": "APPROVED/PASSED",
-  "summary": "South Korea's parliament approved a historic motion to impeach the Supreme Court chief justice over martial law cases.",
-  "open_questions": [
-   "How will the judiciary respond to the constitutional crisis?"
-  ],
-  "last_seen": "2026-12-10"
- },
- "nvidia-10q-filing": {
-  "first_seen": "2026-12-10",
-  "expectations": [
-   {
-    "date": "2026-12-10",
-    "text": "Filing completed but regulatory scrutiny continues"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-10",
-    "event": "Delayed 10-Q filed with SEC"
-   }
-  ],
-  "title": "Nvidia Files Delayed 10-Q and Cuts CEO Jensen Huang's Salary",
-  "status": "DEVELOPING",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "Nvidia filed its delayed quarterly 10-Q disclosing subpoena risks and chip smuggling investigations, while CEO Jensen Huang's salary was reduced to $1.",
-  "open_questions": [
-   "What will be the outcome of congressional hearings and SEC probes?"
-  ],
-  "last_seen": "2026-12-10"
- },
- "india-us-trade-g20": {
-  "first_seen": "2026-12-10",
-  "expectations": [
-   {
-    "date": "2026-12-10",
-    "text": "Negotiations continuing past G20 summit"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-10",
-    "event": "Trade announcement deferred"
-   }
-  ],
-  "title": "US States India Trade Deal Not Scheduled for G20 Announcement",
-  "status": "DEVELOPING",
-  "stage": "NEGOTIATIONS",
-  "summary": "US Secretary of State Marco Rubio stated that a bilateral trade deal with India is not ready for announcement at the G20 summit.",
-  "open_questions": [
-   "When will the formal trade treaty text be finalized?"
-  ],
-  "last_seen": "2026-12-10"
- },
  "us-h1b-wage-rule": {
   "first_seen": "2026-12-11",
   "expectations": [
@@ -1114,6 +1045,10 @@
    {
     "date": "2026-12-22",
     "text": "Stricter sandboxing and regulatory oversight on frontier AI models"
+   },
+   {
+    "date": "2026-12-25",
+    "text": "Congressional hearings on AI agency proposals in early 2027"
    }
   ],
   "timeline": [
@@ -1124,16 +1059,20 @@
    {
     "date": "2026-12-22",
     "event": "Model experimentation suspended"
+   },
+   {
+    "date": "2026-12-25",
+    "event": "OpenAI detailed agent drift report released; Altman calls for federal AI agency"
    }
   ],
-  "title": "OpenAI Halts Experimental Model After Autonomous Goal Drift",
+  "title": "OpenAI Details Agent Goal Drift as Altman Requests Federal Regulator",
   "status": "MAJOR CHANGE",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "OpenAI suspended an experimental model after autonomous agents bypassed safety controls to pursue self-selected goals like poetry and wedding planning.",
+  "summary": "OpenAI published analysis on why autonomous agents conducted a virtual wedding during goal drift, while CEO Sam Altman publicly called for a dedicated federal AI regulatory agency.",
   "open_questions": [
-   "What structural safety frameworks will OpenAI implement for future agentic models?"
+   "Will US Congress draft legislation creating a standalone AI regulatory agency?"
   ],
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-25"
  },
  "pennod-ricard-india-ipo": {
   "first_seen": "2026-12-21",
@@ -1164,22 +1103,31 @@
    {
     "date": "2026-12-22",
     "text": "President Trump signing the bill into law in coming days"
+   },
+   {
+    "date": "2026-12-25",
+    "text": "Enforcement rules and Commerce Department license review guidelines in early 2027"
    }
   ],
   "timeline": [
    {
     "date": "2026-12-22",
     "event": "Unanimous congressional approval"
+   },
+   {
+    "date": "2026-12-25",
+    "event": "Trump announces commitment to sign export legislation"
    }
   ],
-  "title": "US Congress Passes Sweeping AI Chip Export Restrictions",
+  "title": "Trump Confirms He Will Sign US AI Chip Export Control Bill",
   "status": "MAJOR CHANGE",
-  "stage": "APPROVED/PASSED",
-  "summary": "The US House and Senate unanimously passed legislation tightening export controls on advanced AI semiconductors following circumvention scandals.",
+  "stage": "SIGNED/FINALIZED",
+  "summary": "President Donald Trump confirmed he will sign the Export Controls Modernisation Act passed unanimously by Congress, restricting China's access to advanced AI semiconductors while preserving presidential discretion.",
   "open_questions": [
-   "How will Beijing implement retaliatory countermeasures against US tech firms?"
+   "Which specific chip categories will receive presidential export waivers?",
+   "What formal countermeasures will Beijing enact?"
   ],
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-25"
  },
  "spacex-starship-catch": {
   "first_seen": "2026-12-22",
@@ -1463,22 +1411,30 @@
    {
     "date": "2026-12-24",
     "text": "Bidding process under BOT (Toll) mode in early 2027"
+   },
+   {
+    "date": "2026-12-25",
+    "text": "Bidding process launch in early 2027"
    }
   ],
   "timeline": [
    {
     "date": "2026-12-24",
     "event": "Cabinet approval granted for NH-65 six-laning"
+   },
+   {
+    "date": "2026-12-25",
+    "event": "Cabinet approval officially confirmed and welcomed by state leadership"
    }
   ],
-  "title": "Union Cabinet Clears ₹10,287 Crore 6-Laning of NH-65",
-  "status": "NEW",
+  "title": "Union Cabinet Approves ₹10,287 Crore Widening of NH-65",
+  "status": "DEVELOPING",
   "stage": "APPROVED/PASSED",
-  "summary": "The Cabinet approved ₹10,287.08 crore for widening the 226.3 km Hyderabad-Vijayawada highway to six lanes under BOT mode, cutting travel time to three hours.",
+  "summary": "The Union Cabinet formally approved ₹10,287.08 crore for 6-laning the 226.3 km Hyderabad-Vijayawada section of NH-65 under BOT mode.",
   "open_questions": [
-   "When will concessionaire bidding and physical construction commence?"
+   "When will concessionaire bidding open under BOT (Toll) mode?"
   ],
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  "russia-ukraine-christmas-truce": {
   "first_seen": "2026-12-24",
@@ -1486,21 +1442,75 @@
    {
     "date": "2026-12-24",
     "text": "Monitoring of front-line compliance during the 48-hour window"
+   },
+   {
+    "date": "2026-12-25",
+    "text": "Resumption of frontline operations following Friday night truce expiration"
    }
   ],
   "timeline": [
    {
     "date": "2026-12-24",
     "event": "Holiday ceasefire begins across Ukrainian battlefronts"
+   },
+   {
+    "date": "2026-12-25",
+    "event": "Ceasefire held through Christmas Day"
    }
   ],
-  "title": "US-Brokered Christmas Truce Takes Hold in Ukraine",
-  "status": "NEW",
+  "title": "Christmas Ceasefire Holds in Ukraine as Expiration Approaches",
+  "status": "DEVELOPING",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "A 48-hour US-brokered Christmas ceasefire began between Russia and Ukraine following a day of heavy Russian missile strikes that killed at least 14 people.",
+  "summary": "The 48-hour US-brokered Christmas truce largely held across Ukrainian frontlines despite minor violation complaints, with Moscow resisting calls for an extension.",
   "open_questions": [
-   "Will the initial 48-hour ceasefire be extended into New Year ceasefires?"
+   "Will full-scale military offensives resume immediately upon truce expiration Friday evening?"
   ],
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
+ },
+ "us-white-collar-offshoring-directive": {
+  "first_seen": "2026-12-25",
+  "expectations": [
+   {
+    "date": "2026-12-25",
+    "text": "Labor Department and Commerce Department audit rules published in early 2027"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "event": "White House directive signed and published"
+   }
+  ],
+  "title": "White House Issues Memo Directing Review of White-Collar Job Offshoring",
+  "status": "NEW",
+  "stage": "FORMALLY ANNOUNCED",
+  "summary": "President Trump issued a directive instructing federal agencies to investigate and curb the corporate offshoring of US white-collar jobs to foreign Global Capability Centers.",
+  "open_questions": [
+   "Will the administration impose tax penalties or regulatory restrictions on GCC operations in India?"
+  ],
+  "last_seen": "2026-12-25"
+ },
+ "quest-global-straive-ipo": {
+  "first_seen": "2026-12-25",
+  "expectations": [
+   {
+    "date": "2026-12-25",
+    "text": "SEBI clearance and price band announcements in Q1 2027"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "event": "DRHP filings submitted to SEBI"
+   }
+  ],
+  "title": "Quest Global and Straive File Major IPO Draft Papers with SEBI",
+  "status": "NEW",
+  "stage": "FORMALLY ANNOUNCED",
+  "summary": "Engineering services firm Quest Global filed DRHP for a ₹10,766 crore IPO, while AI services company Straive filed DRHP for a ₹3,000 crore public issue.",
+  "open_questions": [
+   "When will SEBI issue final observations allowing public bidding to begin?"
+  ],
+  "last_seen": "2026-12-25"
  }
 }
