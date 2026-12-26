@@ -3,22 +3,6 @@
 {
 "date": "2026-10-12",
 "edition": "morning",
-"raw": 2431,
-"after_dedupe": 2054,
-"items_to_ai": 302,
-"cited": 49,
-"email_words": 2127,
-"podcast_minutes": 24,
-"corrections": 0,
-"action_required": 0,
-"quiet": false,
-"warnings": 0,
-"llm_calls": 6,
-"stories_tracked": 5
-},
-{
-"date": "2026-10-12",
-"edition": "morning",
 "raw": 2432,
 "after_dedupe": 1811,
 "items_to_ai": 302,
@@ -1409,6 +1393,22 @@
 "warnings": 0,
 "llm_calls": 4,
 "stories_tracked": 6
+},
+{
+"date": "2026-12-26",
+"edition": "morning",
+"raw": 6102,
+"after_dedupe": 4658,
+"items_to_ai": 568,
+"cited": 114,
+"email_words": 6129,
+"podcast_minutes": 34,
+"corrections": 0,
+"action_required": 1,
+"quiet": false,
+"warnings": 0,
+"llm_calls": 4,
+"stories_tracked": 5
 }
 ],
 "weekly": [

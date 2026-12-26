@@ -430,37 +430,6 @@
   ],
   "last_seen": "2026-12-13"
  },
- "fed-rate-hike-dec2026": {
-  "first_seen": "2026-12-10",
-  "expectations": [
-   {
-    "date": "2026-12-10",
-    "text": "Rate increase delivered despite executive pressure"
-   },
-   {
-    "date": "2026-12-11",
-    "text": "Hawkish monetary policy stance through Q1 2027"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-10",
-    "event": "FOMC rate hike announced"
-   },
-   {
-    "date": "2026-12-11",
-    "event": "November CPI held at 3.7% sparking Wall Street slump"
-   }
-  ],
-  "title": "Sticky November Inflation Drives Wall Street Selloff",
-  "status": "DEVELOPING",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "US November CPI stayed sticky at 3.7%, driving a 3% plunge across major US stock indices and reinforcing expectations of higher-for-longer interest rates.",
-  "open_questions": [
-   "Will the Fed implement further interest rate hikes in early 2027?"
-  ],
-  "last_seen": "2026-12-11"
- },
  "us-h1b-wage-rule": {
   "first_seen": "2026-12-11",
   "expectations": [
@@ -1388,22 +1357,30 @@
    {
     "date": "2026-12-24",
     "text": "Continued ICE employer audits through Q1 2027"
+   },
+   {
+    "date": "2026-12-26",
+    "text": "Continued ICE and DOL compliance audits in Q1 2027"
    }
   ],
   "timeline": [
    {
     "date": "2026-12-24",
     "event": "ICE initiates STEM OPT employer compliance audits"
+   },
+   {
+    "date": "2026-12-26",
+    "event": "FY26 approval stats released showing Amazon, Infosys, and TCS leading"
    }
   ],
-  "title": "US Audits STEM OPT Employers as 14,000 Indian Techies Return",
+  "title": "Infosys and TCS H-1B Approvals Increase as 14,000 Indian Techies Return",
   "status": "DEVELOPING",
   "stage": "EFFECTIVE",
-  "summary": "US ICE launched compliance sweeps on STEM OPT employers while 14,000 Indian tech professionals returned home in 2026 due to H-1B visa uncertainties.",
+  "summary": "FY26 H-1B data showed increased approvals for major tech employers despite total lottery registrations plunging 90%, while 14,000 Indian workers returned home.",
   "open_questions": [
-   "Will federal audits result in formal work permit revocations for remote foreign workers?"
+   "Will federal audits result in formal work permit revocations?"
   ],
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-26"
  },
  "hyderabad-vijayawada-highway-6lane": {
   "first_seen": "2026-12-24",
@@ -1446,6 +1423,10 @@
    {
     "date": "2026-12-25",
     "text": "Resumption of frontline operations following Friday night truce expiration"
+   },
+   {
+    "date": "2026-12-26",
+    "text": "Resumption of full-scale frontline conflict and grid repair operations"
    }
   ],
   "timeline": [
@@ -1456,16 +1437,20 @@
    {
     "date": "2026-12-25",
     "event": "Ceasefire held through Christmas Day"
+   },
+   {
+    "date": "2026-12-26",
+    "event": "Ceasefire expired; missile attacks struck Kyiv energy grid"
    }
   ],
-  "title": "Christmas Ceasefire Holds in Ukraine as Expiration Approaches",
+  "title": "Russia Resumes Missile Strikes on Kyiv as Christmas Ceasefire Expires",
   "status": "DEVELOPING",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "The 48-hour US-brokered Christmas truce largely held across Ukrainian frontlines despite minor violation complaints, with Moscow resisting calls for an extension.",
+  "summary": "Russian forces launched missile and drone attacks hitting Kyiv power infrastructure immediately following the expiration of a 48-hour US-brokered Christmas truce.",
   "open_questions": [
-   "Will full-scale military offensives resume immediately upon truce expiration Friday evening?"
+   "Will high-intensity drone and missile strikes continue daily across Ukrainian energy grids?"
   ],
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "us-white-collar-offshoring-directive": {
   "first_seen": "2026-12-25",
@@ -1512,5 +1497,74 @@
    "When will SEBI issue final observations allowing public bidding to begin?"
   ],
   "last_seen": "2026-12-25"
+ },
+ "south-korea-nuclear-submarine": {
+  "first_seen": "2026-12-26",
+  "expectations": [
+   {
+    "date": "2026-12-26",
+    "text": "Bilateral nuclear non-proliferation talks in 2027"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-26",
+    "event": "President Lee Jae Myung confirms sub design start"
+   }
+  ],
+  "title": "South Korea Begins Nuclear Submarine Design, Requests US Fuel",
+  "status": "NEW",
+  "stage": "FORMALLY ANNOUNCED",
+  "summary": "South Korea initiated formal design work for a nuclear-powered submarine and requested US approval to secure naval reactor fuel.",
+  "open_questions": [
+   "Will the US approve nuclear fuel transfers to South Korea?"
+  ],
+  "last_seen": "2026-12-26"
+ },
+ "sheikh-hasina-bangladesh-return": {
+  "first_seen": "2026-12-26",
+  "expectations": [
+   {
+    "date": "2026-12-26",
+    "text": "Border security deployment and political demonstrations through Dec 28"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-26",
+    "event": "Hasina confirms land border return date"
+   }
+  ],
+  "title": "Sheikh Hasina Vows Return to Bangladesh on Dec 28",
+  "status": "DEVELOPING",
+  "stage": "ONGOING/NEGOTIATIONS/COURT CASE/CONFLICT",
+  "summary": "Sheikh Hasina announced plans to cross the Indian border into Bangladesh on Dec 28, causing political protests in Dhaka and high security along the border.",
+  "open_questions": [
+   "Will Bangladeshi border forces arrest Hasina upon entry?"
+  ],
+  "last_seen": "2026-12-26"
+ },
+ "kalpakkam-pfbr-criticality": {
+  "first_seen": "2026-12-26",
+  "expectations": [
+   {
+    "date": "2026-12-26",
+    "text": "Low-power physics testing followed by grid connection"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-26",
+    "event": "First criticality achieved at Kalpakkam PFBR"
+   }
+  ],
+  "title": "India's Kalpakkam Fast Breeder Reactor Achieves Criticality",
+  "status": "NEW",
+  "stage": "IMPLEMENTED",
+  "summary": "India's 500 MWe Prototype Fast Breeder Reactor at Kalpakkam achieved initial criticality, marking a milestone for domestic nuclear power.",
+  "open_questions": [
+   "When will full commercial grid synchronization occur?"
+  ],
+  "last_seen": "2026-12-26"
  }
 }
