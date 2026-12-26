@@ -1,31 +1,6 @@
 {
  "sent": [
   {
-   "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-   "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-   "at": "2026-12-20T13:11:50+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
-   "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
-   "at": "2026-12-20T13:11:50+00:00"
-  },
-  {
-   "link": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
-   "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
-   "at": "2026-12-20T13:11:50+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
-   "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
-   "at": "2026-12-20T13:11:50+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
-   "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
-   "at": "2026-12-20T13:11:50+00:00"
-  },
-  {
    "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
    "title": "Anthropic debuts new models with controversial restrictions on AI research",
    "at": "2026-12-22T16:13:07+00:00"
@@ -124,6 +99,31 @@
    "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
    "title": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
    "at": "2026-12-25T13:14:26+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+   "at": "2026-12-26T13:16:09+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+   "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+   "at": "2026-12-26T13:16:09+00:00"
+  },
+  {
+   "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "title": "Google Gemini AI Gems Are Becoming Skills\u2014and They\u2019re Free for Everyone to Use",
+   "at": "2026-12-26T13:16:09+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+   "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+   "at": "2026-12-26T13:16:09+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+   "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+   "at": "2026-12-26T13:16:09+00:00"
   }
  ]
 }
