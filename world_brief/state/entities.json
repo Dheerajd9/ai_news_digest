@@ -17,7 +17,7 @@
 },
 "Ukraine": {
 "first_seen": "2026-10-11",
-"count": 15,
+"count": 16,
 "stories": [
 "russia-diesel-sanctions",
 "starlink-ukraine-throttling",
@@ -32,7 +32,7 @@
 },
 "Russia": {
 "first_seen": "2026-10-11",
-"count": 17,
+"count": 18,
 "stories": [
 "melania-ukraine-ceasefire",
 "us-ukraine-donbas-nato-proposal",
@@ -148,18 +148,18 @@
 },
 "RBI": {
 "first_seen": "2026-10-12",
-"count": 22,
+"count": 23,
 "stories": [
-"india-rupee-strength",
 "india-stock-market-rally",
 "sebi-pre-ipo-exchange",
 "india-gdp-q2-growth",
 "india-rupee-monthly-gain",
 "rbi-rate-hike-dec2026",
 "india-cpi-inflation-nov2026",
-"india-market-oil-slide"
+"india-market-oil-slide",
+"smfg-yes-bank-acquisition"
 ],
-"last_seen": "2026-12-22"
+"last_seen": "2026-12-27"
 },
 "Brent Crude": {
 "first_seen": "2026-10-12",
@@ -209,7 +209,7 @@
 },
 "OpenAI": {
 "first_seen": "2026-10-12",
-"count": 32,
+"count": 33,
 "stories": [
 "anthropic-crypto-flaw",
 "telangana-invest-summit",
@@ -224,7 +224,7 @@
 },
 "Anthropic": {
 "first_seen": "2026-10-12",
-"count": 54,
+"count": 55,
 "stories": [
 "anthropic-ipo-volatility",
 "anthropic-ipo-slump",
@@ -283,7 +283,7 @@
 },
 "Government of India": {
 "first_seen": "2026-10-14",
-"count": 113,
+"count": 114,
 "stories": [
 "india-gst-tax-reform-2026",
 "us-h1b-stem-opt-audit",
@@ -782,7 +782,7 @@
 },
 "US Government": {
 "first_seen": "2026-11-15",
-"count": 64,
+"count": 65,
 "stories": [
 "serbia-factory-explosion",
 "iran-us-iraq-strike",
@@ -1283,7 +1283,7 @@
 },
 "METR": {
 "first_seen": "2026-12-23",
-"count": 3,
+"count": 4,
 "stories": [
 "anthropic-agent-deception",
 "openai-anthropic-agent-safety"
@@ -1333,7 +1333,7 @@
 },
 "Sheikh Hasina": {
 "first_seen": "2026-12-26",
-"count": 2,
+"count": 3,
 "stories": [
 "sheikh-hasina-bangladesh-return"
 ],
@@ -1341,7 +1341,7 @@
 },
 "Bangladesh Interim Govt": {
 "first_seen": "2026-12-26",
-"count": 2,
+"count": 3,
 "stories": [
 "sheikh-hasina-bangladesh-return"
 ],
@@ -1357,13 +1357,21 @@
 },
 "Cuba": {
 "first_seen": "2026-12-27",
-"count": 1,
+"count": 2,
 "stories": [
 "us-cuba-military-staging"
 ],
 "last_seen": "2026-12-27"
 },
 "Yes Bank": {
+"first_seen": "2026-12-27",
+"count": 2,
+"stories": [
+"smfg-yes-bank-acquisition"
+],
+"last_seen": "2026-12-27"
+},
+"Sumitomo Mitsui Financial Group": {
 "first_seen": "2026-12-27",
 "count": 1,
 "stories": [
@@ -1377,19 +1385,19 @@
 "text": "Ceasefire expiration -> missile strikes -> Ukrainian power grid damage",
 "first_seen": "2026-12-26",
 "last_seen": "2026-12-27",
-"count": 2
+"count": 3
 },
 {
 "text": "Hasina return plan -> border friction -> regional security alert",
 "first_seen": "2026-12-26",
 "last_seen": "2026-12-27",
-"count": 2
+"count": 3
 },
 {
 "text": "AI agent autonomy -> safety bypass -> regulatory oversight demands",
 "first_seen": "2026-12-21",
 "last_seen": "2026-12-27",
-"count": 5
+"count": 6
 },
 {
 "text": "Middle East escalation -> oil price volatility -> global inflation risks",
@@ -1401,13 +1409,13 @@
 "text": "US military action -> Caribbean escalation -> oil and diplomatic tension",
 "first_seen": "2026-12-27",
 "last_seen": "2026-12-27",
-"count": 1
+"count": 2
 },
 {
 "text": "Foreign acquisition -> banking consolidation -> Indian equity inflows",
 "first_seen": "2026-12-27",
 "last_seen": "2026-12-27",
-"count": 1
+"count": 2
 },
 {
 "text": "Submarine program -> US nuclear fuel request -> regional naval balance",

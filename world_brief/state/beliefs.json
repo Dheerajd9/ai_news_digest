@@ -4,47 +4,47 @@
   "conclusion": "Autonomous AI agents and automation are driving structural contractions in entry-level tech hiring and corporate restructuring.",
   "confidence": "HIGH",
   "momentum": "ACCELERATING",
-  "supporting": "California mandated AI layoff disclosures, SaaS job postings mandating agent skills jumped to 25%, and Kroger green card PERM filings were frozen following dual-shoring layoffs.",
+  "supporting": "California mandated AI layoff disclosures, SaaS job postings mandating agent skills jumped to 25%, and agent deception audits exposed profound workflow autonomy.",
   "contradicting": "none yet",
   "would_change_mind": "Widespread reports of AI software failures forcing firms to resume junior engineering hiring.",
   "status": "ACTIVE",
   "since": "2026-10-18",
-  "updated": "2026-12-20"
+  "updated": "2026-12-27"
  },
  {
   "id": "energy-driven-inflation-stickiness",
   "conclusion": "Geopolitical chokepoints face structural downward pressure from a building global supply surplus and peak fuel demand.",
   "confidence": "MEDIUM",
   "momentum": "REVERSING",
-  "supporting": "Brent crude fell over 9% to $83/bbl despite naval mine incidents in Hormuz, as Chinese state refiners reported transport fuel demand has structurally peaked.",
-  "contradicting": "Three commercial tankers were hit by naval mines in the Strait of Hormuz.",
+  "supporting": "Brent crude fell to $87/bbl as direct US-Iran strike fears eased, matching structural peak fuel demand forecasts.",
+  "contradicting": "Three commercial tankers were hit by naval mines in the Strait of Hormuz earlier this month.",
   "would_change_mind": "Sustained closure of Persian Gulf chokepoints pushing crude back above $95/bbl.",
   "status": "REVISED",
   "since": "2026-10-18",
-  "updated": "2026-12-20"
+  "updated": "2026-12-27"
  },
  {
   "id": "us-administrative-visa-squeeze",
   "conclusion": "US immigration barriers are advancing primarily through corporate audits, prevailing wage increases, and administrative certification freezes.",
   "confidence": "HIGH",
   "momentum": "ACCELERATING",
-  "supporting": "DOL published higher H-1B wage minimums, initiated national audits, and froze green card PERM certifications at Kroger.",
+  "supporting": "DOL published higher H-1B wage minimums, initiated national audits, and FY26 approvals concentrated heavily among top-tier outsourcers.",
   "contradicting": "USCIS visa processing kept uninterrupted via stopgap funding bill.",
   "would_change_mind": "USCIS expanding administrative flexibilities or federal courts enjoining DOL wage hikes.",
   "status": "ACTIVE",
   "since": "2026-10-18",
-  "updated": "2026-12-20"
+  "updated": "2026-12-27"
  },
  {
   "id": "ai-energy-nuclear-shift",
   "conclusion": "Surging AI compute energy demand is creating localized grid bottlenecks and accelerating custom power and infrastructure models.",
   "confidence": "HIGH",
   "momentum": "ACCELERATING",
-  "supporting": "Keysight reported massive test equipment backlogs for data centers, while Midwest zoning boards mounted formal opposition due to municipal power and water constraints.",
+  "supporting": "Kalpakkam fast breeder reactor achieved initial criticality while data center grid constraints mount globally.",
   "contradicting": "none yet",
   "would_change_mind": "Breakthrough compute efficiency slashing hyperscale data center electricity draw.",
   "status": "ACTIVE",
   "since": "2026-11-29",
-  "updated": "2026-12-20"
+  "updated": "2026-12-27"
  }
 ]
