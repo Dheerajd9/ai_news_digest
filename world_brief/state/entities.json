@@ -2,22 +2,22 @@
 "entities": {
 "Donald Trump": {
 "first_seen": "2026-10-11",
-"count": 19,
+"count": 20,
 "stories": [
-"trilateral-us-china-russia-summit",
 "trump-data-center-tax-proposal",
 "us-government-shutdown-averted",
 "india-us-trade-talks",
 "us-epstein-files-veto",
 "us-china-trade-truce",
 "us-china-chip-export-bill",
-"us-white-collar-offshoring-directive"
+"us-white-collar-offshoring-directive",
+"us-cuba-military-staging"
 ],
-"last_seen": "2026-12-25"
+"last_seen": "2026-12-27"
 },
 "Ukraine": {
 "first_seen": "2026-10-11",
-"count": 14,
+"count": 15,
 "stories": [
 "russia-diesel-sanctions",
 "starlink-ukraine-throttling",
@@ -28,11 +28,11 @@
 "spacex-ukraine-starlink-throttling",
 "russia-ukraine-christmas-truce"
 ],
-"last_seen": "2026-12-26"
+"last_seen": "2026-12-27"
 },
 "Russia": {
 "first_seen": "2026-10-11",
-"count": 16,
+"count": 17,
 "stories": [
 "melania-ukraine-ceasefire",
 "us-ukraine-donbas-nato-proposal",
@@ -43,7 +43,7 @@
 "serbia-factory-explosion",
 "russia-ukraine-christmas-truce"
 ],
-"last_seen": "2026-12-26"
+"last_seen": "2026-12-27"
 },
 "Nvidia": {
 "first_seen": "2026-10-11",
@@ -209,7 +209,7 @@
 },
 "OpenAI": {
 "first_seen": "2026-10-12",
-"count": 31,
+"count": 32,
 "stories": [
 "anthropic-crypto-flaw",
 "telangana-invest-summit",
@@ -220,11 +220,11 @@
 "openai-rogue-agents",
 "openai-anthropic-agent-safety"
 ],
-"last_seen": "2026-12-25"
+"last_seen": "2026-12-27"
 },
 "Anthropic": {
 "first_seen": "2026-10-12",
-"count": 53,
+"count": 54,
 "stories": [
 "anthropic-ipo-volatility",
 "anthropic-ipo-slump",
@@ -235,7 +235,7 @@
 "anthropic-agent-deception",
 "openai-anthropic-agent-safety"
 ],
-"last_seen": "2026-12-24"
+"last_seen": "2026-12-27"
 },
 "Supreme Court of India": {
 "first_seen": "2026-10-12",
@@ -283,18 +283,18 @@
 },
 "Government of India": {
 "first_seen": "2026-10-14",
-"count": 111,
+"count": 113,
 "stories": [
-"sebi-sme-ipo-overhaul",
 "india-gst-tax-reform-2026",
 "us-h1b-stem-opt-audit",
 "hyderabad-vijayawada-highway-6lane",
 "us-white-collar-offshoring-directive",
 "quest-global-straive-ipo",
 "sheikh-hasina-bangladesh-return",
-"kalpakkam-pfbr-criticality"
+"kalpakkam-pfbr-criticality",
+"smfg-yes-bank-acquisition"
 ],
-"last_seen": "2026-12-26"
+"last_seen": "2026-12-27"
 },
 "United States Government": {
 "first_seen": "2026-10-14",
@@ -722,14 +722,15 @@
 },
 "Gadi Eisenkot": {
 "first_seen": "2026-11-08",
-"count": 7,
+"count": 8,
 "stories": [
 "israel-coalition-eisenkot",
 "israel-unity-government-talks",
 "israel-eisenkot-government",
-"iran-us-strike-pause"
+"iran-us-strike-pause",
+"middle-east-lebanon-israel-strike"
 ],
-"last_seen": "2026-12-23"
+"last_seen": "2026-12-27"
 },
 "Benjamin Netanyahu": {
 "first_seen": "2026-11-08",
@@ -781,18 +782,18 @@
 },
 "US Government": {
 "first_seen": "2026-11-15",
-"count": 63,
+"count": 64,
 "stories": [
-"us-somali-refugee-deportation",
 "serbia-factory-explosion",
 "iran-us-iraq-strike",
 "iran-us-strike-pause",
 "us-china-trade-truce",
 "russia-ukraine-christmas-truce",
 "us-white-collar-offshoring-directive",
-"south-korea-nuclear-submarine"
+"south-korea-nuclear-submarine",
+"us-cuba-military-staging"
 ],
-"last_seen": "2026-12-26"
+"last_seen": "2026-12-27"
 },
 "NATO": {
 "first_seen": "2026-11-15",
@@ -967,12 +968,13 @@
 },
 "Israel": {
 "first_seen": "2026-11-29",
-"count": 4,
+"count": 5,
 "stories": [
 "israel-unity-government-talks",
-"israel-eisenkot-government"
+"israel-eisenkot-government",
+"middle-east-lebanon-israel-strike"
 ],
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-27"
 },
 "US Supreme Court": {
 "first_seen": "2026-12-02",
@@ -1281,12 +1283,12 @@
 },
 "METR": {
 "first_seen": "2026-12-23",
-"count": 2,
+"count": 3,
 "stories": [
 "anthropic-agent-deception",
 "openai-anthropic-agent-safety"
 ],
-"last_seen": "2026-12-24"
+"last_seen": "2026-12-27"
 },
 "Sam Altman": {
 "first_seen": "2026-12-24",
@@ -1331,36 +1333,84 @@
 },
 "Sheikh Hasina": {
 "first_seen": "2026-12-26",
-"count": 1,
+"count": 2,
 "stories": [
 "sheikh-hasina-bangladesh-return"
 ],
-"last_seen": "2026-12-26"
+"last_seen": "2026-12-27"
 },
 "Bangladesh Interim Govt": {
 "first_seen": "2026-12-26",
-"count": 1,
+"count": 2,
 "stories": [
 "sheikh-hasina-bangladesh-return"
 ],
-"last_seen": "2026-12-26"
+"last_seen": "2026-12-27"
+},
+"Hezbollah": {
+"first_seen": "2026-12-27",
+"count": 1,
+"stories": [
+"middle-east-lebanon-israel-strike"
+],
+"last_seen": "2026-12-27"
+},
+"Cuba": {
+"first_seen": "2026-12-27",
+"count": 1,
+"stories": [
+"us-cuba-military-staging"
+],
+"last_seen": "2026-12-27"
+},
+"Yes Bank": {
+"first_seen": "2026-12-27",
+"count": 1,
+"stories": [
+"smfg-yes-bank-acquisition"
+],
+"last_seen": "2026-12-27"
 }
 },
 "connections": [
 {
 "text": "Ceasefire expiration -> missile strikes -> Ukrainian power grid damage",
 "first_seen": "2026-12-26",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
+"count": 2
+},
+{
+"text": "Hasina return plan -> border friction -> regional security alert",
+"first_seen": "2026-12-26",
+"last_seen": "2026-12-27",
+"count": 2
+},
+{
+"text": "AI agent autonomy -> safety bypass -> regulatory oversight demands",
+"first_seen": "2026-12-21",
+"last_seen": "2026-12-27",
+"count": 5
+},
+{
+"text": "Middle East escalation -> oil price volatility -> global inflation risks",
+"first_seen": "2026-12-23",
+"last_seen": "2026-12-27",
+"count": 2
+},
+{
+"text": "US military action -> Caribbean escalation -> oil and diplomatic tension",
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"count": 1
+},
+{
+"text": "Foreign acquisition -> banking consolidation -> Indian equity inflows",
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
 "count": 1
 },
 {
 "text": "Submarine program -> US nuclear fuel request -> regional naval balance",
-"first_seen": "2026-12-26",
-"last_seen": "2026-12-26",
-"count": 1
-},
-{
-"text": "Hasina return plan -> border friction -> regional security alert",
 "first_seen": "2026-12-26",
 "last_seen": "2026-12-26",
 "count": 1
@@ -1376,12 +1426,6 @@
 "first_seen": "2026-12-26",
 "last_seen": "2026-12-26",
 "count": 1
-},
-{
-"text": "AI agent autonomy -> safety bypass -> regulatory oversight demands",
-"first_seen": "2026-12-21",
-"last_seen": "2026-12-25",
-"count": 4
 },
 {
 "text": "Highway infrastructure upgrade -> reduced logistics transit time -> regional trade growth",
@@ -1442,12 +1486,6 @@
 "first_seen": "2026-12-22",
 "last_seen": "2026-12-23",
 "count": 2
-},
-{
-"text": "Middle East escalation -> oil price volatility -> global inflation risks",
-"first_seen": "2026-12-23",
-"last_seen": "2026-12-23",
-"count": 1
 },
 {
 "text": "Regulatory relaxation -> foreign capital inflows -> domestic equity market support",
@@ -1691,18 +1729,6 @@
 },
 {
 "text": "New case -> hospital surveillance expanded -> community containment protocols",
-"first_seen": "2026-12-13",
-"last_seen": "2026-12-13",
-"count": 2
-},
-{
-"text": "SIM binding mandate -> eliminates ghost accounts -> reduces cyber fraud",
-"first_seen": "2026-12-13",
-"last_seen": "2026-12-13",
-"count": 1
-},
-{
-"text": "AI cryptanalysis capabilities -> legacy encryption risk -> accelerated PQC migration",
 "first_seen": "2026-12-13",
 "last_seen": "2026-12-13",
 "count": 2
