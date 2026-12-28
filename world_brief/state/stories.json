@@ -149,69 +149,6 @@
   ],
   "last_seen": "2026-12-20"
  },
- "anthropic-crypto-flaw": {
-  "first_seen": "2026-12-01",
-  "expectations": [
-   {
-    "date": "2026-12-02",
-    "text": "Industry-wide post-quantum encryption audits"
-   },
-   {
-    "date": "2026-12-04",
-    "text": "Rollout of NIST-standard post-quantum cryptography across corporate networks"
-   },
-   {
-    "date": "2026-12-06",
-    "text": "Accelerated corporate adoption of NIST-standard post-quantum cryptography through 2027"
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Accelerated corporate migration to NIST post-quantum encryption standards"
-   },
-   {
-    "date": "2026-12-13",
-    "text": "Broad industry adoption of post-quantum encryption protocols in 2027"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-02",
-    "event": "Six-week model release pause for cybersecurity audits"
-   },
-   {
-    "date": "2026-12-03",
-    "event": "Joint tech sector encryption warning"
-   },
-   {
-    "date": "2026-12-04",
-    "event": "NSA and Big Tech publish post-quantum migration framework"
-   },
-   {
-    "date": "2026-12-06",
-    "event": "Joint AI lab statement and NSA post-quantum warning"
-   },
-   {
-    "date": "2026-12-09",
-    "event": "Anthropic updated Usage Policy banning cryptanalysis usage"
-   },
-   {
-    "date": "2026-12-13",
-    "event": "PQC migration timelines moved forward by AI labs"
-   },
-   {
-    "date": "2026-12-13",
-    "event": "PQC migration timelines formally advanced by frontier AI labs"
-   }
-  ],
-  "title": "OpenAI and Anthropic Accelerate Post-Quantum Cryptography Migration",
-  "status": "DEVELOPING",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "OpenAI and Anthropic accelerated timelines to deploy post-quantum cryptographic standards across their platforms as AI models uncover flaws in legacy encryption.",
-  "open_questions": [
-   "When will NIST-standard PQC be fully active across all commercial API endpoints?"
-  ],
-  "last_seen": "2026-12-13"
- },
  "middle-east-hormuz-clash": {
   "first_seen": "2026-12-05",
   "expectations": [
@@ -306,129 +243,6 @@
    "Will former Prime Minister Benjamin Netanyahu comply with commission subpoenas?"
   ],
   "last_seen": "2026-12-14"
- },
- "india-canada-trade-pact": {
-  "first_seen": "2026-12-07",
-  "expectations": [
-   {
-    "date": "2026-12-07",
-    "text": "Formal trade pact announcement during Modi's visit"
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Formal trade deal announcement during Modi-Carney bilateral summit"
-   },
-   {
-    "date": "2026-12-11",
-    "text": "Signing of early harvest trade framework"
-   },
-   {
-    "date": "2026-12-12",
-    "text": "Finalization of early harvest trade treaty in early 2027"
-   },
-   {
-    "date": "2026-12-13",
-    "text": "Legal treaty text ratification in early 2027"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-07",
-    "event": "Trade pact contours finalized ahead of Toronto meeting"
-   },
-   {
-    "date": "2026-12-09",
-    "event": "Diplomatic agreement on key trade contours ahead of summit"
-   },
-   {
-    "date": "2026-12-11",
-    "event": "Modi arrives in Canada following Czech Republic visit"
-   },
-   {
-    "date": "2026-12-12",
-    "event": "Signing of mobility and customs agreements in Toronto"
-   },
-   {
-    "date": "2026-12-13",
-    "event": "Modi and Carney conclude CEPA trade talks in Ottawa"
-   },
-   {
-    "date": "2026-12-13",
-    "event": "Negotiations formally concluded in Ottawa"
-   }
-  ],
-  "title": "India and Canada Finalize Historic CEPA Free Trade Deal",
-  "status": "MAJOR CHANGE",
-  "stage": "SIGNED/FINALIZED",
-  "summary": "Prime Minister Narendra Modi and Prime Minister Mark Carney concluded negotiations on the Comprehensive Economic Partnership Agreement (CEPA), eliminating tariffs on over 97% of Indian goods and securing potash fertilizer access for India.",
-  "open_questions": [
-   "When will the formal legislative ratification occur in Ottawa and New Delhi?",
-   "How quickly will bilateral trade reach the targeted $50 billion threshold?"
-  ],
-  "last_seen": "2026-12-13"
- },
- "telangana-nipah-alert": {
-  "first_seen": "2026-12-08",
-  "expectations": [
-   {
-    "date": "2026-12-09",
-    "text": "Evaluation of isolated contact samples by national reference labs"
-   },
-   {
-    "date": "2026-12-10",
-    "text": "Intensified contact tracing and quarantine protocols"
-   },
-   {
-    "date": "2026-12-11",
-    "text": "Ongoing contact quarantine and negative follow-up testing"
-   },
-   {
-    "date": "2026-12-12",
-    "text": "Completion of 21-day incubation monitoring in Jagtial"
-   },
-   {
-    "date": "2026-12-13",
-    "text": "Completion of contact surveillance and negative laboratory tests"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-08",
-    "event": "21 hospital samples test negative at Gandhi Hospital"
-   },
-   {
-    "date": "2026-12-09",
-    "event": "Palmyra toddy ban enforced and emergency contact isolation expanded"
-   },
-   {
-    "date": "2026-12-10",
-    "event": "Emergency health alert issued"
-   },
-   {
-    "date": "2026-12-11",
-    "event": "Containment perimeters established in two Jagtial villages"
-   },
-   {
-    "date": "2026-12-12",
-    "event": "78 patient samples confirm negative for Nipah virus"
-   },
-   {
-    "date": "2026-12-13",
-    "event": "Seventh confirmed case reported in Telangana"
-   },
-   {
-    "date": "2026-12-13",
-    "event": "Seventh case confirmed while 78 patient contacts test negative"
-   }
-  ],
-  "title": "Telangana Confirms Seventh Nipah Virus Case",
-  "status": "DEVELOPING",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "Telangana health authorities identified a seventh confirmed case of Nipah virus, maintaining contact tracing and containment operations.",
-  "open_questions": [
-   "Will secondary transmission occur outside established isolation perimeters?"
-  ],
-  "last_seen": "2026-12-13"
  },
  "us-h1b-wage-rule": {
   "first_seen": "2026-12-11",
@@ -546,29 +360,6 @@
    "Will passive index buying absorb incoming insider share lock-up expirations in February?"
   ],
   "last_seen": "2026-12-21"
- },
- "india-sim-binding-mandate": {
-  "first_seen": "2026-12-13",
-  "expectations": [
-   {
-    "date": "2026-12-13",
-    "text": "Platform technical updates rolled out across Android and iOS by Jan 1"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-13",
-    "event": "Regulations announced mandating SIM linkage for messaging apps"
-   }
-  ],
-  "title": "India Mandates SIM Binding for Messaging Apps Starting January 2027",
-  "status": "NEW",
-  "stage": "APPROVED/PASSED",
-  "summary": "Government of India mandated SIM-binding for messaging apps including WhatsApp and Telegram effective January 1, 2027 to curb cyber fraud.",
-  "open_questions": [
-   "How will platforms manage overseas roaming and multi-device desktop synchronization?"
-  ],
-  "last_seen": "2026-12-13"
  },
  "india-cpi-inflation-nov2026": {
   "first_seen": "2026-12-14",
@@ -1030,6 +821,10 @@
    {
     "date": "2026-12-25",
     "text": "Enforcement rules and Commerce Department license review guidelines in early 2027"
+   },
+   {
+    "date": "2026-12-28",
+    "text": "Enforcement rules published by Commerce Department in early 2027"
    }
   ],
   "timeline": [
@@ -1040,17 +835,20 @@
    {
     "date": "2026-12-25",
     "event": "Trump announces commitment to sign export legislation"
+   },
+   {
+    "date": "2026-12-28",
+    "event": "Export control legislation becomes law without signature"
    }
   ],
-  "title": "Trump Confirms He Will Sign US AI Chip Export Control Bill",
+  "title": "Trump Allows China AI Chip Export Bill to Become Law",
   "status": "MAJOR CHANGE",
-  "stage": "SIGNED/FINALIZED",
-  "summary": "President Donald Trump confirmed he will sign the Export Controls Modernisation Act passed unanimously by Congress, restricting China's access to advanced AI semiconductors while preserving presidential discretion.",
+  "stage": "EFFECTIVE",
+  "summary": "President Trump announced he will not sign the bipartisan Export Controls Modernisation Act but will allow it to become law, enforcing strict limits on AI chip sales to China.",
   "open_questions": [
-   "Which specific chip categories will receive presidential export waivers?",
-   "What formal countermeasures will Beijing enact?"
+   "What specific licensing waivers will the Commerce Department grant?"
   ],
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-28"
  },
  "spacex-starship-catch": {
   "first_seen": "2026-12-22",
@@ -1509,6 +1307,10 @@
    {
     "date": "2026-12-27",
     "text": "High-security perimeter enforcement along the India-Bangladesh border through Dec 28"
+   },
+   {
+    "date": "2026-12-28",
+    "text": "Continued political demonstrations and border security enforcement"
    }
   ],
   "timeline": [
@@ -1523,16 +1325,20 @@
    {
     "date": "2026-12-27",
     "event": "Chief prosecutor issues formal arrest warrant ahead of border return"
+   },
+   {
+    "date": "2026-12-28",
+    "event": "Border entry blocked by Bangladeshi authorities"
    }
   ],
-  "title": "Bangladesh Orders Hasina Arrest Ahead of Dec 28 Border Crossing",
+  "title": "Sheikh Hasina Denied Entry at Bangladesh Border",
   "status": "DEVELOPING",
   "stage": "ONGOING/NEGOTIATIONS/COURT CASE/CONFLICT",
-  "summary": "Bangladesh's chief prosecutor ordered Sheikh Hasina's immediate arrest upon her planned Dec 28 border entry from India, as violent clashes spread.",
+  "summary": "Ousted former Bangladesh PM Sheikh Hasina reached the Indian border at Petrapole but was denied entry by Bangladeshi authorities and escorted back by Indian security.",
   "open_questions": [
-   "Will Bangladeshi border forces arrest Hasina upon entry?"
+   "Will Hasina attempt further border crossings next month?"
   ],
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  "kalpakkam-pfbr-criticality": {
   "first_seen": "2026-12-26",
@@ -1635,5 +1441,98 @@
    "Will the RBI and SEBI approve full foreign ownership of Yes Bank?"
   ],
   "last_seen": "2026-12-27"
+ },
+ "us-cuba-military-strike": {
+  "first_seen": "2026-12-28",
+  "expectations": [
+   {
+    "date": "2026-12-28",
+    "text": "Congressional hearings on executive war powers in early 2027"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-28",
+    "event": "Airstrikes launched against Havana naval facility"
+   }
+  ],
+  "title": "US Military Launches Airstrikes on Cuba",
+  "status": "NEW",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "President Trump announced predawn US military airstrikes targeting a naval shipyard and military facility in Cuba linked to an alleged drone and missile program.",
+  "open_questions": [
+   "Will Congress pass resolutions restricting further military action?",
+   "How will Havana's allies respond diplomatically?"
+  ],
+  "last_seen": "2026-12-28"
+ },
+ "singapore-megaspeed-chip-charges": {
+  "first_seen": "2026-12-28",
+  "expectations": [
+   {
+    "date": "2026-12-28",
+    "text": "Judicial proceedings and expanded Asian supply chain audits"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-28",
+    "event": "Criminal charges filed in Singapore court"
+   }
+  ],
+  "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion",
+  "status": "NEW",
+  "stage": "IMPLEMENTED",
+  "summary": "Singapore prosecutors brought criminal charges against Megaspeed for conspiring to illegally transfer $161 million in servers containing restricted Nvidia AI chips.",
+  "open_questions": [
+   "Will other logistics hubs face similar diversion probes?"
+  ],
+  "last_seen": "2026-12-28"
+ },
+ "india-industrial-growth-nov": {
+  "first_seen": "2026-12-28",
+  "expectations": [
+   {
+    "date": "2026-12-28",
+    "text": "RBI and fiscal policy evaluations ahead of Q1 2027 budget"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-28",
+    "event": "November IIP data released at 2.8%"
+   }
+  ],
+  "title": "India Industrial Production Growth Slips to 2.8% in November",
+  "status": "DEVELOPING",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "Government data revealed India's industrial production growth slowed to a 2026 low of 2.8% in November due to contracting consumer goods output.",
+  "open_questions": [
+   "Will upcoming fiscal budgets provide targeted consumer stimulus?"
+  ],
+  "last_seen": "2026-12-28"
+ },
+ "telangana-gig-workers-board": {
+  "first_seen": "2026-12-28",
+  "expectations": [
+   {
+    "date": "2026-12-28",
+    "text": "Portal rollout and worker registration in January 2027"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-28",
+    "event": "State government announces January launch date"
+   }
+  ],
+  "title": "Telangana to Launch Gig Workers Welfare Board in January",
+  "status": "NEW",
+  "stage": "FORMALLY ANNOUNCED",
+  "summary": "The Telangana government announced the January launch of a dedicated Gig Workers Registration Portal and Welfare Board.",
+  "open_questions": [
+   "What funding mechanisms will support the welfare board benefits?"
+  ],
+  "last_seen": "2026-12-28"
  }
 }

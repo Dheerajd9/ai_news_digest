@@ -2,18 +2,18 @@
 "entities": {
 "Donald Trump": {
 "first_seen": "2026-10-11",
-"count": 20,
+"count": 21,
 "stories": [
-"trump-data-center-tax-proposal",
 "us-government-shutdown-averted",
 "india-us-trade-talks",
 "us-epstein-files-veto",
 "us-china-trade-truce",
 "us-china-chip-export-bill",
 "us-white-collar-offshoring-directive",
-"us-cuba-military-staging"
+"us-cuba-military-staging",
+"us-cuba-military-strike"
 ],
-"last_seen": "2026-12-27"
+"last_seen": "2026-12-28"
 },
 "Ukraine": {
 "first_seen": "2026-10-11",
@@ -47,22 +47,22 @@
 },
 "Nvidia": {
 "first_seen": "2026-10-11",
-"count": 45,
+"count": 47,
 "stories": [
-"nvidia-huang-return",
 "nvidia-southeast-asia-halt",
 "nvidia-congressional-hearing",
 "telangana-invest-summit",
 "ai-agent-interoperability-standards",
 "us-nvidia-chip-smuggling",
 "nvidia-10q-filing",
-"us-china-chip-export-bill"
+"us-china-chip-export-bill",
+"singapore-megaspeed-chip-charges"
 ],
-"last_seen": "2026-12-25"
+"last_seen": "2026-12-28"
 },
 "China": {
 "first_seen": "2026-10-11",
-"count": 10,
+"count": 11,
 "stories": [
 "kim-china-summit-bridge",
 "trilateral-us-china-russia-summit",
@@ -73,7 +73,7 @@
 "us-china-trade-truce",
 "us-china-chip-export-bill"
 ],
-"last_seen": "2026-12-25"
+"last_seen": "2026-12-28"
 },
 "Saudi Arabia": {
 "first_seen": "2026-10-11",
@@ -283,18 +283,18 @@
 },
 "Government of India": {
 "first_seen": "2026-10-14",
-"count": 114,
+"count": 116,
 "stories": [
-"india-gst-tax-reform-2026",
 "us-h1b-stem-opt-audit",
 "hyderabad-vijayawada-highway-6lane",
 "us-white-collar-offshoring-directive",
 "quest-global-straive-ipo",
 "sheikh-hasina-bangladesh-return",
 "kalpakkam-pfbr-criticality",
-"smfg-yes-bank-acquisition"
+"smfg-yes-bank-acquisition",
+"india-industrial-growth-nov"
 ],
-"last_seen": "2026-12-27"
+"last_seen": "2026-12-28"
 },
 "United States Government": {
 "first_seen": "2026-10-14",
@@ -338,14 +338,6 @@
 "jio-platforms-mega-ipo"
 ],
 "last_seen": "2026-11-01"
-},
-"Reliance": {
-"first_seen": "2026-10-15",
-"count": 9,
-"stories": [
-"jio-platforms-mega-ipo"
-],
-"last_seen": "2026-10-28"
 },
 "SEBI": {
 "first_seen": "2026-10-15",
@@ -478,16 +470,17 @@
 },
 "Telangana Government": {
 "first_seen": "2026-10-24",
-"count": 16,
+"count": 17,
 "stories": [
 "telangana-drought-response",
 "bayes-cyclone-alert-2026",
 "invest-telangana-summit-2026",
 "telangana-nipah-alert",
 "hyderabad-metro-state-takeover",
-"hyderabad-vijayawada-highway-6lane"
+"hyderabad-vijayawada-highway-6lane",
+"telangana-gig-workers-board"
 ],
-"last_seen": "2026-12-25"
+"last_seen": "2026-12-28"
 },
 "FPI": {
 "first_seen": "2026-10-25",
@@ -532,15 +525,6 @@
 "shenzhou-24-pak-astronaut"
 ],
 "last_seen": "2026-11-25"
-},
-"Brazil": {
-"first_seen": "2026-10-25",
-"count": 3,
-"stories": [
-"brazil-presidential-runoff",
-"flávio-bolsonaro-us-visa"
-],
-"last_seen": "2026-10-28"
 },
 "IMD": {
 "first_seen": "2026-10-25",
@@ -782,18 +766,18 @@
 },
 "US Government": {
 "first_seen": "2026-11-15",
-"count": 65,
+"count": 67,
 "stories": [
-"serbia-factory-explosion",
-"iran-us-iraq-strike",
 "iran-us-strike-pause",
 "us-china-trade-truce",
 "russia-ukraine-christmas-truce",
 "us-white-collar-offshoring-directive",
 "south-korea-nuclear-submarine",
-"us-cuba-military-staging"
+"us-cuba-military-staging",
+"us-cuba-military-strike",
+"us-china-chip-export-bill"
 ],
-"last_seen": "2026-12-27"
+"last_seen": "2026-12-28"
 },
 "NATO": {
 "first_seen": "2026-11-15",
@@ -993,22 +977,6 @@
 ],
 "last_seen": "2026-12-06"
 },
-"NSA": {
-"first_seen": "2026-12-06",
-"count": 1,
-"stories": [
-"anthropic-crypto-flaw"
-],
-"last_seen": "2026-12-06"
-},
-"CIA": {
-"first_seen": "2026-12-06",
-"count": 1,
-"stories": [
-"nvidia-congressional-hearing"
-],
-"last_seen": "2026-12-06"
-},
 "Adani Group": {
 "first_seen": "2026-12-07",
 "count": 1,
@@ -1089,11 +1057,12 @@
 },
 "Megaspeed": {
 "first_seen": "2026-12-09",
-"count": 1,
+"count": 2,
 "stories": [
-"us-nvidia-chip-smuggling"
+"us-nvidia-chip-smuggling",
+"singapore-megaspeed-chip-charges"
 ],
-"last_seen": "2026-12-09"
+"last_seen": "2026-12-28"
 },
 "South Korea Parliament": {
 "first_seen": "2026-12-10",
@@ -1333,19 +1302,19 @@
 },
 "Sheikh Hasina": {
 "first_seen": "2026-12-26",
-"count": 3,
+"count": 4,
 "stories": [
 "sheikh-hasina-bangladesh-return"
 ],
-"last_seen": "2026-12-27"
+"last_seen": "2026-12-28"
 },
 "Bangladesh Interim Govt": {
 "first_seen": "2026-12-26",
-"count": 3,
+"count": 4,
 "stories": [
 "sheikh-hasina-bangladesh-return"
 ],
-"last_seen": "2026-12-27"
+"last_seen": "2026-12-28"
 },
 "Hezbollah": {
 "first_seen": "2026-12-27",
@@ -1357,11 +1326,12 @@
 },
 "Cuba": {
 "first_seen": "2026-12-27",
-"count": 2,
+"count": 3,
 "stories": [
-"us-cuba-military-staging"
+"us-cuba-military-staging",
+"us-cuba-military-strike"
 ],
-"last_seen": "2026-12-27"
+"last_seen": "2026-12-28"
 },
 "Yes Bank": {
 "first_seen": "2026-12-27",
@@ -1381,6 +1351,42 @@
 }
 },
 "connections": [
+{
+"text": "US military action -> Caribbean escalation -> regional oil and security risk",
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28",
+"count": 1
+},
+{
+"text": "Semiconductor export restrictions -> Asian tech stock volatility -> global supply chain shifts",
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28",
+"count": 1
+},
+{
+"text": "Hasina return attempt -> border security friction -> India-Bangladesh diplomatic tension",
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28",
+"count": 1
+},
+{
+"text": "Chip smuggling charges -> international trade compliance enforcement -> tech hardware security",
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28",
+"count": 1
+},
+{
+"text": "Softening industrial output -> domestic demand cooling -> fiscal policy adjustments",
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28",
+"count": 1
+},
+{
+"text": "State labor policy -> gig worker financial security -> platform economy regulation",
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28",
+"count": 1
+},
 {
 "text": "Ceasefire expiration -> missile strikes -> Ukrainian power grid damage",
 "first_seen": "2026-12-26",
@@ -1704,42 +1710,6 @@
 "first_seen": "2026-12-14",
 "last_seen": "2026-12-14",
 "count": 1
-},
-{
-"text": "Eisenkot takes office -> institutional accountability -> military leadership restructuring",
-"first_seen": "2026-12-14",
-"last_seen": "2026-12-14",
-"count": 1
-},
-{
-"text": "Russian hybrid warfare -> attacks on UK energy grid -> tightened European sanctions",
-"first_seen": "2026-12-14",
-"last_seen": "2026-12-14",
-"count": 1
-},
-{
-"text": "Sub-zero winter weather -> reduced survival window -> urgent rescue mobilization",
-"first_seen": "2026-12-14",
-"last_seen": "2026-12-14",
-"count": 1
-},
-{
-"text": "Stopgap bill signed -> federal agencies open -> immigration processing continues",
-"first_seen": "2026-12-13",
-"last_seen": "2026-12-13",
-"count": 2
-},
-{
-"text": "Duty-free sugar -> increased domestic supply -> stabilized sweetener retail prices",
-"first_seen": "2026-12-13",
-"last_seen": "2026-12-13",
-"count": 2
-},
-{
-"text": "New case -> hospital surveillance expanded -> community containment protocols",
-"first_seen": "2026-12-13",
-"last_seen": "2026-12-13",
-"count": 2
 }
 ]
 }

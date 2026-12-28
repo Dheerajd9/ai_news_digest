@@ -1,43 +1,43 @@
 {
  "\"\"AI regulation\" OR \"AI jobs\" ": {
   "duplicate": 0,
-  "old": 2792,
+  "old": 2815,
   "seen": 0,
   "used": 0
  },
  "\"\"Bank of Canada\" OR \"Statisti": {
   "duplicate": 0,
-  "old": 2378,
+  "old": 2399,
   "seen": 0,
   "used": 0
  },
  "\"\"Bureau of Labor Statistics\" ": {
   "duplicate": 0,
-  "old": 2994,
+  "old": 3013,
   "seen": 0,
   "used": 0
  },
  "\"\"Express Entry\" OR IRCC when:": {
   "duplicate": 0,
-  "old": 784,
+  "old": 790,
   "seen": 0,
   "used": 0
  },
  "\"\"Express Entry\" OR PGWP OR \"s": {
   "duplicate": 0,
-  "old": 1086,
+  "old": 1095,
   "seen": 0,
   "used": 0
  },
  "\"\"F-1 visa\" OR OPT OR \"STEM OP": {
   "duplicate": 0,
-  "old": 2280,
+  "old": 2307,
   "seen": 0,
   "used": 0
  },
  "\"\"SME IPO\" when:2d\"": {
   "duplicate": 0,
-  "old": 439,
+  "old": 441,
   "seen": 0,
   "used": 0
  },
@@ -49,7 +49,7 @@
  },
  "\"\"credit card\" OR 401k OR IRA ": {
   "duplicate": 0,
-  "old": 470,
+  "old": 473,
   "seen": 0,
   "used": 0
  },
@@ -61,19 +61,19 @@
  },
  "\"\"fact check\" viral OR mislead": {
   "duplicate": 0,
-  "old": 1573,
+  "old": 1598,
   "seen": 0,
   "used": 0
  },
  "\"\"files for IPO\" OR \"IPO filin": {
   "duplicate": 0,
-  "old": 1673,
+  "old": 1695,
   "seen": 0,
   "used": 0
  },
  "\"\"grocery prices\" OR \"food pri": {
   "duplicate": 0,
-  "old": 2055,
+  "old": 2092,
   "seen": 0,
   "used": 0
  },
@@ -85,25 +85,25 @@
  },
  "\"\"humanoid robot\" OR \"AI agent": {
   "duplicate": 0,
-  "old": 818,
+  "old": 834,
   "seen": 0,
   "used": 0
  },
  "\"\"income tax\" OR \"GST council\"": {
   "duplicate": 0,
-  "old": 2883,
+  "old": 2889,
   "seen": 0,
   "used": 0
  },
  "\"\"mortgage rates\" OR \"home loa": {
   "duplicate": 0,
-  "old": 2727,
+  "old": 2734,
   "seen": 0,
   "used": 0
  },
  "\"\"mortgage rates\" OR \"home pri": {
   "duplicate": 0,
-  "old": 2465,
+  "old": 2490,
   "seen": 0,
   "used": 0
  },
@@ -115,7 +115,7 @@
  },
  "\"\"prices IPO\" OR \"IPO priced\" ": {
   "duplicate": 0,
-  "old": 719,
+  "old": 720,
   "seen": 0,
   "used": 0
  },
@@ -127,13 +127,13 @@
  },
  "\"\"remote work\" OR \"return to o": {
   "duplicate": 0,
-  "old": 1753,
+  "old": 1785,
   "seen": 0,
   "used": 0
  },
  "\"\"scam alert\" OR FTC OR \"data ": {
   "duplicate": 0,
-  "old": 1580,
+  "old": 1593,
   "seen": 0,
   "used": 0
  },
@@ -151,7 +151,7 @@
  },
  "\"Canada housing OR rent OR \"fe": {
   "duplicate": 0,
-  "old": 2346,
+  "old": 2367,
   "seen": 0,
   "used": 0
  },
@@ -169,7 +169,7 @@
  },
  "\"H-1B OR USCIS OR \"green card\"": {
   "duplicate": 0,
-  "old": 2155,
+  "old": 2175,
   "seen": 0,
   "used": 0
  },
@@ -193,43 +193,43 @@
  },
  "\"IPO \"price band\" OR \"lot size": {
   "duplicate": 0,
-  "old": 1328,
+  "old": 1332,
   "seen": 0,
   "used": 0
  },
  "\"IPO \"subscription status\" OR ": {
   "duplicate": 0,
-  "old": 1322,
+  "old": 1323,
   "seen": 0,
   "used": 0
  },
  "\"IPO GMP OR \"grey market premi": {
   "duplicate": 0,
-  "old": 1095,
+  "old": 1103,
   "seen": 0,
   "used": 0
  },
  "\"IPO OR layoffs OR \"quarterly ": {
   "duplicate": 0,
-  "old": 2584,
+  "old": 2599,
   "seen": 0,
   "used": 0
  },
  "\"IPO debut Nasdaq OR NYSE OR \"": {
   "duplicate": 0,
-  "old": 848,
+  "old": 858,
   "seen": 0,
   "used": 0
  },
  "\"IPO listing OR \"listing gains": {
   "duplicate": 0,
-  "old": 1811,
+  "old": 1815,
   "seen": 0,
   "used": 0
  },
  "\"IRCC OR \"Express Entry\" OR \"s": {
   "duplicate": 0,
-  "old": 2088,
+  "old": 2102,
   "seen": 0,
   "used": 0
  },
@@ -241,13 +241,13 @@
  },
  "\"ISRO OR monsoon when:2d\"": {
   "duplicate": 0,
-  "old": 3400,
+  "old": 3436,
   "seen": 0,
   "used": 0
  },
  "\"India US trade OR tariff OR \"": {
   "duplicate": 0,
-  "old": 2665,
+  "old": 2698,
   "seen": 0,
   "used": 0
  },
@@ -265,7 +265,7 @@
  },
  "\"NASA OR ISRO OR \"Moon mission": {
   "duplicate": 0,
-  "old": 1245,
+  "old": 1261,
   "seen": 0,
   "used": 0
  },
@@ -307,7 +307,7 @@
  },
  "\"SEBI IPO approval OR DRHP OR ": {
   "duplicate": 0,
-  "old": 1313,
+  "old": 1338,
   "seen": 0,
   "used": 0
  },
@@ -349,7 +349,7 @@
  },
  "\"fusion OR \"nuclear power\" OR ": {
   "duplicate": 0,
-  "old": 2414,
+  "old": 2444,
   "seen": 0,
   "used": 0
  },
@@ -361,13 +361,13 @@
  },
  "\"layoffs OR \"job cuts\" OR \"hir": {
   "duplicate": 0,
-  "old": 2457,
+  "old": 2478,
   "seen": 0,
   "used": 0
  },
  "\"layoffs OR hiring \"data engin": {
   "duplicate": 0,
-  "old": 1183,
+  "old": 1213,
   "seen": 0,
   "used": 0
  },
@@ -385,7 +385,7 @@
  },
  "\"scam OR fraud UPI OR WhatsApp": {
   "duplicate": 0,
-  "old": 1575,
+  "old": 1591,
   "seen": 0,
   "used": 0
  },
@@ -396,9 +396,9 @@
   "used": 0
  },
  "\"site:apnews.com when:1d\"": {
-  "duplicate": 5,
+  "duplicate": 6,
   "old": 14,
-  "seen": 4,
+  "seen": 5,
   "used": 0
  },
  "\"site:apnews.com world when:1d": {
@@ -409,7 +409,7 @@
  },
  "\"site:deccanchronicle.com Hyde": {
   "duplicate": 0,
-  "old": 38,
+  "old": 39,
   "seen": 0,
   "used": 0
  },
@@ -433,7 +433,7 @@
  },
  "\"site:kyivindependent.com when": {
   "duplicate": 3,
-  "old": 1816,
+  "old": 1827,
   "seen": 3,
   "used": 0
  },
@@ -445,7 +445,7 @@
  },
  "\"site:newindianexpress.com Tel": {
   "duplicate": 0,
-  "old": 1008,
+  "old": 1033,
   "seen": 0,
   "used": 0
  },
@@ -457,7 +457,7 @@
  },
  "\"site:politico.com when:1d\"": {
   "duplicate": 8,
-  "old": 234,
+  "old": 236,
   "seen": 8,
   "used": 0
  },
@@ -535,7 +535,7 @@
  },
  "\"tech layoffs OR \"tech jobs\" O": {
   "duplicate": 0,
-  "old": 1910,
+  "old": 1930,
   "seen": 0,
   "used": 0
  },
@@ -684,9 +684,9 @@
   "used": 0
  },
  "24/7 Wall St.": {
-  "duplicate": 180,
+  "duplicate": 181,
   "old": 0,
-  "seen": 138,
+  "seen": 139,
   "used": 20
  },
  "247Sports": {
@@ -751,7 +751,7 @@
  },
  "404 Media": {
   "duplicate": 5,
-  "old": 851,
+  "old": 866,
   "seen": 5,
   "used": 0
  },
@@ -804,9 +804,9 @@
   "used": 0
  },
  "6abc Philadelphia": {
-  "duplicate": 3,
+  "duplicate": 5,
   "old": 0,
-  "seen": 6,
+  "seen": 7,
   "used": 1
  },
  "700WLW": {
@@ -962,7 +962,7 @@
  "A News": {
   "duplicate": 14,
   "old": 0,
-  "seen": 19,
+  "seen": 20,
   "used": 6
  },
  "A Sea Of Blue": {
@@ -1016,7 +1016,7 @@
  "AASTOCKS.com": {
   "duplicate": 2,
   "old": 0,
-  "seen": 2,
+  "seen": 3,
   "used": 0
  },
  "AAstocks": {
@@ -1038,9 +1038,9 @@
   "used": 0
  },
  "ABC News": {
-  "duplicate": 239,
-  "old": 905,
-  "seen": 95,
+  "duplicate": 241,
+  "old": 924,
+  "seen": 96,
   "used": 21
  },
  "ABC News & Headlines": {
@@ -1112,11 +1112,11 @@
  "ABC7 Los Angeles": {
   "duplicate": 7,
   "old": 0,
-  "seen": 8,
+  "seen": 9,
   "used": 1
  },
  "ABC7 New York": {
-  "duplicate": 3,
+  "duplicate": 4,
   "old": 0,
   "seen": 2,
   "used": 1
@@ -1196,7 +1196,7 @@
  "AFP.com": {
   "duplicate": 27,
   "old": 0,
-  "seen": 41,
+  "seen": 42,
   "used": 12
  },
  "AFR": {
@@ -1219,7 +1219,7 @@
  },
  "AI": {
   "duplicate": 7,
-  "old": 1317,
+  "old": 1337,
   "seen": 4,
   "used": 0
  },
@@ -1242,7 +1242,7 @@
   "used": 0
  },
  "AI Weekly": {
-  "duplicate": 2,
+  "duplicate": 3,
   "old": 0,
   "seen": 4,
   "used": 3
@@ -1302,9 +1302,9 @@
   "used": 0
  },
  "ANI News": {
-  "duplicate": 145,
+  "duplicate": 146,
   "old": 0,
-  "seen": 159,
+  "seen": 161,
   "used": 32
  },
  "ANS": {
@@ -1320,22 +1320,22 @@
   "used": 0
  },
  "AOL.co.uk": {
-  "duplicate": 14,
+  "duplicate": 15,
   "old": 0,
   "seen": 8,
   "used": 2
  },
  "AOL.com": {
-  "duplicate": 157,
+  "duplicate": 161,
   "old": 0,
-  "seen": 144,
+  "seen": 146,
   "used": 18
  },
  "AP News": {
-  "duplicate": 1433,
+  "duplicate": 1452,
   "old": 0,
-  "seen": 651,
-  "used": 149
+  "seen": 661,
+  "used": 150
  },
  "AP7AM": {
   "duplicate": 8,
@@ -1394,7 +1394,7 @@
  "ASHARQ AL-AWSAT English": {
   "duplicate": 19,
   "old": 0,
-  "seen": 21,
+  "seen": 23,
   "used": 4
  },
  "AZ Big Media": {
@@ -1544,7 +1544,7 @@
  "Adda247": {
   "duplicate": 3,
   "old": 0,
-  "seen": 12,
+  "seen": 13,
   "used": 4
  },
  "Addis Standard": {
@@ -1656,7 +1656,7 @@
   "used": 0
  },
  "Africanews": {
-  "duplicate": 8,
+  "duplicate": 9,
   "old": 0,
   "seen": 5,
   "used": 1
@@ -1668,9 +1668,9 @@
   "used": 0
  },
  "Africanews RSS": {
-  "duplicate": 23,
-  "old": 1867,
-  "seen": 74,
+  "duplicate": 24,
+  "old": 1903,
+  "seen": 76,
   "used": 34
  },
  "Aftermath": {
@@ -1722,9 +1722,9 @@
   "used": 1
  },
  "Ahmedabad Mirror": {
-  "duplicate": 2,
+  "duplicate": 3,
   "old": 0,
-  "seen": 4,
+  "seen": 5,
   "used": 1
  },
  "Ahram Online": {
@@ -1782,15 +1782,15 @@
   "used": 0
  },
  "Al Arabiya English": {
-  "duplicate": 13,
+  "duplicate": 14,
   "old": 0,
-  "seen": 9,
+  "seen": 10,
   "used": 3
  },
  "Al Jazeera": {
-  "duplicate": 383,
+  "duplicate": 389,
   "old": 0,
-  "seen": 461,
+  "seen": 467,
   "used": 158
  },
  "Al-Bawaba": {
@@ -1891,7 +1891,7 @@
  },
  "Alt News": {
   "duplicate": 10,
-  "old": 672,
+  "old": 682,
   "seen": 23,
   "used": 3
  },
@@ -2016,15 +2016,15 @@
   "used": 0
  },
  "Anadolu Ajansı": {
-  "duplicate": 109,
+  "duplicate": 115,
   "old": 0,
-  "seen": 91,
+  "seen": 94,
   "used": 21
  },
  "Analytics India Magazine": {
-  "duplicate": 19,
+  "duplicate": 21,
   "old": 0,
-  "seen": 18,
+  "seen": 21,
   "used": 11
  },
  "Analytics Insight": {
@@ -2064,9 +2064,9 @@
   "used": 0
  },
  "Android Authority": {
-  "duplicate": 6,
+  "duplicate": 7,
   "old": 0,
-  "seen": 8,
+  "seen": 9,
   "used": 0
  },
  "Android Police": {
@@ -2172,9 +2172,9 @@
   "used": 0
  },
  "Arab News": {
-  "duplicate": 35,
+  "duplicate": 38,
   "old": 0,
-  "seen": 26,
+  "seen": 27,
   "used": 13
  },
  "Arab News PK": {
@@ -2192,7 +2192,7 @@
  "Arageek": {
   "duplicate": 2,
   "old": 0,
-  "seen": 2,
+  "seen": 3,
   "used": 1
  },
  "ArchDaily": {
@@ -2286,15 +2286,15 @@
   "used": 0
  },
  "Around Prague": {
-  "duplicate": 4,
+  "duplicate": 5,
   "old": 0,
-  "seen": 46,
+  "seen": 47,
   "used": 8
  },
  "Ars Technica": {
   "duplicate": 86,
-  "old": 874,
-  "seen": 123,
+  "old": 892,
+  "seen": 124,
   "used": 20
  },
  "Artemis.bm": {
@@ -2328,7 +2328,7 @@
   "used": 0
  },
  "Asia Insurance Post": {
-  "duplicate": 4,
+  "duplicate": 5,
   "old": 0,
   "seen": 9,
   "used": 1
@@ -2454,9 +2454,9 @@
   "used": 0
  },
  "Audacy": {
-  "duplicate": 61,
+  "duplicate": 63,
   "old": 0,
-  "seen": 6,
+  "seen": 7,
   "used": 0
  },
  "Aurora Sentinel": {
@@ -2568,9 +2568,9 @@
   "used": 1
  },
  "Axios": {
-  "duplicate": 100,
+  "duplicate": 101,
   "old": 0,
-  "seen": 207,
+  "seen": 209,
   "used": 53
  },
  "AzerNews": {
@@ -2598,15 +2598,15 @@
   "used": 2
  },
  "BBC": {
-  "duplicate": 498,
-  "old": 14514,
-  "seen": 533,
-  "used": 134
+  "duplicate": 506,
+  "old": 14735,
+  "seen": 542,
+  "used": 137
  },
  "BBC Sky at Night Magazine": {
-  "duplicate": 5,
+  "duplicate": 6,
   "old": 0,
-  "seen": 5,
+  "seen": 6,
   "used": 1
  },
  "BBC Wildlife Magazine": {
@@ -2682,10 +2682,10 @@
   "used": 0
  },
  "BW Businessworld": {
-  "duplicate": 58,
+  "duplicate": 59,
   "old": 0,
-  "seen": 54,
-  "used": 14
+  "seen": 55,
+  "used": 15
  },
  "BW Disrupt": {
   "duplicate": 9,
@@ -2810,7 +2810,7 @@
  "Bangladesh Sangbad Sangstha (B": {
   "duplicate": 2,
   "old": 0,
-  "seen": 4,
+  "seen": 5,
   "used": 0
  },
  "Banglanews24": {
@@ -2820,7 +2820,7 @@
   "used": 0
  },
  "Bangor Daily News": {
-  "duplicate": 1,
+  "duplicate": 2,
   "old": 0,
   "seen": 0,
   "used": 0
@@ -2856,9 +2856,9 @@
   "used": 1
  },
  "Bar and Bench": {
-  "duplicate": 26,
+  "duplicate": 27,
   "old": 0,
-  "seen": 100,
+  "seen": 102,
   "used": 10
  },
  "Barca Blaugranes": {
@@ -2976,13 +2976,13 @@
   "used": 0
  },
  "Belleville News-Democrat": {
-  "duplicate": 4,
+  "duplicate": 5,
   "old": 0,
   "seen": 3,
   "used": 0
  },
  "Bellingham Herald": {
-  "duplicate": 9,
+  "duplicate": 11,
   "old": 0,
   "seen": 2,
   "used": 1
@@ -3000,9 +3000,9 @@
   "used": 0
  },
  "Benzinga": {
-  "duplicate": 66,
+  "duplicate": 69,
   "old": 0,
-  "seen": 197,
+  "seen": 198,
   "used": 30
  },
  "Bergen Record": {
@@ -3104,7 +3104,7 @@
  "Big News Network.com": {
   "duplicate": 5,
   "old": 0,
-  "seen": 11,
+  "seen": 12,
   "used": 2
  },
  "Big Rapids Pioneer": {
@@ -3114,9 +3114,9 @@
   "used": 0
  },
  "BigGo Finance": {
-  "duplicate": 104,
+  "duplicate": 105,
   "old": 0,
-  "seen": 229,
+  "seen": 231,
   "used": 47
  },
  "BigMint": {
@@ -3258,9 +3258,9 @@
   "used": 0
  },
  "BleepingComputer": {
-  "duplicate": 78,
-  "old": 425,
-  "seen": 82,
+  "duplicate": 79,
+  "old": 437,
+  "seen": 83,
   "used": 26
  },
  "Blizzard News": {
@@ -3314,19 +3314,19 @@
  "Bloomberg Government News": {
   "duplicate": 3,
   "old": 0,
-  "seen": 2,
+  "seen": 3,
   "used": 0
  },
  "Bloomberg Law News": {
-  "duplicate": 37,
+  "duplicate": 38,
   "old": 0,
   "seen": 26,
   "used": 5
  },
  "Bloomberg Markets": {
-  "duplicate": 88,
-  "old": 35,
-  "seen": 62,
+  "duplicate": 90,
+  "old": 37,
+  "seen": 63,
   "used": 19
  },
  "Bloomberg Tax": {
@@ -3336,9 +3336,9 @@
   "used": 1
  },
  "Bloomberg.com": {
-  "duplicate": 330,
+  "duplicate": 333,
   "old": 0,
-  "seen": 311,
+  "seen": 314,
   "used": 74
  },
  "Blue Jays Nation": {
@@ -3480,15 +3480,15 @@
   "used": 0
  },
  "Bozeman Daily Chronicle": {
-  "duplicate": 109,
+  "duplicate": 110,
   "old": 0,
   "seen": 17,
   "used": 2
  },
  "Bradenton Herald": {
-  "duplicate": 12,
+  "duplicate": 13,
   "old": 0,
-  "seen": 5,
+  "seen": 6,
   "used": 1
  },
  "Brainerd Dispatch": {
@@ -3540,9 +3540,9 @@
   "used": 0
  },
  "Breaking News, Latest News and": {
-  "duplicate": 149,
+  "duplicate": 150,
   "old": 0,
-  "seen": 178,
+  "seen": 179,
   "used": 39
  },
  "Breaking Travel News": {
@@ -3739,7 +3739,7 @@
  },
  "Business": {
   "duplicate": 0,
-  "old": 3365,
+  "old": 3381,
   "seen": 0,
   "used": 0
  },
@@ -3787,9 +3787,9 @@
  },
  "Business News": {
   "duplicate": 72,
-  "old": 1299,
-  "seen": 20,
-  "used": 11
+  "old": 1318,
+  "seen": 21,
+  "used": 12
  },
  "Business News Nigeria": {
   "duplicate": 0,
@@ -3834,22 +3834,22 @@
   "used": 0
  },
  "Business Standard": {
-  "duplicate": 344,
+  "duplicate": 349,
   "old": 0,
-  "seen": 416,
+  "seen": 421,
   "used": 160
  },
  "Business Today": {
-  "duplicate": 67,
+  "duplicate": 68,
   "old": 0,
-  "seen": 102,
+  "seen": 103,
   "used": 29
  },
  "Business Upturn": {
-  "duplicate": 8,
+  "duplicate": 9,
   "old": 0,
-  "seen": 12,
-  "used": 2
+  "seen": 14,
+  "used": 3
  },
  "Business Wire": {
   "duplicate": 28,
@@ -3870,9 +3870,9 @@
   "used": 0
  },
  "BusinessLine": {
-  "duplicate": 250,
+  "duplicate": 255,
   "old": 0,
-  "seen": 181,
+  "seen": 183,
   "used": 55
  },
  "BusinessToday Malaysia": {
@@ -3984,15 +3984,15 @@
   "used": 1
  },
  "CAclubindia": {
-  "duplicate": 15,
+  "duplicate": 16,
   "old": 0,
-  "seen": 16,
+  "seen": 17,
   "used": 1
  },
  "CBC": {
   "duplicate": 93,
   "old": 0,
-  "seen": 145,
+  "seen": 146,
   "used": 38
  },
  "CBIA": {
@@ -4008,9 +4008,9 @@
   "used": 0
  },
  "CBS News": {
-  "duplicate": 148,
+  "duplicate": 149,
   "old": 0,
-  "seen": 271,
+  "seen": 276,
   "used": 64
  },
  "CBS Sports": {
@@ -4062,7 +4062,7 @@
   "used": 0
  },
  "CEO Economy": {
-  "duplicate": 1,
+  "duplicate": 2,
   "old": 0,
   "seen": 5,
   "used": 3
@@ -4098,9 +4098,9 @@
   "used": 1
  },
  "CGTN": {
-  "duplicate": 10,
+  "duplicate": 11,
   "old": 0,
-  "seen": 9,
+  "seen": 10,
   "used": 4
  },
  "CHAT News Today": {
@@ -4200,10 +4200,10 @@
   "used": 0
  },
  "CNBC": {
-  "duplicate": 459,
-  "old": 3433,
-  "seen": 775,
-  "used": 197
+  "duplicate": 462,
+  "old": 3500,
+  "seen": 779,
+  "used": 199
  },
  "CNBC Africa": {
   "duplicate": 11,
@@ -4212,9 +4212,9 @@
   "used": 6
  },
  "CNBC TV18": {
-  "duplicate": 187,
+  "duplicate": 189,
   "old": 0,
-  "seen": 121,
+  "seen": 122,
   "used": 21
  },
  "CNET": {
@@ -4230,9 +4230,9 @@
   "used": 0
  },
  "CNN": {
-  "duplicate": 88,
+  "duplicate": 89,
   "old": 0,
-  "seen": 174,
+  "seen": 176,
   "used": 35
  },
  "CNYhomepage.com": {
@@ -4320,9 +4320,9 @@
   "used": 0
  },
  "CTV News": {
-  "duplicate": 61,
+  "duplicate": 62,
   "old": 0,
-  "seen": 60,
+  "seen": 61,
   "used": 19
  },
  "CTech": {
@@ -4398,7 +4398,7 @@
   "used": 0
  },
  "Caledonian Record": {
-  "duplicate": 10,
+  "duplicate": 11,
   "old": 0,
   "seen": 3,
   "used": 0
@@ -4458,8 +4458,8 @@
   "used": 0
  },
  "Canada News": {
-  "duplicate": 39,
-  "old": 379,
+  "duplicate": 40,
+  "old": 393,
   "seen": 67,
   "used": 17
  },
@@ -4595,6 +4595,12 @@
   "seen": 1,
   "used": 1
  },
+ "CarAndBike": {
+  "duplicate": 0,
+  "old": 0,
+  "seen": 1,
+  "used": 0
+ },
  "CarDekho": {
   "duplicate": 1,
   "old": 0,
@@ -4621,7 +4627,7 @@
  },
  "Carbon Brief": {
   "duplicate": 3,
-  "old": 776,
+  "old": 788,
   "seen": 4,
   "used": 0
  },
@@ -4688,7 +4694,7 @@
  "Castanet": {
   "duplicate": 27,
   "old": 0,
-  "seen": 25,
+  "seen": 26,
   "used": 7
  },
  "Castanet Kamloops": {
@@ -4848,27 +4854,27 @@
   "used": 0
  },
  "Charlotte Observer": {
-  "duplicate": 13,
+  "duplicate": 14,
   "old": 0,
   "seen": 5,
   "used": 1
  },
  "ChartMill": {
-  "duplicate": 1,
+  "duplicate": 2,
   "old": 0,
-  "seen": 6,
+  "seen": 7,
   "used": 0
  },
  "Chattanooga Pulse": {
-  "duplicate": 2,
+  "duplicate": 3,
   "old": 0,
-  "seen": 1,
+  "seen": 2,
   "used": 0
  },
  "Chattanooga Times Free Press": {
-  "duplicate": 8,
+  "duplicate": 9,
   "old": 0,
-  "seen": 27,
+  "seen": 28,
   "used": 1
  },
  "Chattanoogan.com Breaking News": {
@@ -4980,7 +4986,7 @@
   "used": 0
  },
  "China Daily Global Edition": {
-  "duplicate": 5,
+  "duplicate": 6,
   "old": 0,
   "seen": 2,
   "used": 0
@@ -5328,9 +5334,9 @@
   "used": 0
  },
  "Cobb Courier": {
-  "duplicate": 7,
+  "duplicate": 8,
   "old": 0,
-  "seen": 7,
+  "seen": 8,
   "used": 1
  },
  "Cobrapost": {
@@ -5366,7 +5372,7 @@
  "CoinCodex": {
   "duplicate": 1,
   "old": 0,
-  "seen": 18,
+  "seen": 19,
   "used": 0
  },
  "CoinDCX": {
@@ -5406,7 +5412,7 @@
   "used": 3
  },
  "Coinpedia": {
-  "duplicate": 6,
+  "duplicate": 7,
   "old": 0,
   "seen": 5,
   "used": 0
@@ -5778,9 +5784,9 @@
   "used": 0
  },
  "Counterview": {
-  "duplicate": 0,
+  "duplicate": 1,
   "old": 0,
-  "seen": 1,
+  "seen": 2,
   "used": 0
  },
  "County 17": {
@@ -5880,15 +5886,15 @@
   "used": 3
  },
  "Cricbuzz": {
-  "duplicate": 38,
+  "duplicate": 39,
   "old": 0,
-  "seen": 93,
+  "seen": 94,
   "used": 13
  },
  "Cricinfo": {
-  "duplicate": 82,
+  "duplicate": 83,
   "old": 0,
-  "seen": 107,
+  "seen": 108,
   "used": 16
  },
  "Cricket Times": {
@@ -5911,8 +5917,8 @@
  },
  "Cricket news from Cricinfo.com": {
   "duplicate": 76,
-  "old": 5490,
-  "seen": 51,
+  "old": 5576,
+  "seen": 52,
   "used": 11
  },
  "Cricket97": {
@@ -5990,11 +5996,11 @@
  "Crypto Briefing": {
   "duplicate": 41,
   "old": 0,
-  "seen": 47,
-  "used": 14
+  "seen": 49,
+  "used": 16
  },
  "Crypto News": {
-  "duplicate": 6,
+  "duplicate": 7,
   "old": 0,
   "seen": 7,
   "used": 1
@@ -6008,7 +6014,7 @@
  "CryptoRank": {
   "duplicate": 5,
   "old": 0,
-  "seen": 25,
+  "seen": 26,
   "used": 5
  },
  "CryptoSlate": {
@@ -6026,8 +6032,8 @@
  "Cryptonews.net": {
   "duplicate": 2,
   "old": 0,
-  "seen": 14,
-  "used": 2
+  "seen": 15,
+  "used": 3
  },
  "Cult of Mac": {
   "duplicate": 0,
@@ -6134,13 +6140,13 @@
  "DD India": {
   "duplicate": 16,
   "old": 0,
-  "seen": 23,
+  "seen": 24,
   "used": 6
  },
  "DD News": {
   "duplicate": 36,
   "old": 0,
-  "seen": 104,
+  "seen": 106,
   "used": 27
  },
  "DEA (.gov)": {
@@ -6180,7 +6186,7 @@
   "used": 3
  },
  "DNE Africa": {
-  "duplicate": 4,
+  "duplicate": 5,
   "old": 0,
   "seen": 6,
   "used": 0
@@ -6194,7 +6200,7 @@
  "DT Next": {
   "duplicate": 13,
   "old": 0,
-  "seen": 22,
+  "seen": 23,
   "used": 1
  },
  "DVIDS": {
@@ -6204,21 +6210,21 @@
   "used": 0
  },
  "DW": {
-  "duplicate": 252,
-  "old": 3284,
-  "seen": 175,
+  "duplicate": 257,
+  "old": 3304,
+  "seen": 178,
   "used": 61
  },
  "DW.com": {
-  "duplicate": 98,
+  "duplicate": 99,
   "old": 0,
-  "seen": 188,
-  "used": 46
+  "seen": 189,
+  "used": 47
  },
  "Daijiworld": {
   "duplicate": 7,
   "old": 0,
-  "seen": 5,
+  "seen": 6,
   "used": 1
  },
  "Daily American": {
@@ -6234,7 +6240,7 @@
   "used": 1
  },
  "Daily Bonik Barta": {
-  "duplicate": 0,
+  "duplicate": 1,
   "old": 0,
   "seen": 1,
   "used": 0
@@ -6272,7 +6278,7 @@
  "Daily Excelsior": {
   "duplicate": 26,
   "old": 0,
-  "seen": 28,
+  "seen": 29,
   "used": 10
  },
  "Daily Express": {
@@ -6456,15 +6462,15 @@
   "used": 0
  },
  "Dailyhunt": {
-  "duplicate": 47,
+  "duplicate": 48,
   "old": 0,
-  "seen": 76,
+  "seen": 77,
   "used": 20
  },
  "Dainik Jagran MP CG": {
   "duplicate": 2,
   "old": 0,
-  "seen": 20,
+  "seen": 21,
   "used": 5
  },
  "Dairynews.today": {
@@ -6570,7 +6576,7 @@
   "used": 1
  },
  "Dawn": {
-  "duplicate": 94,
+  "duplicate": 96,
   "old": 10,
   "seen": 91,
   "used": 48
@@ -6588,7 +6594,7 @@
   "used": 1
  },
  "Daytona Beach News-Journal": {
-  "duplicate": 4,
+  "duplicate": 5,
   "old": 0,
   "seen": 4,
   "used": 0
@@ -6606,9 +6612,9 @@
   "used": 0
  },
  "Dealroom": {
-  "duplicate": 32,
+  "duplicate": 34,
   "old": 0,
-  "seen": 66,
+  "seen": 68,
   "used": 16
  },
  "Decatur Daily": {
@@ -6624,15 +6630,15 @@
   "used": 0
  },
  "Deccan Chronicle": {
-  "duplicate": 250,
+  "duplicate": 255,
   "old": 0,
-  "seen": 174,
-  "used": 48
+  "seen": 177,
+  "used": 49
  },
  "Deccan Herald": {
   "duplicate": 66,
   "old": 0,
-  "seen": 212,
+  "seen": 213,
   "used": 31
  },
  "Decode Civils": {
@@ -6882,7 +6888,7 @@
   "used": 0
  },
  "Digital Boom": {
-  "duplicate": 1,
+  "duplicate": 2,
   "old": 0,
   "seen": 1,
   "used": 0
@@ -7081,7 +7087,7 @@
  },
  "ECB": {
   "duplicate": 1,
-  "old": 970,
+  "old": 985,
   "seen": 2,
   "used": 0
  },
@@ -7148,7 +7154,7 @@
  "EMJ": {
   "duplicate": 6,
   "old": 0,
-  "seen": 52,
+  "seen": 53,
   "used": 2
  },
  "ENA English": {
@@ -7218,15 +7224,15 @@
   "used": 1
  },
  "ET BrandEquity": {
-  "duplicate": 4,
+  "duplicate": 5,
   "old": 0,
-  "seen": 5,
+  "seen": 6,
   "used": 0
  },
  "ET CIO": {
-  "duplicate": 10,
+  "duplicate": 11,
   "old": 0,
-  "seen": 14,
+  "seen": 15,
   "used": 4
  },
  "ET CISO": {
@@ -7236,7 +7242,7 @@
   "used": 1
  },
  "ET Datacenters": {
-  "duplicate": 1,
+  "duplicate": 2,
   "old": 0,
   "seen": 1,
   "used": 1
@@ -7262,8 +7268,8 @@
  "ET Enterprise AI": {
   "duplicate": 8,
   "old": 0,
-  "seen": 11,
-  "used": 1
+  "seen": 12,
+  "used": 2
  },
  "ET Entrepreneur": {
   "duplicate": 2,
@@ -7272,9 +7278,9 @@
   "used": 0
  },
  "ET Government": {
-  "duplicate": 18,
+  "duplicate": 19,
   "old": 0,
-  "seen": 28,
+  "seen": 29,
   "used": 9
  },
  "ET HealthWorld": {
@@ -7302,9 +7308,9 @@
   "used": 7
  },
  "ET Now": {
-  "duplicate": 56,
+  "duplicate": 62,
   "old": 0,
-  "seen": 56,
+  "seen": 58,
   "used": 16
  },
  "ET Realty": {
@@ -7370,7 +7376,7 @@
  "ETLegalWorld": {
   "duplicate": 11,
   "old": 0,
-  "seen": 7,
+  "seen": 8,
   "used": 0
  },
  "ETLegalWorld.com": {
@@ -7380,9 +7386,9 @@
   "used": 4
  },
  "ETV Bharat": {
-  "duplicate": 53,
+  "duplicate": 54,
   "old": 0,
-  "seen": 113,
+  "seen": 115,
   "used": 36
  },
  "EU NEIGHBOURS east": {
@@ -7518,9 +7524,9 @@
   "used": 0
  },
  "Economic Times": {
-  "duplicate": 339,
-  "old": 4336,
-  "seen": 130,
+  "duplicate": 348,
+  "old": 4411,
+  "seen": 132,
   "used": 72
  },
  "Economic and Political Weekly": {
@@ -7542,8 +7548,8 @@
   "used": 0
  },
  "Economy": {
-  "duplicate": 65,
-  "old": 1492,
+  "duplicate": 66,
+  "old": 1520,
   "seen": 48,
   "used": 26
  },
@@ -7748,8 +7754,8 @@
  "Emergent": {
   "duplicate": 1,
   "old": 0,
-  "seen": 2,
-  "used": 1
+  "seen": 3,
+  "used": 2
  },
  "Empire Report": {
   "duplicate": 1,
@@ -7770,9 +7776,9 @@
   "used": 1
  },
  "Energetica India Magazine": {
-  "duplicate": 2,
+  "duplicate": 3,
   "old": 0,
-  "seen": 2,
+  "seen": 3,
   "used": 1
  },
  "Energy Connects": {
@@ -7800,15 +7806,15 @@
   "used": 1
  },
  "EnergyNow.com": {
-  "duplicate": 5,
+  "duplicate": 6,
   "old": 0,
-  "seen": 9,
+  "seen": 10,
   "used": 3
  },
  "Engadget": {
   "duplicate": 66,
   "old": 158,
-  "seen": 68,
+  "seen": 69,
   "used": 12
  },
  "Engineering News-Record": {
@@ -7907,6 +7913,12 @@
   "seen": 1,
   "used": 0
  },
+ "Esquire": {
+  "duplicate": 0,
+  "old": 0,
+  "seen": 1,
+  "used": 0
+ },
  "Essex Live": {
   "duplicate": 1,
   "old": 0,
@@ -7968,15 +7980,15 @@
   "used": 0
  },
  "Euronews RSS": {
-  "duplicate": 171,
-  "old": 1905,
-  "seen": 77,
+  "duplicate": 172,
+  "old": 1941,
+  "seen": 79,
   "used": 15
  },
  "Euronews.com": {
-  "duplicate": 87,
+  "duplicate": 88,
   "old": 0,
-  "seen": 104,
+  "seen": 105,
   "used": 28
  },
  "European AIDS Treatment Group": {
@@ -8089,8 +8101,8 @@
  },
  "FACTLY": {
   "duplicate": 6,
-  "old": 522,
-  "seen": 39,
+  "old": 529,
+  "seen": 40,
   "used": 14
  },
  "FASTBREAK.com.ph": {
@@ -8384,7 +8396,7 @@
  "FXEmpire": {
   "duplicate": 4,
   "old": 0,
-  "seen": 9,
+  "seen": 10,
   "used": 2
  },
  "FXLeaders": {
@@ -8400,20 +8412,20 @@
   "used": 4
  },
  "Facebook": {
-  "duplicate": 40,
+  "duplicate": 43,
   "old": 0,
-  "seen": 53,
+  "seen": 57,
   "used": 5
  },
  "Fact Crescendo Sri Lanka": {
   "duplicate": 5,
   "old": 0,
-  "seen": 6,
-  "used": 2
+  "seen": 7,
+  "used": 3
  },
  "FactCheck.org": {
   "duplicate": 14,
-  "old": 620,
+  "old": 630,
   "seen": 15,
   "used": 0
  },
@@ -8426,7 +8438,7 @@
  "FactCrescendo": {
   "duplicate": 34,
   "old": 0,
-  "seen": 43,
+  "seen": 44,
   "used": 5
  },
  "Fair Play Talks": {
@@ -8503,7 +8515,7 @@
  },
  "Federal Reserve (official)": {
   "duplicate": 0,
-  "old": 1691,
+  "old": 1711,
   "seen": 27,
   "used": 4
  },
@@ -8538,8 +8550,8 @@
   "used": 1
  },
  "Feed": {
-  "duplicate": 68,
-  "old": 456,
+  "duplicate": 69,
+  "old": 464,
   "seen": 0,
   "used": 0
  },
@@ -8552,8 +8564,8 @@
  "Fibre2Fashion": {
   "duplicate": 5,
   "old": 0,
-  "seen": 7,
-  "used": 1
+  "seen": 8,
+  "used": 2
  },
  "Field & Stream": {
   "duplicate": 0,
@@ -8605,7 +8617,7 @@
  },
  "Finance & economics": {
   "duplicate": 1,
-  "old": 20633,
+  "old": 20933,
   "seen": 7,
   "used": 0
  },
@@ -8618,7 +8630,7 @@
  "FinanceBuzz": {
   "duplicate": 23,
   "old": 0,
-  "seen": 26,
+  "seen": 27,
   "used": 2
  },
  "FinanceFeeds": {
@@ -8660,7 +8672,7 @@
  "Financial Post": {
   "duplicate": 17,
   "old": 0,
-  "seen": 20,
+  "seen": 21,
   "used": 5
  },
  "Financial Reporter": {
@@ -8670,9 +8682,9 @@
   "used": 1
  },
  "Financial Times": {
-  "duplicate": 144,
+  "duplicate": 145,
   "old": 0,
-  "seen": 210,
+  "seen": 211,
   "used": 50
  },
  "FinancialContent": {
@@ -8760,9 +8772,9 @@
   "used": 0
  },
  "Flickonclick": {
-  "duplicate": 1,
+  "duplicate": 2,
   "old": 0,
-  "seen": 1,
+  "seen": 2,
   "used": 0
  },
  "Flightradar24": {
@@ -8772,9 +8784,9 @@
   "used": 0
  },
  "FlipItMoney": {
-  "duplicate": 28,
+  "duplicate": 29,
   "old": 0,
-  "seen": 42,
+  "seen": 45,
   "used": 9
  },
  "Florida Department of Law Enfo": {
@@ -8804,7 +8816,7 @@
  "Florida Today": {
   "duplicate": 18,
   "old": 0,
-  "seen": 15,
+  "seen": 16,
   "used": 2
  },
  "Focus Malaysia": {
@@ -8850,10 +8862,10 @@
   "used": 0
  },
  "Forbes": {
-  "duplicate": 110,
+  "duplicate": 111,
   "old": 0,
-  "seen": 244,
-  "used": 28
+  "seen": 249,
+  "used": 29
  },
  "Forbes India": {
   "duplicate": 0,
@@ -8894,7 +8906,7 @@
  "Forex.com": {
   "duplicate": 1,
   "old": 0,
-  "seen": 2,
+  "seen": 3,
   "used": 0
  },
  "ForkLog": {
@@ -8946,9 +8958,9 @@
   "used": 27
  },
  "Fortune India": {
-  "duplicate": 74,
+  "duplicate": 77,
   "old": 0,
-  "seen": 71,
+  "seen": 74,
   "used": 23
  },
  "Forza Football": {
@@ -8972,7 +8984,7 @@
  "FourWeekMBA": {
   "duplicate": 38,
   "old": 0,
-  "seen": 336,
+  "seen": 337,
   "used": 30
  },
  "Fox 10 News": {
@@ -8996,13 +9008,13 @@
  "Fox Business": {
   "duplicate": 44,
   "old": 0,
-  "seen": 56,
-  "used": 20
+  "seen": 57,
+  "used": 21
  },
  "Fox News": {
   "duplicate": 60,
   "old": 0,
-  "seen": 178,
+  "seen": 179,
   "used": 21
  },
  "Fox Sports": {
@@ -9018,9 +9030,9 @@
   "used": 1
  },
  "France 24": {
-  "duplicate": 588,
+  "duplicate": 596,
   "old": 0,
-  "seen": 200,
+  "seen": 201,
   "used": 67
  },
  "Franklin Observer": {
@@ -9090,7 +9102,7 @@
   "used": 0
  },
  "Fresno Bee": {
-  "duplicate": 12,
+  "duplicate": 13,
   "old": 0,
   "seen": 5,
   "used": 1
@@ -9162,9 +9174,9 @@
   "used": 1
  },
  "Futurism": {
-  "duplicate": 9,
+  "duplicate": 10,
   "old": 0,
-  "seen": 9,
+  "seen": 10,
   "used": 0
  },
  "Futurity": {
@@ -9193,7 +9205,7 @@
  },
  "GDACS RSS information": {
   "duplicate": 74,
-  "old": 12982,
+  "old": 13080,
   "seen": 77,
   "used": 0
  },
@@ -9210,9 +9222,9 @@
   "used": 0
  },
  "GK Today": {
-  "duplicate": 5,
+  "duplicate": 7,
   "old": 0,
-  "seen": 13,
+  "seen": 14,
   "used": 2
  },
  "GLOBSEC": {
@@ -9254,7 +9266,7 @@
  "GSMArena.com": {
   "duplicate": 20,
   "old": 0,
-  "seen": 29,
+  "seen": 30,
   "used": 1
  },
  "GTP Headlines": {
@@ -9536,8 +9548,8 @@
  "Global News": {
   "duplicate": 33,
   "old": 0,
-  "seen": 42,
-  "used": 8
+  "seen": 43,
+  "used": 9
  },
  "Global South Opportunities": {
   "duplicate": 2,
@@ -9576,7 +9588,7 @@
   "used": 0
  },
  "GlobeNewswire": {
-  "duplicate": 12,
+  "duplicate": 13,
   "old": 0,
   "seen": 4,
   "used": 0
@@ -9594,6 +9606,12 @@
   "used": 0
  },
  "GoUpstate": {
+  "duplicate": 2,
+  "old": 0,
+  "seen": 0,
+  "used": 0
+ },
+ "Goa Chronicle": {
   "duplicate": 2,
   "old": 0,
   "seen": 0,
@@ -9679,14 +9697,14 @@
  },
  "Good News Network": {
   "duplicate": 5,
-  "old": 3314,
-  "seen": 282,
-  "used": 63
+  "old": 3358,
+  "seen": 287,
+  "used": 64
  },
  "Goodreturns": {
   "duplicate": 23,
   "old": 0,
-  "seen": 71,
+  "seen": 72,
   "used": 5
  },
  "Goody Feed": {
@@ -9698,19 +9716,19 @@
  "Google DeepMind": {
   "duplicate": 0,
   "old": 0,
-  "seen": 2,
+  "seen": 3,
   "used": 1
  },
  "Google DeepMind News": {
-  "duplicate": 2,
-  "old": 6876,
+  "duplicate": 3,
+  "old": 6975,
   "seen": 2,
   "used": 0
  },
  "Goshen News": {
   "duplicate": 18,
   "old": 0,
-  "seen": 5,
+  "seen": 6,
   "used": 1
  },
  "Gothamist": {
@@ -9978,9 +9996,9 @@
   "used": 0
  },
  "HDFC Sky": {
-  "duplicate": 65,
+  "duplicate": 66,
   "old": 0,
-  "seen": 81,
+  "seen": 83,
   "used": 11
  },
  "HHS.gov": {
@@ -10028,7 +10046,7 @@
  "HR Katha": {
   "duplicate": 0,
   "old": 0,
-  "seen": 2,
+  "seen": 3,
   "used": 0
  },
  "HR News": {
@@ -10069,11 +10087,17 @@
  },
  "Hacker News": {
   "duplicate": 14,
-  "old": 111,
-  "seen": 15,
+  "old": 112,
+  "seen": 16,
   "used": 2
  },
  "HackerNoon": {
+  "duplicate": 0,
+  "old": 0,
+  "seen": 1,
+  "used": 0
+ },
+ "Hackread": {
   "duplicate": 0,
   "old": 0,
   "seen": 1,
@@ -10152,9 +10176,9 @@
   "used": 0
  },
  "Hawaii News Now": {
-  "duplicate": 37,
+  "duplicate": 38,
   "old": 0,
-  "seen": 12,
+  "seen": 13,
   "used": 0
  },
  "Hawaii Public Radio": {
@@ -10326,9 +10350,9 @@
   "used": 0
  },
  "Hindustan Times": {
-  "duplicate": 253,
-  "old": 915,
-  "seen": 352,
+  "duplicate": 254,
+  "old": 941,
+  "seen": 355,
   "used": 100
  },
  "Hindusthan Samachar English": {
@@ -10374,8 +10398,8 @@
   "used": 0
  },
  "Hong Kong": {
-  "duplicate": 67,
-  "old": 2127,
+  "duplicate": 69,
+  "old": 2149,
   "seen": 0,
   "used": 0
  },
@@ -10470,7 +10494,7 @@
   "used": 2
  },
  "Houston Chronicle": {
-  "duplicate": 6,
+  "duplicate": 7,
   "old": 0,
   "seen": 9,
   "used": 0
@@ -10496,7 +10520,7 @@
  "Howl.Link": {
   "duplicate": 12,
   "old": 0,
-  "seen": 11,
+  "seen": 12,
   "used": 1
  },
  "Howl.link": {
@@ -10531,7 +10555,7 @@
  },
  "Hugging Face": {
   "duplicate": 0,
-  "old": 55501,
+  "old": 55601,
   "seen": 0,
   "used": 0
  },
@@ -10580,7 +10604,7 @@
  "Hyderabad Mail": {
   "duplicate": 73,
   "old": 0,
-  "seen": 101,
+  "seen": 103,
   "used": 53
  },
  "Hydrogen Fuel News": {
@@ -10645,14 +10669,14 @@
  },
  "IEEE Spectrum": {
   "duplicate": 0,
-  "old": 2260,
+  "old": 2290,
   "seen": 0,
   "used": 0
  },
  "IFAB MEDIA": {
   "duplicate": 2,
   "old": 0,
-  "seen": 2,
+  "seen": 3,
   "used": 0
  },
  "IFLScience": {
@@ -10703,6 +10727,12 @@
   "seen": 33,
   "used": 0
  },
+ "IMI Daily": {
+  "duplicate": 1,
+  "old": 0,
+  "seen": 1,
+  "used": 0
+ },
  "IMPACT Magazine": {
   "duplicate": 8,
   "old": 0,
@@ -10730,7 +10760,7 @@
  "INDToday": {
   "duplicate": 26,
   "old": 0,
-  "seen": 50,
+  "seen": 51,
   "used": 13
  },
  "INDmoney": {
@@ -10770,9 +10800,9 @@
   "used": 0
  },
  "IPO Watch": {
-  "duplicate": 67,
+  "duplicate": 68,
   "old": 0,
-  "seen": 66,
+  "seen": 67,
   "used": 5
  },
  "IQAir": {
@@ -10892,7 +10922,7 @@
  "ImmigCanada Immigration Consul": {
   "duplicate": 37,
   "old": 0,
-  "seen": 43,
+  "seen": 44,
   "used": 20
  },
  "ImmigToronto": {
@@ -10975,8 +11005,8 @@
  },
  "India": {
   "duplicate": 17,
-  "old": 2028,
-  "seen": 74,
+  "old": 2051,
+  "seen": 75,
   "used": 19
  },
  "India Book of Records": {
@@ -10986,15 +11016,15 @@
   "used": 0
  },
  "India Briefing": {
-  "duplicate": 1,
+  "duplicate": 2,
   "old": 0,
-  "seen": 1,
+  "seen": 2,
   "used": 1
  },
  "India Business Trade": {
-  "duplicate": 14,
+  "duplicate": 15,
   "old": 0,
-  "seen": 19,
+  "seen": 20,
   "used": 6
  },
  "India CSR": {
@@ -11042,8 +11072,8 @@
  "India TV News": {
   "duplicate": 6,
   "old": 0,
-  "seen": 6,
-  "used": 0
+  "seen": 7,
+  "used": 1
  },
  "India Technology News": {
   "duplicate": 1,
@@ -11052,15 +11082,15 @@
   "used": 1
  },
  "India Today": {
-  "duplicate": 209,
+  "duplicate": 210,
   "old": 0,
-  "seen": 438,
-  "used": 106
+  "seen": 441,
+  "used": 107
  },
  "India Today NE": {
   "duplicate": 3,
   "old": 0,
-  "seen": 2,
+  "seen": 3,
   "used": 0
  },
  "India Weekly": {
@@ -11084,7 +11114,7 @@
  "IndiaIPO": {
   "duplicate": 59,
   "old": 0,
-  "seen": 94,
+  "seen": 95,
   "used": 14
  },
  "IndiaWest": {
@@ -11192,7 +11222,7 @@
  "Indiatimes": {
   "duplicate": 13,
   "old": 0,
-  "seen": 13,
+  "seen": 14,
   "used": 0
  },
  "Indo-Canadian Voice": {
@@ -11396,7 +11426,7 @@
  "Insurance Journal": {
   "duplicate": 6,
   "old": 0,
-  "seen": 12,
+  "seen": 13,
   "used": 4
  },
  "InsuranceAsia News": {
@@ -11472,9 +11502,9 @@
   "used": 0
  },
  "International Centre for Defen": {
-  "duplicate": 1,
+  "duplicate": 2,
   "old": 0,
-  "seen": 1,
+  "seen": 2,
   "used": 0
  },
  "International Crisis Group": {
@@ -11508,7 +11538,7 @@
   "used": 0
  },
  "Internazionale": {
-  "duplicate": 16,
+  "duplicate": 17,
   "old": 0,
   "seen": 3,
   "used": 0
@@ -11528,7 +11558,7 @@
  "Investify": {
   "duplicate": 28,
   "old": 0,
-  "seen": 31,
+  "seen": 32,
   "used": 6
  },
  "Investing News Network": {
@@ -11538,9 +11568,9 @@
   "used": 0
  },
  "Investing.com": {
-  "duplicate": 137,
+  "duplicate": 138,
   "old": 0,
-  "seen": 164,
+  "seen": 165,
   "used": 35
  },
  "Investing.com Australia": {
@@ -11630,7 +11660,7 @@
  "Investor's Business Daily": {
   "duplicate": 45,
   "old": 0,
-  "seen": 100,
+  "seen": 101,
   "used": 12
  },
  "InvestorPlace": {
@@ -11688,9 +11718,9 @@
   "used": 0
  },
  "Iran International": {
-  "duplicate": 5,
+  "duplicate": 6,
   "old": 0,
-  "seen": 4,
+  "seen": 5,
   "used": 1
  },
  "IranOilGas": {
@@ -11784,7 +11814,7 @@
   "used": 0
  },
  "JNS": {
-  "duplicate": 4,
+  "duplicate": 5,
   "old": 0,
   "seen": 5,
   "used": 1
@@ -11945,6 +11975,12 @@
   "seen": 4,
   "used": 0
  },
+ "Journal & Courier": {
+  "duplicate": 1,
+  "old": 0,
+  "seen": 0,
+  "used": 0
+ },
  "Journal of Accountancy": {
   "duplicate": 0,
   "old": 0,
@@ -11952,7 +11988,7 @@
   "used": 0
  },
  "Journal-News.com": {
-  "duplicate": 1,
+  "duplicate": 2,
   "old": 0,
   "seen": 1,
   "used": 0
@@ -11960,7 +11996,7 @@
  "JournalArta": {
   "duplicate": 11,
   "old": 0,
-  "seen": 104,
+  "seen": 105,
   "used": 10
  },
  "JournalStar.com": {
@@ -12012,7 +12048,7 @@
   "used": 0
  },
  "Just In": {
-  "duplicate": 28,
+  "duplicate": 30,
   "old": 0,
   "seen": 8,
   "used": 1
@@ -12294,9 +12330,9 @@
   "used": 0
  },
  "KGAN": {
-  "duplicate": 2,
+  "duplicate": 3,
   "old": 0,
-  "seen": 1,
+  "seen": 2,
   "used": 0
  },
  "KGET.com": {
@@ -12368,7 +12404,7 @@
  "KIRO 7 News Seattle": {
   "duplicate": 10,
   "old": 0,
-  "seen": 11,
+  "seen": 12,
   "used": 0
  },
  "KIVI-TV": {
@@ -12432,7 +12468,7 @@
   "used": 1
  },
  "KLTV.com": {
-  "duplicate": 12,
+  "duplicate": 13,
   "old": 0,
   "seen": 8,
   "used": 1
@@ -12512,7 +12548,7 @@
  "KNN India": {
   "duplicate": 8,
   "old": 0,
-  "seen": 19,
+  "seen": 20,
   "used": 10
  },
  "KNOE": {
@@ -12872,7 +12908,7 @@
  "KTRE": {
   "duplicate": 3,
   "old": 0,
-  "seen": 2,
+  "seen": 3,
   "used": 0
  },
  "KTSA": {
@@ -13158,7 +13194,7 @@
   "used": 1
  },
  "Kansas City Star": {
-  "duplicate": 12,
+  "duplicate": 13,
   "old": 0,
   "seen": 4,
   "used": 1
@@ -13176,9 +13212,9 @@
   "used": 0
  },
  "KarloBag.eu": {
-  "duplicate": 1,
+  "duplicate": 2,
   "old": 0,
-  "seen": 2,
+  "seen": 3,
   "used": 0
  },
  "Kashmir Despatch": {
@@ -13350,10 +13386,10 @@
   "used": 0
  },
  "Korben": {
-  "duplicate": 0,
+  "duplicate": 1,
   "old": 0,
-  "seen": 1,
-  "used": 0
+  "seen": 2,
+  "used": 1
  },
  "Korea Economic Institute of Am": {
   "duplicate": 1,
@@ -13380,9 +13416,9 @@
   "used": 0
  },
  "Kotak Neo": {
-  "duplicate": 63,
+  "duplicate": 65,
   "old": 0,
-  "seen": 75,
+  "seen": 76,
   "used": 19
  },
  "Kottke.org": {
@@ -13399,7 +13435,7 @@
  },
  "Krebs on Security": {
   "duplicate": 2,
-  "old": 677,
+  "old": 687,
   "seen": 2,
   "used": 1
  },
@@ -13584,21 +13620,21 @@
   "used": 0
  },
  "Latest News": {
-  "duplicate": 283,
+  "duplicate": 288,
   "old": 180,
-  "seen": 89,
+  "seen": 90,
   "used": 33
  },
  "Latest articles": {
-  "duplicate": 190,
+  "duplicate": 194,
   "old": 98,
-  "seen": 86,
+  "seen": 87,
   "used": 28
  },
  "Latest from Space.com": {
-  "duplicate": 76,
-  "old": 2687,
-  "seen": 65,
+  "duplicate": 78,
+  "old": 2732,
+  "seen": 66,
   "used": 20
  },
  "Latest news from Azerbaijan": {
@@ -13824,7 +13860,7 @@
   "used": 0
  },
  "Lexington Herald Leader": {
-  "duplicate": 6,
+  "duplicate": 8,
   "old": 0,
   "seen": 3,
   "used": 0
@@ -13898,7 +13934,7 @@
  "LinkedIn": {
   "duplicate": 52,
   "old": 0,
-  "seen": 156,
+  "seen": 158,
   "used": 38
  },
  "Liquide Blog": {
@@ -13928,7 +13964,7 @@
  "Live Law": {
   "duplicate": 55,
   "old": 0,
-  "seen": 154,
+  "seen": 155,
   "used": 35
  },
  "Live Science": {
@@ -13968,9 +14004,9 @@
   "used": 0
  },
  "Livemint": {
-  "duplicate": 307,
+  "duplicate": 310,
   "old": 0,
-  "seen": 435,
+  "seen": 443,
   "used": 125
  },
  "Livingston Enterprise": {
@@ -14042,7 +14078,7 @@
  "Lokmat Times": {
   "duplicate": 20,
   "old": 0,
-  "seen": 42,
+  "seen": 43,
   "used": 10
  },
  "Loktej English": {
@@ -14263,14 +14299,14 @@
  },
  "MIT News": {
   "duplicate": 3,
-  "old": 3391,
+  "old": 3441,
   "seen": 1,
   "used": 0
  },
  "MIT Tech Review": {
   "duplicate": 0,
-  "old": 658,
-  "seen": 60,
+  "old": 666,
+  "seen": 61,
   "used": 10
  },
  "MIT Technology Review": {
@@ -14304,9 +14340,9 @@
   "used": 0
  },
  "MLQ.ai": {
-  "duplicate": 14,
+  "duplicate": 15,
   "old": 0,
-  "seen": 56,
+  "seen": 59,
   "used": 17
  },
  "MLex": {
@@ -14424,9 +14460,9 @@
   "used": 3
  },
  "Magzter": {
-  "duplicate": 14,
+  "duplicate": 16,
   "old": 0,
-  "seen": 35,
+  "seen": 37,
   "used": 4
  },
  "Mahomet Daily": {
@@ -14616,7 +14652,7 @@
   "used": 1
  },
  "Maritime Gateway": {
-  "duplicate": 2,
+  "duplicate": 3,
   "old": 0,
   "seen": 2,
   "used": 1
@@ -14629,7 +14665,7 @@
  },
  "MarkTechPost": {
   "duplicate": 10,
-  "old": 466,
+  "old": 474,
   "seen": 10,
   "used": 6
  },
@@ -14774,7 +14810,7 @@
  "Maui County (.gov)": {
   "duplicate": 0,
   "old": 0,
-  "seen": 2,
+  "seen": 3,
   "used": 0
  },
  "Maui Now": {
@@ -14892,9 +14928,9 @@
   "used": 1
  },
  "MediaNama": {
-  "duplicate": 2,
+  "duplicate": 3,
   "old": 0,
-  "seen": 6,
+  "seen": 7,
   "used": 2
  },
  "MediaNews4U": {
@@ -14978,7 +15014,7 @@
  "Memeburn": {
   "duplicate": 0,
   "old": 0,
-  "seen": 1,
+  "seen": 2,
   "used": 1
  },
  "Memphis Flyer": {
@@ -15000,7 +15036,7 @@
   "used": 0
  },
  "Merced Sun-Star": {
-  "duplicate": 15,
+  "duplicate": 17,
   "old": 0,
   "seen": 12,
   "used": 2
@@ -15012,9 +15048,9 @@
   "used": 1
  },
  "MercoPress": {
-  "duplicate": 10,
-  "old": 318,
-  "seen": 8,
+  "duplicate": 11,
+  "old": 319,
+  "seen": 9,
   "used": 4
  },
  "Mercomindia.com": {
@@ -15042,9 +15078,9 @@
   "used": 1
  },
  "Meteora Web": {
-  "duplicate": 1,
+  "duplicate": 2,
   "old": 0,
-  "seen": 2,
+  "seen": 3,
   "used": 0
  },
  "Metro Rail News": {
@@ -15126,7 +15162,7 @@
   "used": 0
  },
  "Miami Herald": {
-  "duplicate": 14,
+  "duplicate": 16,
   "old": 0,
   "seen": 9,
   "used": 1
@@ -15186,9 +15222,9 @@
   "used": 0
  },
  "Middle East Monitor": {
-  "duplicate": 1,
+  "duplicate": 2,
   "old": 0,
-  "seen": 1,
+  "seen": 2,
   "used": 0
  },
  "Middle East Online": {
@@ -15301,8 +15337,8 @@
  },
  "Mint": {
   "duplicate": 133,
-  "old": 2761,
-  "seen": 78,
+  "old": 2791,
+  "seen": 79,
   "used": 36
  },
  "Mirage News": {
@@ -15322,6 +15358,12 @@
   "old": 0,
   "seen": 0,
   "used": 0
+ },
+ "MissionNewswire": {
+  "duplicate": 1,
+  "old": 0,
+  "seen": 1,
+  "used": 1
  },
  "Missouri Lawyers Media": {
   "duplicate": 1,
@@ -15456,10 +15498,10 @@
   "used": 0
  },
  "Moneycontrol.com": {
-  "duplicate": 514,
+  "duplicate": 521,
   "old": 0,
-  "seen": 475,
-  "used": 126
+  "seen": 480,
+  "used": 127
  },
  "Moneyexcel": {
   "duplicate": 1,
@@ -15564,9 +15606,9 @@
   "used": 0
  },
  "Morningstar": {
-  "duplicate": 48,
+  "duplicate": 49,
   "old": 0,
-  "seen": 42,
+  "seen": 43,
   "used": 5
  },
  "Morocco News": {
@@ -15684,9 +15726,9 @@
   "used": 0
  },
  "Multibagg AI": {
-  "duplicate": 50,
+  "duplicate": 51,
   "old": 0,
-  "seen": 55,
+  "seen": 56,
   "used": 3
  },
  "Mumbai Mirror": {
@@ -15704,7 +15746,7 @@
  "Munsif News 24x7": {
   "duplicate": 8,
   "old": 0,
-  "seen": 37,
+  "seen": 38,
   "used": 17
  },
  "Muscatine Journal": {
@@ -15871,15 +15913,15 @@
  },
  "NASA": {
   "duplicate": 91,
-  "old": 317,
+  "old": 325,
   "seen": 59,
   "used": 1
  },
  "NASA (.gov)": {
-  "duplicate": 42,
+  "duplicate": 43,
   "old": 0,
-  "seen": 254,
-  "used": 15
+  "seen": 255,
+  "used": 16
  },
  "NASA Earthdata (.gov)": {
   "duplicate": 1,
@@ -15960,15 +16002,15 @@
   "used": 0
  },
  "NBC News": {
-  "duplicate": 176,
+  "duplicate": 178,
   "old": 0,
-  "seen": 251,
-  "used": 75
+  "seen": 252,
+  "used": 76
  },
  "NBC News Top Stories": {
-  "duplicate": 187,
-  "old": 365,
-  "seen": 87,
+  "duplicate": 191,
+  "old": 370,
+  "seen": 88,
   "used": 27
  },
  "NBC Sports": {
@@ -16020,10 +16062,10 @@
   "used": 0
  },
  "NDTV": {
-  "duplicate": 299,
+  "duplicate": 300,
   "old": 0,
-  "seen": 417,
-  "used": 99
+  "seen": 421,
+  "used": 100
  },
  "NDTV Food": {
   "duplicate": 0,
@@ -16032,21 +16074,21 @@
   "used": 0
  },
  "NDTV News Search Records Found": {
-  "duplicate": 170,
+  "duplicate": 171,
   "old": 0,
-  "seen": 132,
+  "seen": 133,
   "used": 30
  },
  "NDTV Profit": {
-  "duplicate": 119,
+  "duplicate": 123,
   "old": 0,
-  "seen": 303,
-  "used": 70
+  "seen": 308,
+  "used": 71
  },
  "NDTV Sports": {
   "duplicate": 31,
   "old": 0,
-  "seen": 47,
+  "seen": 48,
   "used": 6
  },
  "NE NOW": {
@@ -16089,6 +16131,12 @@
   "duplicate": 2,
   "old": 0,
   "seen": 2,
+  "used": 0
+ },
+ "NHC (.gov)": {
+  "duplicate": 0,
+  "old": 0,
+  "seen": 1,
   "used": 0
  },
  "NHL.com": {
@@ -16158,10 +16206,10 @@
   "used": 0
  },
  "NPR": {
-  "duplicate": 251,
-  "old": 520,
-  "seen": 238,
-  "used": 73
+  "duplicate": 255,
+  "old": 525,
+  "seen": 243,
+  "used": 74
  },
  "NPR Illinois": {
   "duplicate": 0,
@@ -16196,7 +16244,7 @@
  "NST Online": {
   "duplicate": 8,
   "old": 0,
-  "seen": 20,
+  "seen": 21,
   "used": 5
  },
  "NTV News": {
@@ -16248,22 +16296,22 @@
   "used": 1
  },
  "NYT > U.S. > Politics": {
-  "duplicate": 316,
-  "old": 258,
+  "duplicate": 318,
+  "old": 269,
   "seen": 47,
   "used": 7
  },
  "NYT > U.S. News": {
-  "duplicate": 155,
-  "old": 92,
-  "seen": 187,
+  "duplicate": 156,
+  "old": 96,
+  "seen": 189,
   "used": 36
  },
  "NYT > World News": {
-  "duplicate": 169,
-  "old": 1954,
-  "seen": 77,
-  "used": 23
+  "duplicate": 170,
+  "old": 1985,
+  "seen": 80,
+  "used": 24
  },
  "NZ Advisor": {
   "duplicate": 1,
@@ -16278,9 +16326,9 @@
   "used": 0
  },
  "Nacionale": {
-  "duplicate": 10,
+  "duplicate": 11,
   "old": 0,
-  "seen": 21,
+  "seen": 22,
   "used": 2
  },
  "Nagaland Post": {
@@ -16338,9 +16386,9 @@
   "used": 0
  },
  "Nasdaq": {
-  "duplicate": 102,
+  "duplicate": 103,
   "old": 0,
-  "seen": 121,
+  "seen": 127,
   "used": 10
  },
  "Nashville Post": {
@@ -16404,9 +16452,9 @@
   "used": 0
  },
  "National Post": {
-  "duplicate": 16,
-  "old": 11,
-  "seen": 16,
+  "duplicate": 17,
+  "old": 17,
+  "seen": 17,
   "used": 1
  },
  "National Review": {
@@ -16464,7 +16512,7 @@
   "used": 0
  },
  "Neowin": {
-  "duplicate": 0,
+  "duplicate": 1,
   "old": 0,
   "seen": 2,
   "used": 0
@@ -16560,7 +16608,7 @@
   "used": 0
  },
  "New Haven Register": {
-  "duplicate": 1,
+  "duplicate": 2,
   "old": 0,
   "seen": 2,
   "used": 0
@@ -16609,7 +16657,7 @@
  },
  "New Scientist": {
   "duplicate": 19,
-  "old": 301,
+  "old": 308,
   "seen": 35,
   "used": 4
  },
@@ -16656,9 +16704,9 @@
   "used": 0
  },
  "News": {
-  "duplicate": 222,
+  "duplicate": 223,
   "old": 7,
-  "seen": 77,
+  "seen": 78,
   "used": 19
  },
  "News & Observer": {
@@ -16669,7 +16717,7 @@
  },
  "News (English)": {
   "duplicate": 0,
-  "old": 6015,
+  "old": 6098,
   "seen": 0,
   "used": 0
  },
@@ -16754,8 +16802,8 @@
  "News On AIR": {
   "duplicate": 37,
   "old": 0,
-  "seen": 209,
-  "used": 84
+  "seen": 213,
+  "used": 85
  },
  "News Radio 1310 KLIX": {
   "duplicate": 0,
@@ -16766,7 +16814,7 @@
  "News Today": {
   "duplicate": 2,
   "old": 0,
-  "seen": 2,
+  "seen": 3,
   "used": 0
  },
  "News and Sentinel": {
@@ -16824,10 +16872,10 @@
   "used": 0
  },
  "News18": {
-  "duplicate": 158,
+  "duplicate": 160,
   "old": 0,
-  "seen": 133,
-  "used": 37
+  "seen": 137,
+  "used": 38
  },
  "News18 Hindi": {
   "duplicate": 1,
@@ -16866,7 +16914,7 @@
   "used": 4
  },
  "News4JAX": {
-  "duplicate": 14,
+  "duplicate": 15,
   "old": 0,
   "seen": 3,
   "used": 0
@@ -16880,13 +16928,13 @@
  "NewsBreak": {
   "duplicate": 10,
   "old": 0,
-  "seen": 20,
+  "seen": 21,
   "used": 0
  },
  "NewsBytes": {
-  "duplicate": 30,
+  "duplicate": 31,
   "old": 0,
-  "seen": 97,
+  "seen": 98,
   "used": 21
  },
  "NewsChannel 10": {
@@ -16928,19 +16976,19 @@
  "NewsGuard's Reality Check": {
   "duplicate": 0,
   "old": 0,
-  "seen": 1,
+  "seen": 2,
   "used": 0
  },
  "NewsMeter": {
   "duplicate": 45,
   "old": 0,
-  "seen": 70,
+  "seen": 71,
   "used": 24
  },
  "NewsNation": {
   "duplicate": 25,
   "old": 0,
-  "seen": 48,
+  "seen": 49,
   "used": 14
  },
  "NewsRadio 740 KTRH": {
@@ -16980,7 +17028,7 @@
   "used": 8
  },
  "Newsday": {
-  "duplicate": 8,
+  "duplicate": 9,
   "old": 0,
   "seen": 7,
   "used": 2
@@ -17077,6 +17125,12 @@
  },
  "NewzTodays": {
   "duplicate": 0,
+  "old": 0,
+  "seen": 1,
+  "used": 0
+ },
+ "Newzjunky": {
+  "duplicate": 1,
   "old": 0,
   "seen": 1,
   "used": 0
@@ -17188,6 +17242,12 @@
   "old": 0,
   "seen": 49,
   "used": 20
+ },
+ "North Country Now": {
+  "duplicate": 1,
+  "old": 0,
+  "seen": 1,
+  "used": 0
  },
  "North Dakota Monitor": {
   "duplicate": 0,
@@ -17496,9 +17556,9 @@
   "used": 0
  },
  "OilPrice.com": {
-  "duplicate": 107,
+  "duplicate": 109,
   "old": 0,
-  "seen": 115,
+  "seen": 117,
   "used": 39
  },
  "Olathe Reporter": {
@@ -17544,9 +17604,9 @@
   "used": 0
  },
  "On3": {
-  "duplicate": 3,
+  "duplicate": 4,
   "old": 0,
-  "seen": 6,
+  "seen": 7,
   "used": 0
  },
  "Oncodaily": {
@@ -17653,7 +17713,7 @@
  },
  "OpenAI News": {
   "duplicate": 27,
-  "old": 97135,
+  "old": 98627,
   "seen": 4,
   "used": 0
  },
@@ -17784,7 +17844,7 @@
   "used": 0
  },
  "Oskaloosa Herald": {
-  "duplicate": 96,
+  "duplicate": 97,
   "old": 0,
   "seen": 21,
   "used": 5
@@ -17802,7 +17862,7 @@
   "used": 0
  },
  "Ottumwa Courier": {
-  "duplicate": 70,
+  "duplicate": 71,
   "old": 0,
   "seen": 6,
   "used": 2
@@ -17822,14 +17882,14 @@
  "Outlook India": {
   "duplicate": 11,
   "old": 0,
-  "seen": 19,
+  "seen": 20,
   "used": 2
  },
  "Outlook Money": {
-  "duplicate": 29,
+  "duplicate": 30,
   "old": 0,
-  "seen": 41,
-  "used": 14
+  "seen": 42,
+  "used": 15
  },
  "Outsource Accelerator": {
   "duplicate": 1,
@@ -17856,15 +17916,15 @@
   "used": 0
  },
  "PBS": {
-  "duplicate": 161,
+  "duplicate": 162,
   "old": 0,
   "seen": 87,
   "used": 13
  },
  "PBS News Hour": {
-  "duplicate": 304,
-  "old": 142,
-  "seen": 90,
+  "duplicate": 310,
+  "old": 149,
+  "seen": 92,
   "used": 34
  },
  "PC Guide": {
@@ -17916,9 +17976,9 @@
   "used": 0
  },
  "PIB (official)": {
-  "duplicate": 231,
+  "duplicate": 233,
   "old": 0,
-  "seen": 597,
+  "seen": 601,
   "used": 28
  },
  "PIX11": {
@@ -17982,9 +18042,9 @@
   "used": 0
  },
  "PRESS Insider": {
-  "duplicate": 2,
+  "duplicate": 4,
   "old": 0,
-  "seen": 4,
+  "seen": 5,
   "used": 1
  },
  "PRNigeria News": {
@@ -18198,7 +18258,7 @@
   "used": 0
  },
  "Pensacola News Journal": {
-  "duplicate": 5,
+  "duplicate": 6,
   "old": 0,
   "seen": 3,
   "used": 0
@@ -18246,9 +18306,9 @@
   "used": 0
  },
  "Peradaban.id": {
-  "duplicate": 4,
+  "duplicate": 5,
   "old": 0,
-  "seen": 4,
+  "seen": 5,
   "used": 2
  },
  "Perry World House": {
@@ -18258,6 +18318,12 @@
   "used": 0
  },
  "PerthNow": {
+  "duplicate": 0,
+  "old": 0,
+  "seen": 1,
+  "used": 0
+ },
+ "PesaCheck": {
   "duplicate": 0,
   "old": 0,
   "seen": 1,
@@ -18306,9 +18372,9 @@
   "used": 0
  },
  "Philippine Canadian Inquirer": {
-  "duplicate": 4,
+  "duplicate": 5,
   "old": 0,
-  "seen": 3,
+  "seen": 4,
   "used": 1
  },
  "PhillyBurbs": {
@@ -18498,9 +18564,9 @@
   "used": 0
  },
  "Politico": {
-  "duplicate": 130,
+  "duplicate": 132,
   "old": 0,
-  "seen": 118,
+  "seen": 119,
   "used": 26
  },
  "Politics Home": {
@@ -18511,8 +18577,8 @@
  },
  "Politics News": {
   "duplicate": 147,
-  "old": 939,
-  "seen": 20,
+  "old": 958,
+  "seen": 21,
   "used": 6
  },
  "Polity.org.za": {
@@ -18567,6 +18633,12 @@
   "duplicate": 0,
   "old": 0,
   "seen": 1,
+  "used": 0
+ },
+ "Pottsville Republican Herald": {
+  "duplicate": 1,
+  "old": 0,
+  "seen": 0,
   "used": 0
  },
  "Pound Sterling Live": {
@@ -18636,9 +18708,9 @@
   "used": 0
  },
  "Press Information Bureau": {
-  "duplicate": 9,
+  "duplicate": 10,
   "old": 0,
-  "seen": 49,
+  "seen": 50,
   "used": 8
  },
  "Press Pass Sports": {
@@ -18649,7 +18721,7 @@
  },
  "Press Releases": {
   "duplicate": 1,
-  "old": 2302,
+  "old": 2337,
   "seen": 0,
   "used": 0
  },
@@ -18680,7 +18752,7 @@
  "PrimeXBT": {
   "duplicate": 7,
   "old": 0,
-  "seen": 8,
+  "seen": 9,
   "used": 2
  },
  "Private Jet Card Comparisons": {
@@ -18806,7 +18878,7 @@
  "PubMed (.gov)": {
   "duplicate": 0,
   "old": 0,
-  "seen": 1,
+  "seen": 2,
   "used": 0
  },
  "Public News Service": {
@@ -18887,6 +18959,12 @@
   "seen": 2,
   "used": 0
  },
+ "Punjab News Express": {
+  "duplicate": 0,
+  "old": 0,
+  "seen": 1,
+  "used": 0
+ },
  "Punjab Newsline": {
   "duplicate": 1,
   "old": 0,
@@ -18938,7 +19016,7 @@
  "Quantisnow": {
   "duplicate": 11,
   "old": 0,
-  "seen": 18,
+  "seen": 19,
   "used": 0
  },
  "Quantum Computing Report": {
@@ -18950,14 +19028,14 @@
  "Quantum Zeitgeist": {
   "duplicate": 7,
   "old": 0,
-  "seen": 13,
+  "seen": 14,
   "used": 2
  },
  "Quartz": {
-  "duplicate": 24,
+  "duplicate": 25,
   "old": 0,
-  "seen": 48,
-  "used": 23
+  "seen": 49,
+  "used": 24
  },
  "Quasa.io": {
   "duplicate": 1,
@@ -18990,9 +19068,9 @@
   "used": 0
  },
  "RBI (official)": {
-  "duplicate": 46,
+  "duplicate": 47,
   "old": 0,
-  "seen": 322,
+  "seen": 330,
   "used": 35
  },
  "RED FM Canada": {
@@ -19014,9 +19092,9 @@
   "used": 0
  },
  "RFI": {
-  "duplicate": 90,
-  "old": 856,
-  "seen": 88,
+  "duplicate": 93,
+  "old": 867,
+  "seen": 90,
   "used": 33
  },
  "RG.org": {
@@ -19098,13 +19176,13 @@
   "used": 1
  },
  "Radio Free Europe/Radio Libert": {
-  "duplicate": 11,
+  "duplicate": 12,
   "old": 0,
-  "seen": 8,
+  "seen": 9,
   "used": 1
  },
  "Radio Iowa": {
-  "duplicate": 2,
+  "duplicate": 3,
   "old": 0,
   "seen": 0,
   "used": 0
@@ -19302,15 +19380,15 @@
   "used": 1
  },
  "Rediff MoneyWiz": {
-  "duplicate": 130,
+  "duplicate": 132,
   "old": 0,
-  "seen": 69,
+  "seen": 70,
   "used": 15
  },
  "Rediff.com": {
-  "duplicate": 41,
+  "duplicate": 42,
   "old": 0,
-  "seen": 47,
+  "seen": 48,
   "used": 4
  },
  "Redlands Daily Facts": {
@@ -19434,9 +19512,9 @@
   "used": 0
  },
  "Resultsense": {
-  "duplicate": 3,
+  "duplicate": 4,
   "old": 0,
-  "seen": 3,
+  "seen": 4,
   "used": 1
  },
  "Retail & Consumer Products Law": {
@@ -19452,10 +19530,10 @@
   "used": 0
  },
  "Reuters": {
-  "duplicate": 1717,
+  "duplicate": 1755,
   "old": 0,
-  "seen": 1088,
-  "used": 367
+  "seen": 1115,
+  "used": 368
  },
  "Reveal from The Center for Inv": {
   "duplicate": 1,
@@ -19496,7 +19574,7 @@
  "Rich Picks Daily": {
   "duplicate": 0,
   "old": 0,
-  "seen": 3,
+  "seen": 4,
   "used": 2
  },
  "Richland Source": {
@@ -19596,9 +19674,9 @@
   "used": 0
  },
  "Rock Hill Herald": {
-  "duplicate": 3,
+  "duplicate": 4,
   "old": 0,
-  "seen": 3,
+  "seen": 4,
   "used": 1
  },
  "Rockford Register Star": {
@@ -19704,9 +19782,9 @@
   "used": 0
  },
  "SAG Infotech Official Tax Blog": {
-  "duplicate": 7,
+  "duplicate": 8,
   "old": 0,
-  "seen": 9,
+  "seen": 10,
   "used": 1
  },
  "SAS": {
@@ -19772,7 +19850,7 @@
  "SFGATE": {
   "duplicate": 5,
   "old": 0,
-  "seen": 4,
+  "seen": 5,
   "used": 1
  },
  "SFist": {
@@ -19848,9 +19926,9 @@
   "used": 2
  },
  "STAT": {
-  "duplicate": 37,
-  "old": 660,
-  "seen": 74,
+  "duplicate": 38,
+  "old": 675,
+  "seen": 75,
   "used": 14
  },
  "STL.News": {
@@ -19902,10 +19980,10 @@
   "used": 0
  },
  "Sacramento Bee": {
-  "duplicate": 50,
+  "duplicate": 51,
   "old": 0,
-  "seen": 50,
-  "used": 7
+  "seen": 51,
+  "used": 8
  },
  "Sada Elbalad English": {
   "duplicate": 2,
@@ -20102,7 +20180,7 @@
  "Savannah Morning News": {
   "duplicate": 5,
   "old": 0,
-  "seen": 3,
+  "seen": 4,
   "used": 0
  },
  "Scaffmag": {
@@ -20131,7 +20209,7 @@
  },
  "Science": {
   "duplicate": 0,
-  "old": 2065,
+  "old": 2078,
   "seen": 0,
   "used": 0
  },
@@ -20144,12 +20222,12 @@
  "Science Daily": {
   "duplicate": 19,
   "old": 0,
-  "seen": 74,
+  "seen": 75,
   "used": 20
  },
  "Science News": {
   "duplicate": 2,
-  "old": 1244,
+  "old": 1264,
   "seen": 5,
   "used": 0
  },
@@ -20166,9 +20244,9 @@
   "used": 2
  },
  "ScienceDaily": {
-  "duplicate": 57,
-  "old": 4644,
-  "seen": 60,
+  "duplicate": 58,
+  "old": 4700,
+  "seen": 61,
   "used": 21
  },
  "Scientific American": {
@@ -20222,7 +20300,7 @@
  "Scroll.in": {
   "duplicate": 43,
   "old": 0,
-  "seen": 74,
+  "seen": 75,
   "used": 15
  },
  "Search Engine Journal": {
@@ -20324,7 +20402,7 @@
  "SecurityWeek": {
   "duplicate": 2,
   "old": 0,
-  "seen": 5,
+  "seen": 6,
   "used": 2
  },
  "SeeNews": {
@@ -20334,9 +20412,9 @@
   "used": 0
  },
  "Seeking Alpha": {
-  "duplicate": 55,
+  "duplicate": 58,
   "old": 0,
-  "seen": 106,
+  "seen": 110,
   "used": 15
  },
  "Semafor": {
@@ -20412,7 +20490,7 @@
   "used": 1
  },
  "Seymour Tribune": {
-  "duplicate": 4,
+  "duplicate": 6,
   "old": 0,
   "seen": 0,
   "used": 0
@@ -20647,8 +20725,8 @@
  },
  "Snopes.com": {
   "duplicate": 56,
-  "old": 933,
-  "seen": 36,
+  "old": 951,
+  "seen": 37,
   "used": 2
  },
  "SoFi Investor Relations": {
@@ -20678,13 +20756,13 @@
  "Social News XYZ": {
   "duplicate": 32,
   "old": 0,
-  "seen": 40,
+  "seen": 41,
   "used": 9
  },
  "Social Samosa": {
   "duplicate": 6,
   "old": 0,
-  "seen": 5,
+  "seen": 6,
   "used": 2
  },
  "Social Security Administration": {
@@ -20706,7 +20784,7 @@
   "used": 0
  },
  "Somoy News": {
-  "duplicate": 4,
+  "duplicate": 5,
   "old": 0,
   "seen": 1,
   "used": 0
@@ -20766,9 +20844,9 @@
   "used": 0
  },
  "South China Morning Post": {
-  "duplicate": 77,
+  "duplicate": 79,
   "old": 0,
-  "seen": 226,
+  "seen": 230,
   "used": 53
  },
  "South Dakota State News (.gov)": {
@@ -20779,6 +20857,12 @@
  },
  "South Florida Reporter": {
   "duplicate": 1,
+  "old": 0,
+  "seen": 1,
+  "used": 0
+ },
+ "South OC Beaches": {
+  "duplicate": 0,
   "old": 0,
   "seen": 1,
   "used": 0
@@ -20832,9 +20916,9 @@
   "used": 0
  },
  "Space": {
-  "duplicate": 101,
+  "duplicate": 104,
   "old": 0,
-  "seen": 81,
+  "seen": 84,
   "used": 25
  },
  "Space Coast Daily": {
@@ -20940,9 +21024,9 @@
   "used": 0
  },
  "Sports Illustrated": {
-  "duplicate": 51,
+  "duplicate": 54,
   "old": 0,
-  "seen": 152,
+  "seen": 155,
   "used": 2
  },
  "SportsMint Media": {
@@ -20984,7 +21068,7 @@
  "Springfield News-Sun": {
   "duplicate": 1,
   "old": 0,
-  "seen": 2,
+  "seen": 3,
   "used": 0
  },
  "Sprouts News": {
@@ -21036,7 +21120,7 @@
   "used": 1
  },
  "Stamford Advocate": {
-  "duplicate": 2,
+  "duplicate": 3,
   "old": 0,
   "seen": 4,
   "used": 1
@@ -21084,9 +21168,9 @@
   "used": 0
  },
  "Starlust.org": {
-  "duplicate": 8,
+  "duplicate": 9,
   "old": 0,
-  "seen": 9,
+  "seen": 10,
   "used": 3
  },
  "Stars and Stripes": {
@@ -21096,9 +21180,9 @@
   "used": 0
  },
  "Startup Fortune": {
-  "duplicate": 16,
+  "duplicate": 17,
   "old": 0,
-  "seen": 22,
+  "seen": 23,
   "used": 4
  },
  "State Gazette": {
@@ -21188,8 +21272,8 @@
  "Stocktwits": {
   "duplicate": 5,
   "old": 0,
-  "seen": 84,
-  "used": 20
+  "seen": 86,
+  "used": 21
  },
  "Stomp Singapore": {
   "duplicate": 1,
@@ -21212,7 +21296,7 @@
  "Storm Lake Radio": {
   "duplicate": 0,
   "old": 0,
-  "seen": 1,
+  "seen": 2,
   "used": 0
  },
  "Storyboard18": {
@@ -21248,7 +21332,7 @@
  "StreetInsider": {
   "duplicate": 24,
   "old": 0,
-  "seen": 38,
+  "seen": 39,
   "used": 10
  },
  "Streetsblog New York City": {
@@ -21342,9 +21426,9 @@
   "used": 1
  },
  "Swarajya": {
-  "duplicate": 12,
+  "duplicate": 13,
   "old": 0,
-  "seen": 27,
+  "seen": 29,
   "used": 16
  },
  "Sweetwater Reporter": {
@@ -21440,7 +21524,7 @@
  "TODAY.com": {
   "duplicate": 2,
   "old": 0,
-  "seen": 23,
+  "seen": 24,
   "used": 8
  },
  "TOKENPOST": {
@@ -21476,13 +21560,13 @@
  "TRT Afrika": {
   "duplicate": 2,
   "old": 0,
-  "seen": 2,
+  "seen": 3,
   "used": 1
  },
  "TRT World": {
   "duplicate": 9,
   "old": 0,
-  "seen": 21,
+  "seen": 22,
   "used": 6
  },
  "TSMC": {
@@ -21510,9 +21594,9 @@
   "used": 0
  },
  "TV News Check": {
-  "duplicate": 2,
+  "duplicate": 3,
   "old": 0,
-  "seen": 9,
+  "seen": 10,
   "used": 2
  },
  "TV20": {
@@ -21632,7 +21716,7 @@
  "Tasnim": {
   "duplicate": 1,
   "old": 0,
-  "seen": 5,
+  "seen": 6,
   "used": 1
  },
  "Tax Foundation": {
@@ -21648,9 +21732,9 @@
   "used": 2
  },
  "TaxGuru": {
-  "duplicate": 61,
+  "duplicate": 62,
   "old": 0,
-  "seen": 59,
+  "seen": 60,
   "used": 5
  },
  "Taxscan": {
@@ -21780,10 +21864,10 @@
   "used": 0
  },
  "TechCrunch": {
-  "duplicate": 197,
-  "old": 1282,
-  "seen": 199,
-  "used": 63
+  "duplicate": 199,
+  "old": 1311,
+  "seen": 201,
+  "used": 64
  },
  "TechEBlog -": {
   "duplicate": 2,
@@ -21792,15 +21876,15 @@
   "used": 0
  },
  "TechGig": {
-  "duplicate": 19,
+  "duplicate": 20,
   "old": 0,
-  "seen": 23,
-  "used": 8
+  "seen": 25,
+  "used": 9
  },
  "TechGraph": {
   "duplicate": 12,
   "old": 0,
-  "seen": 19,
+  "seen": 20,
   "used": 0
  },
  "TechJuice": {
@@ -21900,22 +21984,22 @@
   "used": 1
  },
  "TechnoSports Media Group": {
-  "duplicate": 2,
+  "duplicate": 4,
   "old": 0,
-  "seen": 3,
+  "seen": 4,
   "used": 0
  },
  "Technology": {
   "duplicate": 0,
-  "old": 2245,
+  "old": 2277,
   "seen": 0,
   "used": 0
  },
  "Technology Org": {
-  "duplicate": 13,
+  "duplicate": 14,
   "old": 0,
-  "seen": 27,
-  "used": 4
+  "seen": 28,
+  "used": 5
  },
  "Techzine Global": {
   "duplicate": 1,
@@ -21942,9 +22026,9 @@
   "used": 1
  },
  "Telangana Today": {
-  "duplicate": 388,
-  "old": 27898,
-  "seen": 206,
+  "duplicate": 390,
+  "old": 28317,
+  "seen": 207,
   "used": 68
  },
  "Telangana Tribune": {
@@ -22016,7 +22100,7 @@
  "Telugu360": {
   "duplicate": 9,
   "old": 0,
-  "seen": 12,
+  "seen": 13,
   "used": 4
  },
  "TeluguOne": {
@@ -22148,7 +22232,7 @@
  "The 420.in": {
   "duplicate": 20,
   "old": 0,
-  "seen": 34,
+  "seen": 35,
   "used": 4
  },
  "The 812": {
@@ -22176,7 +22260,7 @@
   "used": 0
  },
  "The Africa Report": {
-  "duplicate": 3,
+  "duplicate": 4,
   "old": 0,
   "seen": 3,
   "used": 0
@@ -22242,9 +22326,9 @@
   "used": 0
  },
  "The Arab Weekly": {
-  "duplicate": 2,
+  "duplicate": 3,
   "old": 0,
-  "seen": 4,
+  "seen": 5,
   "used": 2
  },
  "The Argus-Press": {
@@ -22350,7 +22434,7 @@
   "used": 0
  },
  "The Bakersfield Californian": {
-  "duplicate": 2,
+  "duplicate": 3,
   "old": 0,
   "seen": 0,
   "used": 0
@@ -22368,13 +22452,13 @@
   "used": 0
  },
  "The Bar Bulletin": {
-  "duplicate": 1,
+  "duplicate": 2,
   "old": 0,
-  "seen": 1,
+  "seen": 2,
   "used": 0
  },
  "The Batesville Daily Guard": {
-  "duplicate": 22,
+  "duplicate": 24,
   "old": 0,
   "seen": 3,
   "used": 0
@@ -22520,8 +22604,8 @@
  "The Business Standard": {
   "duplicate": 11,
   "old": 0,
-  "seen": 9,
-  "used": 3
+  "seen": 10,
+  "used": 4
  },
  "The Business Times": {
   "duplicate": 15,
@@ -22602,9 +22686,9 @@
   "used": 2
  },
  "The Citizens' Voice": {
-  "duplicate": 2,
+  "duplicate": 3,
   "old": 0,
-  "seen": 0,
+  "seen": 1,
   "used": 0
  },
  "The City University of New Yor": {
@@ -22650,7 +22734,7 @@
   "used": 0
  },
  "The Columbus Dispatch": {
-  "duplicate": 3,
+  "duplicate": 4,
   "old": 0,
   "seen": 1,
   "used": 0
@@ -22782,9 +22866,9 @@
   "used": 0
  },
  "The Daily Jagran": {
-  "duplicate": 10,
+  "duplicate": 11,
   "old": 0,
-  "seen": 14,
+  "seen": 15,
   "used": 2
  },
  "The Daily Line": {
@@ -22854,9 +22938,9 @@
   "used": 1
  },
  "The Decoder": {
-  "duplicate": 65,
-  "old": 110,
-  "seen": 55,
+  "duplicate": 66,
+  "old": 113,
+  "seen": 56,
   "used": 30
  },
  "The Defense Post": {
@@ -22950,15 +23034,15 @@
   "used": 0
  },
  "The Economic Times": {
-  "duplicate": 616,
+  "duplicate": 626,
   "old": 0,
-  "seen": 776,
-  "used": 236
+  "seen": 793,
+  "used": 239
  },
  "The Economist": {
   "duplicate": 17,
   "old": 0,
-  "seen": 56,
+  "seen": 57,
   "used": 5
  },
  "The Edge Malaysia": {
@@ -23012,7 +23096,7 @@
  "The Federal": {
   "duplicate": 19,
   "old": 0,
-  "seen": 32,
+  "seen": 33,
   "used": 6
  },
  "The Fence Post": {
@@ -23028,9 +23112,9 @@
   "used": 2
  },
  "The Financial Express": {
-  "duplicate": 143,
+  "duplicate": 146,
   "old": 0,
-  "seen": 106,
+  "seen": 108,
   "used": 28
  },
  "The Financial World": {
@@ -23048,7 +23132,7 @@
  "The Florida Times-Union": {
   "duplicate": 0,
   "old": 0,
-  "seen": 6,
+  "seen": 7,
   "used": 0
  },
  "The Foundation for American In": {
@@ -23130,9 +23214,9 @@
   "used": 0
  },
  "The Globe and Mail": {
-  "duplicate": 144,
-  "old": 5620,
-  "seen": 284,
+  "duplicate": 145,
+  "old": 5710,
+  "seen": 287,
   "used": 39
  },
  "The Good Men Project": {
@@ -23160,10 +23244,10 @@
   "used": 0
  },
  "The Guardian": {
-  "duplicate": 321,
-  "old": 1370,
-  "seen": 420,
-  "used": 99
+  "duplicate": 327,
+  "old": 1379,
+  "seen": 426,
+  "used": 100
  },
  "The Guardian Nigeria News": {
   "duplicate": 0,
@@ -23177,16 +23261,22 @@
   "seen": 0,
   "used": 0
  },
+ "The HR Director": {
+  "duplicate": 0,
+  "old": 0,
+  "seen": 1,
+  "used": 0
+ },
  "The Hacker News": {
-  "duplicate": 53,
-  "old": 2783,
-  "seen": 63,
+  "duplicate": 54,
+  "old": 2828,
+  "seen": 64,
   "used": 23
  },
  "The Hans India": {
-  "duplicate": 184,
+  "duplicate": 187,
   "old": 0,
-  "seen": 134,
+  "seen": 136,
   "used": 35
  },
  "The Harvard Crimson": {
@@ -23238,9 +23328,9 @@
   "used": 0
  },
  "The Hill": {
-  "duplicate": 86,
+  "duplicate": 87,
   "old": 0,
-  "seen": 68,
+  "seen": 69,
   "used": 8
  },
  "The Himalayan Times": {
@@ -23250,10 +23340,10 @@
   "used": 0
  },
  "The Hindu": {
-  "duplicate": 1082,
-  "old": 15159,
-  "seen": 976,
-  "used": 398
+  "duplicate": 1099,
+  "old": 15367,
+  "seen": 988,
+  "used": 401
  },
  "The Hindustan Gazette": {
   "duplicate": 0,
@@ -23298,7 +23388,7 @@
   "used": 0
  },
  "The Independent": {
-  "duplicate": 73,
+  "duplicate": 74,
   "old": 0,
   "seen": 27,
   "used": 4
@@ -23310,9 +23400,9 @@
   "used": 0
  },
  "The Independent World": {
-  "duplicate": 194,
+  "duplicate": 200,
   "old": 52,
-  "seen": 75,
+  "seen": 77,
   "used": 26
  },
  "The Indian Awaaz": {
@@ -23328,9 +23418,9 @@
   "used": 3
  },
  "The Indian Express": {
-  "duplicate": 218,
+  "duplicate": 219,
   "old": 0,
-  "seen": 261,
+  "seen": 262,
   "used": 53
  },
  "The Indian Panorama": {
@@ -23352,7 +23442,7 @@
   "used": 0
  },
  "The Information": {
-  "duplicate": 3,
+  "duplicate": 4,
   "old": 0,
   "seen": 2,
   "used": 0
@@ -23466,7 +23556,7 @@
   "used": 1
  },
  "The Killeen Daily Herald": {
-  "duplicate": 66,
+  "duplicate": 67,
   "old": 0,
   "seen": 25,
   "used": 7
@@ -23486,19 +23576,19 @@
  "The Korea Herald": {
   "duplicate": 18,
   "old": 0,
-  "seen": 20,
+  "seen": 21,
   "used": 6
  },
  "The Korea Times": {
-  "duplicate": 11,
+  "duplicate": 12,
   "old": 0,
   "seen": 9,
   "used": 4
  },
  "The Kyiv Independent": {
-  "duplicate": 135,
+  "duplicate": 136,
   "old": 0,
-  "seen": 131,
+  "seen": 132,
   "used": 34
  },
  "The Labour Party": {
@@ -23580,7 +23670,7 @@
   "used": 0
  },
  "The Lufkin Daily News": {
-  "duplicate": 87,
+  "duplicate": 88,
   "old": 0,
   "seen": 24,
   "used": 4
@@ -23736,9 +23826,9 @@
   "used": 7
  },
  "The Motley Fool": {
-  "duplicate": 508,
+  "duplicate": 516,
   "old": 0,
-  "seen": 185,
+  "seen": 186,
   "used": 13
  },
  "The Mountain Press": {
@@ -23868,10 +23958,10 @@
   "used": 2
  },
  "The New Indian Express": {
-  "duplicate": 250,
+  "duplicate": 253,
   "old": 0,
-  "seen": 350,
-  "used": 82
+  "seen": 353,
+  "used": 83
  },
  "The New Republic": {
   "duplicate": 0,
@@ -23892,9 +23982,9 @@
   "used": 1
  },
  "The New York Times": {
-  "duplicate": 439,
+  "duplicate": 444,
   "old": 0,
-  "seen": 440,
+  "seen": 444,
   "used": 78
  },
  "The News International": {
@@ -23918,7 +24008,7 @@
  "The News Minute": {
   "duplicate": 17,
   "old": 0,
-  "seen": 64,
+  "seen": 65,
   "used": 21
  },
  "The News Pakistan": {
@@ -24122,7 +24212,7 @@
  "The Pioneer": {
   "duplicate": 23,
   "old": 0,
-  "seen": 28,
+  "seen": 29,
   "used": 10
  },
  "The Planetary Society": {
@@ -24212,7 +24302,7 @@
  "The Quint": {
   "duplicate": 22,
   "old": 0,
-  "seen": 34,
+  "seen": 36,
   "used": 11
  },
  "The Rahnuma Daily": {
@@ -24390,7 +24480,7 @@
   "used": 0
  },
  "The Seattle Times": {
-  "duplicate": 29,
+  "duplicate": 30,
   "old": 0,
   "seen": 25,
   "used": 5
@@ -24410,7 +24500,7 @@
  "The Shillong Times": {
   "duplicate": 9,
   "old": 0,
-  "seen": 14,
+  "seen": 15,
   "used": 4
  },
  "The Shreveport-Bossier City Ad": {
@@ -24420,9 +24510,9 @@
   "used": 1
  },
  "The Siasat Daily": {
-  "duplicate": 312,
+  "duplicate": 315,
   "old": 0,
-  "seen": 193,
+  "seen": 194,
   "used": 47
  },
  "The Slovak Spectator": {
@@ -24432,9 +24522,9 @@
   "used": 0
  },
  "The South First": {
-  "duplicate": 19,
+  "duplicate": 20,
   "old": 0,
-  "seen": 65,
+  "seen": 66,
   "used": 17
  },
  "The Southern Star": {
@@ -24642,9 +24732,9 @@
   "used": 0
  },
  "The Times of India": {
-  "duplicate": 545,
+  "duplicate": 553,
   "old": 0,
-  "seen": 788,
+  "seen": 798,
   "used": 198
  },
  "The Times of Israel": {
@@ -24674,8 +24764,8 @@
  "The Tribune": {
   "duplicate": 76,
   "old": 0,
-  "seen": 126,
-  "used": 24
+  "seen": 127,
+  "used": 25
  },
  "The Tribune-Democrat": {
   "duplicate": 11,
@@ -24744,9 +24834,9 @@
   "used": 0
  },
  "The Verge": {
-  "duplicate": 124,
-  "old": 313,
-  "seen": 141,
+  "duplicate": 125,
+  "old": 324,
+  "seen": 142,
   "used": 31
  },
  "The Vibes": {
@@ -24774,9 +24864,9 @@
   "used": 1
  },
  "The Washington Post": {
-  "duplicate": 123,
+  "duplicate": 124,
   "old": 0,
-  "seen": 285,
+  "seen": 287,
   "used": 79
  },
  "The Wave Andaman": {
@@ -24800,7 +24890,7 @@
  "The Week": {
   "duplicate": 35,
   "old": 0,
-  "seen": 33,
+  "seen": 34,
   "used": 5
  },
  "The Weekend Leader": {
@@ -24912,9 +25002,9 @@
   "used": 0
  },
  "TheHill.com Just In": {
-  "duplicate": 51,
+  "duplicate": 52,
   "old": 0,
-  "seen": 56,
+  "seen": 57,
   "used": 17
  },
  "TheNigeriaLawyer": {
@@ -24924,9 +25014,9 @@
   "used": 1
  },
  "ThePrint": {
-  "duplicate": 650,
+  "duplicate": 668,
   "old": 0,
-  "seen": 208,
+  "seen": 210,
   "used": 26
  },
  "ThePrint Hindi": {
@@ -24942,9 +25032,9 @@
   "used": 1
  },
  "TheStreet": {
-  "duplicate": 16,
+  "duplicate": 17,
   "old": 0,
-  "seen": 32,
+  "seen": 33,
   "used": 6
  },
  "TheWire.in": {
@@ -25094,7 +25184,7 @@
  "Times Union": {
   "duplicate": 1,
   "old": 0,
-  "seen": 0,
+  "seen": 1,
   "used": 0
  },
  "Times West Virginian": {
@@ -25104,10 +25194,10 @@
   "used": 0
  },
  "Times of India": {
-  "duplicate": 101,
-  "old": 121,
-  "seen": 228,
-  "used": 88
+  "duplicate": 102,
+  "old": 122,
+  "seen": 230,
+  "used": 89
  },
  "Times of Oman": {
   "duplicate": 2,
@@ -25172,7 +25262,7 @@
  "Today's Parent": {
   "duplicate": 0,
   "old": 0,
-  "seen": 2,
+  "seen": 3,
   "used": 0
  },
  "Today.Az": {
@@ -25208,8 +25298,8 @@
  "Tom's Hardware": {
   "duplicate": 13,
   "old": 0,
-  "seen": 50,
-  "used": 24
+  "seen": 51,
+  "used": 25
  },
  "Tomorrow's Publisher": {
   "duplicate": 1,
@@ -25231,7 +25321,7 @@
  },
  "Top stories": {
   "duplicate": 0,
-  "old": 321,
+  "old": 325,
   "seen": 0,
   "used": 0
  },
@@ -25248,7 +25338,7 @@
   "used": 0
  },
  "Toronto Star": {
-  "duplicate": 100,
+  "duplicate": 101,
   "old": 0,
   "seen": 58,
   "used": 17
@@ -25296,10 +25386,10 @@
   "used": 0
  },
  "TradingView": {
-  "duplicate": 757,
+  "duplicate": 766,
   "old": 0,
-  "seen": 472,
-  "used": 67
+  "seen": 476,
+  "used": 68
  },
  "Trak.in": {
   "duplicate": 2,
@@ -25368,9 +25458,9 @@
   "used": 0
  },
  "Trefis": {
-  "duplicate": 2,
+  "duplicate": 3,
   "old": 0,
-  "seen": 2,
+  "seen": 3,
   "used": 0
  },
  "Trending Now Sustainable Const": {
@@ -25525,7 +25615,7 @@
  },
  "U.S.": {
   "duplicate": 0,
-  "old": 856,
+  "old": 870,
   "seen": 0,
   "used": 0
  },
@@ -25572,7 +25662,7 @@
   "used": 1
  },
  "U.S. News & World Report": {
-  "duplicate": 38,
+  "duplicate": 39,
   "old": 0,
   "seen": 10,
   "used": 2
@@ -25584,8 +25674,8 @@
   "used": 0
  },
  "U.S. News Today on Fox News": {
-  "duplicate": 22,
-  "old": 696,
+  "duplicate": 23,
+  "old": 706,
   "seen": 26,
   "used": 3
  },
@@ -25669,7 +25759,7 @@
  },
  "UN News": {
   "duplicate": 11,
-  "old": 1815,
+  "old": 1841,
   "seen": 9,
   "used": 4
  },
@@ -25685,10 +25775,16 @@
   "seen": 1,
   "used": 0
  },
- "UNITED24 Media": {
-  "duplicate": 36,
+ "UNILAD": {
+  "duplicate": 1,
   "old": 0,
-  "seen": 47,
+  "seen": 1,
+  "used": 0
+ },
+ "UNITED24 Media": {
+  "duplicate": 38,
+  "old": 0,
+  "seen": 49,
   "used": 14
  },
  "US Forest Service (.gov)": {
@@ -25724,7 +25820,7 @@
  "USA Today": {
   "duplicate": 30,
   "old": 0,
-  "seen": 119,
+  "seen": 121,
   "used": 13
  },
  "USC Viterbi School of Engineer": {
@@ -25788,7 +25884,7 @@
   "used": 0
  },
  "UkrMedia News": {
-  "duplicate": 6,
+  "duplicate": 7,
   "old": 0,
   "seen": 6,
   "used": 0
@@ -25884,9 +25980,9 @@
   "used": 0
  },
  "Universe Today": {
-  "duplicate": 5,
+  "duplicate": 6,
   "old": 0,
-  "seen": 6,
+  "seen": 7,
   "used": 0
  },
  "Universidad de Córdoba (UCO)": {
@@ -25956,9 +26052,9 @@
   "used": 0
  },
  "Univest": {
-  "duplicate": 42,
+  "duplicate": 43,
   "old": 0,
-  "seen": 48,
+  "seen": 49,
   "used": 4
  },
  "Unleash Prosperity": {
@@ -25986,10 +26082,10 @@
   "used": 0
  },
  "Upstox": {
-  "duplicate": 142,
+  "duplicate": 144,
   "old": 0,
-  "seen": 119,
-  "used": 32
+  "seen": 121,
+  "used": 33
  },
  "Upstream Online": {
   "duplicate": 1,
@@ -26000,7 +26096,7 @@
  "Urban Acres": {
   "duplicate": 24,
   "old": 0,
-  "seen": 102,
+  "seen": 103,
   "used": 26
  },
  "Urban Milwaukee": {
@@ -26022,9 +26118,9 @@
   "used": 0
  },
  "Us": {
-  "duplicate": 60,
-  "old": 326,
-  "seen": 75,
+  "duplicate": 61,
+  "old": 327,
+  "seen": 76,
   "used": 17
  },
  "Utah News Dispatch": {
@@ -26148,9 +26244,9 @@
   "used": 0
  },
  "Value Research": {
-  "duplicate": 20,
+  "duplicate": 21,
   "old": 0,
-  "seen": 22,
+  "seen": 23,
   "used": 3
  },
  "Value The Markets": {
@@ -26868,7 +26964,7 @@
   "used": 0
  },
  "WFLA": {
-  "duplicate": 0,
+  "duplicate": 1,
   "old": 0,
   "seen": 1,
   "used": 0
@@ -27109,8 +27205,8 @@
  },
  "WIRED": {
   "duplicate": 66,
-  "old": 1782,
-  "seen": 95,
+  "old": 1822,
+  "seen": 96,
   "used": 18
  },
  "WIS News 10": {
@@ -27294,9 +27390,9 @@
   "used": 0
  },
  "WKYC": {
-  "duplicate": 14,
+  "duplicate": 15,
   "old": 0,
-  "seen": 14,
+  "seen": 15,
   "used": 0
  },
  "WKYT": {
@@ -27382,6 +27478,12 @@
   "old": 0,
   "seen": 1,
   "used": 0
+ },
+ "WMAZ": {
+  "duplicate": 1,
+  "old": 0,
+  "seen": 1,
+  "used": 1
  },
  "WMBF": {
   "duplicate": 6,
@@ -27690,10 +27792,10 @@
   "used": 0
  },
  "WSJ": {
-  "duplicate": 277,
+  "duplicate": 280,
   "old": 0,
-  "seen": 347,
-  "used": 105
+  "seen": 353,
+  "used": 106
  },
  "WSKG": {
   "duplicate": 1,
@@ -27702,7 +27804,7 @@
   "used": 0
  },
  "WSLS": {
-  "duplicate": 8,
+  "duplicate": 9,
   "old": 0,
   "seen": 5,
   "used": 0
@@ -27767,6 +27869,12 @@
   "seen": 2,
   "used": 1
  },
+ "WTAJ": {
+  "duplicate": 1,
+  "old": 0,
+  "seen": 0,
+  "used": 0
+ },
  "WTAP": {
   "duplicate": 15,
   "old": 0,
@@ -27830,7 +27938,7 @@
  "WTOP News": {
   "duplicate": 23,
   "old": 0,
-  "seen": 14,
+  "seen": 15,
   "used": 2
  },
  "WTOV": {
@@ -27846,7 +27954,7 @@
   "used": 0
  },
  "WTVB": {
-  "duplicate": 7,
+  "duplicate": 8,
   "old": 0,
   "seen": 13,
   "used": 3
@@ -27930,9 +28038,9 @@
   "used": 0
  },
  "WV News": {
-  "duplicate": 52,
+  "duplicate": 54,
   "old": 0,
-  "seen": 21,
+  "seen": 23,
   "used": 2
  },
  "WVAS": {
@@ -28362,7 +28470,7 @@
   "used": 0
  },
  "Wichita Eagle": {
-  "duplicate": 6,
+  "duplicate": 7,
   "old": 0,
   "seen": 1,
   "used": 0
@@ -28407,6 +28515,12 @@
   "duplicate": 0,
   "old": 0,
   "seen": 1,
+  "used": 0
+ },
+ "Wilmington Star-News": {
+  "duplicate": 1,
+  "old": 0,
+  "seen": 0,
   "used": 0
  },
  "Wilson Sonsini": {
@@ -28518,9 +28632,15 @@
   "used": 0
  },
  "Woodall's Campground Magazine": {
-  "duplicate": 2,
+  "duplicate": 3,
   "old": 0,
-  "seen": 2,
+  "seen": 3,
+  "used": 0
+ },
+ "Wooster Daily Record": {
+  "duplicate": 0,
+  "old": 0,
+  "seen": 1,
   "used": 0
  },
  "Worcester Magazine": {
@@ -28553,10 +28673,16 @@
   "seen": 2,
   "used": 0
  },
+ "World Footwear": {
+  "duplicate": 0,
+  "old": 0,
+  "seen": 1,
+  "used": 0
+ },
  "World News": {
   "duplicate": 96,
-  "old": 645,
-  "seen": 78,
+  "old": 658,
+  "seen": 80,
   "used": 19
  },
  "World Nuclear News": {
@@ -28644,9 +28770,9 @@
   "used": 0
  },
  "Yahoo": {
-  "duplicate": 216,
+  "duplicate": 217,
   "old": 0,
-  "seen": 219,
+  "seen": 222,
   "used": 38
  },
  "Yahoo Autos": {
@@ -28656,9 +28782,9 @@
   "used": 0
  },
  "Yahoo Finance": {
-  "duplicate": 804,
+  "duplicate": 810,
   "old": 0,
-  "seen": 731,
+  "seen": 734,
   "used": 104
  },
  "Yahoo Finance Australia": {
@@ -28668,15 +28794,15 @@
   "used": 0
  },
  "Yahoo Finance Singapore": {
-  "duplicate": 33,
+  "duplicate": 34,
   "old": 0,
-  "seen": 39,
+  "seen": 41,
   "used": 5
  },
  "Yahoo Finance UK": {
   "duplicate": 47,
   "old": 0,
-  "seen": 83,
+  "seen": 84,
   "used": 5
  },
  "Yahoo Health": {
@@ -28710,7 +28836,7 @@
   "used": 1
  },
  "Yahoo News Singapore": {
-  "duplicate": 34,
+  "duplicate": 35,
   "old": 0,
   "seen": 16,
   "used": 2
@@ -28722,9 +28848,9 @@
   "used": 0
  },
  "Yahoo Sports": {
-  "duplicate": 56,
+  "duplicate": 57,
   "old": 0,
-  "seen": 63,
+  "seen": 65,
   "used": 4
  },
  "Yahoo Tech": {
@@ -28764,10 +28890,10 @@
   "used": 0
  },
  "Yen News": {
-  "duplicate": 23,
+  "duplicate": 24,
   "old": 0,
-  "seen": 37,
-  "used": 15
+  "seen": 39,
+  "used": 16
  },
  "Yeni Safak English": {
   "duplicate": 0,
@@ -28824,9 +28950,9 @@
   "used": 1
  },
  "Your Valley": {
-  "duplicate": 5,
+  "duplicate": 7,
   "old": 0,
-  "seen": 4,
+  "seen": 6,
   "used": 0
  },
  "YourCentralValley.com": {
@@ -28920,9 +29046,9 @@
   "used": 0
  },
  "amNewYork": {
-  "duplicate": 17,
+  "duplicate": 18,
   "old": 0,
-  "seen": 70,
+  "seen": 71,
   "used": 1
  },
  "analyticsindiamag.com": {
@@ -28988,7 +29114,7 @@
  "bfsi.economictimes.indiatimes.": {
   "duplicate": 59,
   "old": 0,
-  "seen": 68,
+  "seen": 70,
   "used": 19
  },
  "bitacora.com.uy": {
@@ -29088,7 +29214,7 @@
   "used": 2
  },
  "cbs8.com": {
-  "duplicate": 1,
+  "duplicate": 2,
   "old": 0,
   "seen": 1,
   "used": 0
@@ -29124,7 +29250,7 @@
   "used": 0
  },
  "chinadailyhk": {
-  "duplicate": 3,
+  "duplicate": 4,
   "old": 0,
   "seen": 4,
   "used": 0
@@ -29232,9 +29358,9 @@
   "used": 0
  },
  "cwibc.co.id": {
-  "duplicate": 18,
+  "duplicate": 19,
   "old": 0,
-  "seen": 10,
+  "seen": 12,
   "used": 2
  },
  "dailyadvance.com": {
@@ -29280,9 +29406,9 @@
   "used": 0
  },
  "digitimes": {
-  "duplicate": 4,
+  "duplicate": 5,
   "old": 0,
-  "seen": 4,
+  "seen": 5,
   "used": 1
  },
  "drugscontrol.org": {
@@ -29418,9 +29544,9 @@
   "used": 0
  },
  "explainx.ai": {
-  "duplicate": 2,
+  "duplicate": 3,
   "old": 0,
-  "seen": 3,
+  "seen": 4,
   "used": 0
  },
  "exploreJefferson": {
@@ -29457,6 +29583,12 @@
   "duplicate": 1,
   "old": 0,
   "seen": 2,
+  "used": 0
+ },
+ "finway.com.ua": {
+  "duplicate": 0,
+  "old": 0,
+  "seen": 1,
   "used": 0
  },
  "firstcoastnews.com": {
@@ -29718,10 +29850,10 @@
   "used": 0
  },
  "https://ircc.com/": {
-  "duplicate": 13,
+  "duplicate": 14,
   "old": 0,
-  "seen": 23,
-  "used": 12
+  "seen": 24,
+  "used": 13
  },
  "https://newsalert.com.pk/": {
   "duplicate": 1,
@@ -29906,7 +30038,7 @@
  "infoq.com": {
   "duplicate": 2,
   "old": 0,
-  "seen": 5,
+  "seen": 6,
   "used": 1
  },
  "informeia.com": {
@@ -29930,7 +30062,7 @@
  "inkl": {
   "duplicate": 10,
   "old": 0,
-  "seen": 10,
+  "seen": 11,
   "used": 1
  },
  "insauga.com": {
@@ -30156,9 +30288,9 @@
   "used": 0
  },
  "marketscreener.com": {
-  "duplicate": 171,
+  "duplicate": 175,
   "old": 0,
-  "seen": 104,
+  "seen": 106,
   "used": 18
  },
  "medadmit.in": {
@@ -30265,7 +30397,7 @@
  },
  "news": {
   "duplicate": 6,
-  "old": 1463,
+  "old": 1488,
   "seen": 1,
   "used": 0
  },
@@ -30390,9 +30522,9 @@
   "used": 1
  },
  "orfonline.org": {
-  "duplicate": 2,
+  "duplicate": 3,
   "old": 0,
-  "seen": 4,
+  "seen": 5,
   "used": 0
  },
  "paNOW": {
@@ -30400,6 +30532,12 @@
   "old": 0,
   "seen": 2,
   "used": 1
+ },
+ "pharmaphorum": {
+  "duplicate": 0,
+  "old": 0,
+  "seen": 1,
+  "used": 0
  },
  "phillytrib.com": {
   "duplicate": 2,
@@ -30534,9 +30672,9 @@
   "used": 0
  },
  "shattered.io": {
-  "duplicate": 62,
+  "duplicate": 63,
   "old": 0,
-  "seen": 84,
+  "seen": 85,
   "used": 15
  },
  "shrewsbury-ma.gov": {
@@ -30749,10 +30887,16 @@
   "seen": 1,
   "used": 0
  },
+ "thenational.co.za": {
+  "duplicate": 1,
+  "old": 0,
+  "seen": 0,
+  "used": 0
+ },
  "theopenpress.in": {
   "duplicate": 25,
   "old": 0,
-  "seen": 65,
+  "seen": 66,
   "used": 19
  },
  "theoptimist.news": {
@@ -30858,7 +31002,7 @@
   "used": 0
  },
  "upi": {
-  "duplicate": 19,
+  "duplicate": 21,
   "old": 0,
   "seen": 17,
   "used": 4
@@ -30870,9 +31014,9 @@
   "used": 3
  },
  "varindia": {
-  "duplicate": 6,
+  "duplicate": 7,
   "old": 0,
-  "seen": 7,
+  "seen": 8,
   "used": 2
  },
  "vijesti.me": {
@@ -31109,6 +31253,12 @@
   "seen": 1,
   "used": 0
  },
+ "www.krihaa.me": {
+  "duplicate": 1,
+  "old": 0,
+  "seen": 1,
+  "used": 0
+ },
  "www.lighthousejournalism.com": {
   "duplicate": 1,
   "old": 0,
@@ -31140,7 +31290,7 @@
   "used": 0
  },
  "www.marketscreener.com": {
-  "duplicate": 110,
+  "duplicate": 111,
   "old": 0,
   "seen": 76,
   "used": 9
@@ -31448,7 +31598,7 @@
  "صحيفة مال": {
   "duplicate": 3,
   "old": 0,
-  "seen": 5,
+  "seen": 6,
   "used": 1
  },
  "صوت الإمارات": {
@@ -31608,9 +31758,9 @@
   "used": 0
  },
  "조선일보": {
-  "duplicate": 13,
+  "duplicate": 14,
   "old": 0,
-  "seen": 24,
+  "seen": 26,
   "used": 2
  },
  "파이낸셜뉴스": {
