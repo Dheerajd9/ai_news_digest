@@ -1,31 +1,6 @@
 {
  "sent": [
   {
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "title": "Anthropic debuts new models with controversial restrictions on AI research",
-   "at": "2026-12-22T16:13:07+00:00"
-  },
-  {
-   "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-   "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-   "at": "2026-12-22T16:13:07+00:00"
-  },
-  {
-   "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-   "title": "Meta Muses can now talk to each other",
-   "at": "2026-12-22T16:13:07+00:00"
-  },
-  {
-   "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-   "title": "Bringing real-time security oversight to AI agents",
-   "at": "2026-12-22T16:13:07+00:00"
-  },
-  {
-   "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "at": "2026-12-22T16:13:07+00:00"
-  },
-  {
    "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
    "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
    "at": "2026-12-23T14:11:49+00:00"
@@ -149,6 +124,31 @@
    "link": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
    "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
    "at": "2026-12-27T13:14:47+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+   "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+   "at": "2026-12-28T13:13:59+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+   "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+   "at": "2026-12-28T13:13:59+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+   "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+   "at": "2026-12-28T13:13:59+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+   "at": "2026-12-28T13:13:59+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+   "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+   "at": "2026-12-28T13:13:59+00:00"
   }
  ]
 }
