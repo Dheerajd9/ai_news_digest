@@ -1,281 +1,261 @@
+  ! feed failed: https://news.google.com/rss/search?q=site:theprint.in+when:1d&hl=en-IN&gl=IN&ceid=IN:en (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:theprint.in+when:1d&hl=en-IN&gl=IN&ceid=IN:en)
   ! feed failed: https://zeenews.india.com/rss/india-national-news.xml (503 Server Error: Service Unavailable for url: https://zeenews.india.com/rss/india-national-news.xml)
-  ! feed failed: https://news.google.com/rss/search?q=RBI+repo+OR+%22CPI+inflation%22+OR+%22forex+reserves%22+when:2d&hl=en-IN&gl=IN&ceid=IN:en (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=RBI+repo+OR+%22CPI+inflation%22+OR+%22forex+reserves%22+when:2d&hl=en-IN&gl=IN&ceid=IN:en)
-  ! feed failed: https://news.google.com/rss/search?q=site:financialexpress.com+economy+OR+markets+when:1d&hl=en-IN&gl=IN&ceid=IN:en (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:financialexpress.com+economy+OR+markets+when:1d&hl=en-IN&gl=IN&ceid=IN:en)
-  ! feed failed: https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en (429 Client Error: Too Many Requests for url: https://news.google.com/rss/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx1YlY4U0JXVnVMVlZUR2dKVlV5Z0FQAQ?hl=en-US&gl=US&ceid=US:en)
-  ! feed failed: https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en (429 Client Error: Too Many Requests for url: https://news.google.com/rss/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx6TVdZU0JXVnVMVlZUR2dKVlV5Z0FQAQ?hl=en-US&gl=US&ceid=US:en)
-  ! feed failed: https://news.google.com/rss/search?q=site:wsj.com+when:1d&hl=en-US&gl=US&ceid=US:en (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:wsj.com+when:1d&hl=en-US&gl=US&ceid=US:en)
-  ! feed failed: https://news.google.com/rss/search?q=%22artificial+intelligence%22+when:1d&hl=en-US&gl=US&ceid=US:en (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22artificial+intelligence%22+when:1d&hl=en-US&gl=US&ceid=US:en)
   ! feed failed: https://www.nature.com/nature.rss (503 Server Error: Backend is unhealthy for url: https://www.nature.com/nature.rss)
-  ! feed failed: https://news.google.com/rss/search?q=site:whitehouse.gov+when:1d&hl=en-US&gl=US&ceid=US:en (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:whitehouse.gov+when:1d&hl=en-US&gl=US&ceid=US:en)
-  ! feed failed: https://news.google.com/rss/search?q=IRS+OR+%22capital+gains+tax%22+OR+%22tax+deadline%22+when:2d&hl=en-US&gl=US&ceid=US:en (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=IRS+OR+%22capital+gains+tax%22+OR+%22tax+deadline%22+when:2d&hl=en-US&gl=US&ceid=US:en)
-  ! feed failed: https://news.google.com/rss/search?q=%22fact+check%22+viral+OR+fake+OR+misleading+when:2d&hl=en-IN&gl=IN&ceid=IN:en (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22fact+check%22+viral+OR+fake+OR+misleading+when:2d&hl=en-IN&gl=IN&ceid=IN:en)
 Edition: morning
 Fetching feeds...
    34 items  india                        Top stories
-   41 items  india                        India
+   32 items  india                        India
    60 items  india                        The Hindu
-  100 items  india                        "site:indianexpress.com India 
-   74 items  india                        Hindustan Times
+   99 items  india                        "site:indianexpress.com India 
+   94 items  india                        Hindustan Times
    46 items  india                        Times of India
-    4 items  india                        BBC
+    1 items  india                        BBC
    20 items  india                        NDTV News Search Records Found
    20 items  india                        NDTV News Search Records Found
   100 items  india                        "site:news18.com India when:1d
-  100 items  india                        "site:theprint.in when:1d"
-   21 items  india                        "site:scroll.in when:1d"
+   43 items  india                        "site:scroll.in when:1d"
    20 items  india                        India
-   54 items  india_economy                Business
+   43 items  india_economy                Business
     5 items  india_economy                Mint
-   44 items  india_economy                Economic Times
-    2 items  india_economy                The Hindu
-  100 items  india_economy                ""mutual fund" OR SIP OR AMFI 
-   42 items  india_economy                "Sensex OR Nifty closing when:
-   35 items  india_economy                "FII OR FPI OR DII selling OR 
-    7 items  india_economy                Economy
+   45 items  india_economy                Economic Times
+    6 items  india_economy                The Hindu
+   80 items  india_economy                ""mutual fund" OR SIP OR AMFI 
+   53 items  india_economy                "Sensex OR Nifty closing when:
+   37 items  india_economy                "FII OR FPI OR DII selling OR 
+   16 items  india_economy                "RBI repo OR "CPI inflation" O
+    8 items  india_economy                Economy
   100 items  india_economy                "site:moneycontrol.com when:1d
    35 items  india_economy                Mint
-   24 items  india_economy                Economic Times
+   28 items  india_economy                Economic Times
+  100 items  india_economy                "site:financialexpress.com eco
    60 items  india_economy                The Hindu
-   23 items  telangana_hyderabad          The Hindu
-   18 items  telangana_hyderabad          The Hindu
+   36 items  telangana_hyderabad          The Hindu
+   30 items  telangana_hyderabad          The Hindu
   100 items  telangana_hyderabad          "Telangana OR Hyderabad when:1
-   81 items  telangana_hyderabad          Telangana Today
-  100 items  telangana_hyderabad          "site:telanganatoday.com when:
-   31 items  telangana_hyderabad          "GHMC OR HYDRAA OR "Hyderabad 
-   16 items  telangana_hyderabad          "Hyderabad rain OR flood OR tr
+   68 items  telangana_hyderabad          Telangana Today
+   99 items  telangana_hyderabad          "site:telanganatoday.com when:
+   49 items  telangana_hyderabad          "GHMC OR HYDRAA OR "Hyderabad 
+   22 items  telangana_hyderabad          "Hyderabad rain OR flood OR tr
    20 items  telangana_hyderabad          Times of India
    86 items  telangana_hyderabad          "site:siasat.com Hyderabad OR 
   100 items  telangana_hyderabad          "site:thehansindia.com Telanga
-   99 items  telangana_hyderabad          "site:deccanchronicle.com Hyde
-   56 items  telangana_hyderabad          "site:newindianexpress.com Tel
+  100 items  telangana_hyderabad          "site:deccanchronicle.com Hyde
+   43 items  telangana_hyderabad          "site:newindianexpress.com Tel
    40 items  telangana_hyderabad          The Siasat Daily
-   56 items  usa                          U.S.
+   51 items  usa                          U.S.
    10 items  usa                          NPR
-    8 items  usa                          NPR
+   10 items  usa                          NPR
   100 items  usa                          "Congress OR "White House" OR 
-   16 items  usa                          NYT > U.S. News
-    9 items  usa                          NYT > U.S. > Politics
-   29 items  usa                          Us
-    6 items  usa                          ABC News
-   20 items  usa                          NBC News Top Stories
-   13 items  usa                          PBS News Hour
+   18 items  usa                          NYT > U.S. News
+   15 items  usa                          NYT > U.S. > Politics
+   16 items  usa                          Us
+   11 items  usa                          ABC News
+   21 items  usa                          NBC News Top Stories
+   20 items  usa                          PBS News Hour
    15 items  usa                          TheHill.com Just In
-   25 items  usa                          "site:politico.com when:1d"
-   15 items  usa                          U.S. News Today on Fox News
+   79 items  usa                          "site:politico.com when:1d"
+   13 items  usa                          U.S. News Today on Fox News
   100 items  usa                          "site:apnews.com when:1d"
   100 items  usa                          "site:reuters.com US when:1d"
-   80 items  india_us_visa_trade          "H-1B OR USCIS OR "green card"
-    7 items  india_us_visa_trade          ""Express Entry" OR IRCC when:
-   67 items  india_us_visa_trade          "India US trade OR tariff OR "
-   58 items  india_us_visa_trade          "rupee dollar OR remittance wh
+   86 items  india_us_visa_trade          "H-1B OR USCIS OR "green card"
+    8 items  india_us_visa_trade          ""Express Entry" OR IRCC when:
+   75 items  india_us_visa_trade          "India US trade OR tariff OR "
+   62 items  india_us_visa_trade          "rupee dollar OR remittance wh
   100 items  india_us_visa_trade          "India exports OR imports when
-   17 items  world                        BBC
+   14 items  world                        BBC
    25 items  world                        Al Jazeera
-   36 items  world                        The Guardian
-    4 items  world                        DW
-   49 items  world                        The Hindu
-   24 items  world                        NYT > World News
-   19 items  world                        DW
-    7 items  world                        NPR
-   40 items  world                        The Independent World
-   14 items  world                        Euronews RSS
-    5 items  world                        RFI
+   26 items  world                        The Guardian
+    5 items  world                        DW
+   45 items  world                        The Hindu
+   44 items  world                        DW
+   45 items  world                        NYT > World News
+   17 items  world                        DW
+   10 items  world                        NPR
+   65 items  world                        The Independent World
+   23 items  world                        Euronews RSS
+    9 items  world                        RFI
     7 items  world                        World News
   100 items  world                        "site:reuters.com world when:1
   100 items  world                        "site:apnews.com world when:1d
-    7 items  global_economy               BBC
+    3 items  global_economy               BBC
+   59 items  global_economy               Business
   100 items  global_economy               "oil prices OR shipping OR san
    25 items  global_economy               DW
-    0 items  global_economy               Finance & economics
+    1 items  global_economy               Finance & economics
    10 items  global_economy               MarketWatch.com
-    9 items  global_economy               CNBC
-   18 items  global_economy               Bloomberg Markets
-    2 items  tech_ai                      Ars Technica
+   12 items  global_economy               CNBC
+   20 items  global_economy               Bloomberg Markets
+   94 items  global_economy               "site:wsj.com when:1d"
+    9 items  tech_ai                      Ars Technica
     2 items  tech_ai                      MIT Tech Review
     9 items  tech_ai                      Hacker News
-   38 items  tech_ai                      Technology
-    6 items  tech_ai                      The Verge
-    8 items  tech_ai                      TechCrunch
+   56 items  tech_ai                      Technology
+  100 items  tech_ai                      ""artificial intelligence" whe
+   10 items  tech_ai                      The Verge
+    9 items  tech_ai                      TechCrunch
    20 items  tech_ai                      Engadget
-   10 items  tech_ai                      WIRED
-    0 items  tech_ai                      404 Media
-    4 items  science_health_climate       ScienceDaily
-   57 items  science_health_climate       Science
-   46 items  science_health_climate       "ISRO OR monsoon when:2d"
-    0 items  science_health_climate       Science News
-    3 items  science_health_climate       New Scientist
-    5 items  science_health_climate       STAT
+   13 items  tech_ai                      WIRED
+    1 items  tech_ai                      404 Media
+    1 items  science_health_climate       ScienceDaily
+   55 items  science_health_climate       Science
+   69 items  science_health_climate       "ISRO OR monsoon when:2d"
+    1 items  science_health_climate       Science News
+    4 items  science_health_climate       New Scientist
+    4 items  science_health_climate       STAT
     0 items  science_health_climate       News (English)
     0 items  science_health_climate       Carbon Brief
-    0 items  science_health_climate       The Hindu
-    5 items  science_health_climate       Latest from Space.com
-    2 items  science_health_climate       NASA
+   11 items  science_health_climate       The Hindu
+    6 items  science_health_climate       Latest from Space.com
+    5 items  science_health_climate       NASA
    10 items  official                     RBI (official)
    30 items  official                     SEBI (official)
     0 items  official                     Federal Reserve (official)
-   23 items  official                     ""Bureau of Labor Statistics" 
+   48 items  official                     ""Bureau of Labor Statistics" 
    20 items  official                     PIB (official)
     0 items  official                     Press Releases
     0 items  official                     Press Releases
     0 items  official                     ECB
-   12 items  us_markets_economy           CNBC
-    2 items  us_markets_economy           CNBC
-   49 items  us_markets_economy           ""stock market" today S&P Nasd
-   44 items  jobs_tax_housing             "tech layoffs OR "tech jobs" O
-   94 items  jobs_tax_housing             ""income tax" OR "GST council"
-   25 items  jobs_tax_housing             ""mortgage rates" OR "home loa
-    6 items  canada                       Canada News
-    1 items  canada                       Business News
-   25 items  canada                       ""Bank of Canada" OR "Statisti
-   10 items  canada                       "IRCC OR "Express Entry" OR "s
-   44 items  canada                       "Canada housing OR rent OR "fe
+   11 items  official                     "site:whitehouse.gov when:1d"
+   19 items  us_markets_economy           CNBC
+    0 items  us_markets_economy           CNBC
+   37 items  us_markets_economy           ""stock market" today S&P Nasd
+   54 items  jobs_tax_housing             "tech layoffs OR "tech jobs" O
+   87 items  jobs_tax_housing             "IRS OR "capital gains tax" OR
+  100 items  jobs_tax_housing             ""income tax" OR "GST council"
+   54 items  jobs_tax_housing             ""mortgage rates" OR "home loa
+   16 items  canada                       Canada News
+    3 items  canada                       Business News
+   33 items  canada                       ""Bank of Canada" OR "Statisti
+   16 items  canada                       "IRCC OR "Express Entry" OR "s
+   78 items  canada                       "Canada housing OR rent OR "fe
    10 items  canada                       globalnews.ca
-   10 items  canada                       The Globe and Mail
-    4 items  canada                       National Post
-    1 items  canada                       Politics News
-   48 items  business_jobs                "earnings results OR "quarterl
-   35 items  business_jobs                "layoffs OR "job cuts" OR "hir
+   12 items  canada                       The Globe and Mail
+   10 items  canada                       National Post
+    2 items  canada                       Politics News
+  100 items  business_jobs                "earnings results OR "quarterl
+   72 items  business_jobs                "layoffs OR "job cuts" OR "hir
   100 items  business_jobs                "acquisition OR merger OR IPO 
-   16 items  business_jobs                ""remote work" OR "return to o
-   76 items  business_jobs                "IPO OR layoffs OR "quarterly 
-   25 items  personal_finance_housing     ""mortgage rates" OR "home pri
-   97 items  personal_finance_housing     ""credit card" OR 401k OR IRA 
-   63 items  personal_finance_housing     ""grocery prices" OR "food pri
-  100 items  personal_finance_housing     ""home loan" OR "FD rates" OR 
-    0 items  fact_check                   Alt News
-   40 items  fact_check                   ""fact check" viral OR mislead
-    3 items  fact_check                   FACTLY
-    2 items  fact_check                   Snopes.com
-    0 items  fact_check                   FactCheck.org  ! feed failed: https://www.therobotreport.com/feed/ (403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/)
-  ! feed failed: https://news.google.com/rss/search?q=site:anthropic.com+OR+Claude+Anthropic+when:1d&hl=en-US&gl=US&ceid=US:en (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:anthropic.com+OR+Claude+Anthropic+when:1d&hl=en-US&gl=US&ceid=US:en)
-  ! feed failed: https://news.google.com/rss/search?q=%22quantum+computing%22+OR+%22gene+editing%22+OR+CRISPR+OR+%22brain-computer+interface%22+OR+longevity+when:3d&hl=en-US&gl=US&ceid=US:en (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22quantum+computing%22+OR+%22gene+editing%22+OR+CRISPR+OR+%22brain-computer+interface%22+OR+longevity+when:3d&hl=en-US&gl=US&ceid=US:en)
-  ! feed failed: https://news.google.com/rss/search?q=site:timesofisrael.com+when:1d&hl=en-US&gl=US&ceid=US:en (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:timesofisrael.com+when:1d&hl=en-US&gl=US&ceid=US:en)
+   19 items  business_jobs                ""remote work" OR "return to o
+   68 items  business_jobs                "IPO OR layoffs OR "quarterly 
+   71 items  personal_finance_housing     ""mortgage rates" OR "home pri  ! feed failed: https://news.google.com/rss/search?q=%22home+loan%22+OR+%22FD+rates%22+OR+%22mutual+fund%22+OR+SIP+OR+%22income+tax%22+OR+insurance+when:2d&hl=en-IN&gl=IN&ceid=IN:en (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22home+loan%22+OR+%22FD+rates%22+OR+%22mutual+fund%22+OR+SIP+OR+%22income+tax%22+OR+insurance+when:2d&hl=en-IN&gl=IN&ceid=IN:en)
   ! feed failed: https://www.positive.news/feed/ (403 Client Error: Forbidden for url: https://www.positive.news/feed/)
-  ! feed failed: https://news.google.com/rss/search?q=site:renaissancecapital.com+IPO+when:3d&hl=en-US&gl=US&ceid=US:en (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:renaissancecapital.com+IPO+when:3d&hl=en-US&gl=US&ceid=US:en)
   [2m] ! Gemini gemini-3.8-flash busy (HTTP 503)
   [2m] ! Gemini gemini-3.8-flash busy (HTTP 503)
-  [2m] ! Gemini gemini-3.7-flash busy (HTTP 503)
-  [3m] ! Gemini gemini-3.6-flash busy (HTTP 503)
+  [3m] ! Gemini gemini-3.7-flash busy (HTTP 503)
   [6m] ! Gemini gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
   [6m] ! Gemini gemini-3.5-flash busy (HTTP 503)
-  [6m] ! Gemini gemini-3.5-flash busy (HTTP 503)
-  [7m] ! Gemini gemini-3.8-flash busy (HTTP 503)
-  [7m] ! Gemini gemini-3.8-flash busy (HTTP 503)
-  [7m] ! Gemini gemini-3.7-flash busy (HTTP 503)
-  [8m] ! Gemini gemini-3.7-flash busy (HTTP 503)
-  [8m] ! Gemini gemini-3.6-flash busy (HTTP 503)
-  [8m] ! Gemini gemini-3.6-flash busy (HTTP 503)
-  [8m] ! Gemini gemini-3.5-flash busy (HTTP 503)
-  [8m] ! Gemini gemini-3.5-flash busy (HTTP 503)
-  [11m] ! Gemini gemini-3.8-flash busy (HTTP 503)
-  [12m] ! Gemini gemini-3.8-flash busy (HTTP 503)
-  [15m] ! Gemini gemini-3.7-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
-  [15m] ! Gemini gemini-3.6-flash busy (HTTP 503)
-  [15m] ! Gemini gemini-3.6-flash busy (HTTP 503)
-  [15m] ! Gemini gemini-3.5-flash busy (HTTP 503)
-  [15m] ! Gemini gemini-3.5-flash busy (HTTP 503)
-  [16m] ! Gemini gemini-3.5-flash-lite busy (HTTP 503)
-  [16m] ! Gemini gemini-3.8-flash busy (HTTP 503)
-  [16m] ! Gemini gemini-3.8-flash busy (HTTP 503)
-  [16m] ! Gemini gemini-3.7-flash busy (HTTP 503)
-  [17m] ! Gemini gemini-3.7-flash busy (HTTP 503)
+  [10m] ! Gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
+  [13m] ! Gemini gemini-3.7-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
+  [13m] ! Gemini gemini-3.6-flash busy (HTTP 503)
+  [13m] ! Gemini gemini-3.6-flash busy (HTTP 503)
+  [13m] ! Gemini gemini-3.5-flash busy (HTTP 503)
   [17m] ! Gemini gemini-3.8-flash busy (HTTP 503)
-  [18m] ! Gemini gemini-3.8-flash busy (HTTP 503)
+  [17m] ! Gemini gemini-3.8-flash busy (HTTP 503)
+  [17m] ! Gemini gemini-3.7-flash busy (HTTP 503)
   [18m] ! Gemini gemini-3.7-flash busy (HTTP 503)
-  [21m] ! Gemini gemini-3.7-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
-  [24m] ! Gemini gemini-3.6-flash busy (HTTP 503)
 
+  100 items  personal_finance_housing     ""credit card" OR 401k OR IRA 
+   98 items  personal_finance_housing     ""grocery prices" OR "food pri
+    4 items  fact_check                   Alt News
+   45 items  fact_check                   ""fact check" viral OR mislead
+   42 items  fact_check                   ""fact check" viral OR fake OR
+    4 items  fact_check                   FACTLY
+    7 items  fact_check                   Snopes.com
+    1 items  fact_check                   FactCheck.org
   100 items  ai_robotics                  "OpenAI OR Anthropic OR "Googl
-   84 items  ai_robotics                  ""humanoid robot" OR "AI agent
-   40 items  ai_robotics                  ""AI regulation" OR "AI jobs" 
+   97 items  ai_robotics                  ""humanoid robot" OR "AI agent
+   60 items  ai_robotics                  ""AI regulation" OR "AI jobs" 
     3 items  ai_robotics                  TechCrunch
     0 items  ai_robotics                  IEEE Spectrum
-    3 items  ai_robotics                  The Verge
-    1 items  ai_robotics                  "site:venturebeat.com AI when:
-    7 items  ai_robotics                  The Decoder
+    7 items  ai_robotics                  The Verge
+    2 items  ai_robotics                  "site:venturebeat.com AI when:
+    8 items  ai_robotics                  The Decoder
     2 items  ai_robotics                  Feed
     0 items  ai_robotics                  OpenAI News
-    0 items  ai_robotics                  AI
-    1 items  ai_robotics                  Google DeepMind News
+    1 items  ai_robotics                  AI
+    0 items  ai_robotics                  Google DeepMind News
     0 items  ai_robotics                  Hugging Face
-    0 items  ai_robotics                  news
-    2 items  ai_robotics                  MarkTechPost
+    1 items  ai_robotics                  news
+    3 items  ai_robotics                  MarkTechPost
+    2 items  ai_robotics                  The Robot Report
     0 items  ai_robotics                  MIT News
+    0 items  ai_robotics                  "site:anthropic.com OR Claude 
   100 items  ai_robotics                  ""AI" India OR IndiaAI OR "AI 
   100 items  frontier_companies           "Tesla OR SpaceX OR Starship O
   100 items  chips_energy_future          "NVIDIA OR TSMC OR AMD OR Inte
-   50 items  chips_energy_future          "fusion OR "nuclear power" OR 
-   84 items  chips_energy_future          "NASA OR ISRO OR "Moon mission
-    5 items  world_regions                BBC
-    2 items  world_regions                BBC
+   80 items  chips_energy_future          "fusion OR "nuclear power" OR 
+   65 items  chips_energy_future          ""quantum computing" OR "gene 
+   96 items  chips_energy_future          "NASA OR ISRO OR "Moon mission
+    4 items  world_regions                BBC
+    0 items  world_regions                BBC
     3 items  world_regions                BBC
-    3 items  world_regions                BBC
-    1 items  world_regions                BBC
-   79 items  world_regions                "site:france24.com when:1d"
-    4 items  world_regions                UN News
+    4 items  world_regions                BBC
+   11 items  world_regions                BBC
+   77 items  world_regions                "site:france24.com when:1d"
+    6 items  world_regions                UN News
   100 items  world_regions                "Russia OR Ukraine OR Kazakhst
   100 items  world_regions                "Pakistan OR Bangladesh OR "Sr
    50 items  world_regions                News
-   28 items  world_regions                Hong Kong
-   20 items  world_regions                Latest News
+   20 items  world_regions                Hong Kong
+   18 items  world_regions                Latest News
    30 items  world_regions                Latest articles
+   95 items  world_regions                "site:timesofisrael.com when:1
    19 items  world_regions                "site:kyivindependent.com when
    25 items  world_regions                Dawn
-    9 items  world_regions                MercoPress
+    7 items  world_regions                MercoPress
    25 items  world_regions                Just In
-   14 items  world_regions                Africanews RSS
+   29 items  world_regions                Africanews RSS
   100 items  world_regions                "South Korea OR "North Korea" 
   100 items  world_regions                "Africa OR Nigeria OR Kenya OR
   100 items  world_regions                "Brazil OR Mexico OR Argentina
   100 items  world_regions                "Iran OR Israel OR Gaza OR "Sa
   100 items  world_regions                ""European Union" OR Germany O
-   73 items  students_visas_jobs          ""F-1 visa" OR OPT OR "STEM OP
-    4 items  students_visas_jobs          ""Express Entry" OR PGWP OR "s
-   15 items  students_visas_jobs          "layoffs OR hiring "data engin
-   38 items  scams_safety                 "scam OR fraud UPI OR WhatsApp
-   87 items  scams_safety                 ""scam alert" OR FTC OR "data 
-    5 items  scams_safety                 The Hacker News
+   81 items  students_visas_jobs          ""F-1 visa" OR OPT OR "STEM OP
+    9 items  students_visas_jobs          ""Express Entry" OR PGWP OR "s
+   18 items  students_visas_jobs          "layoffs OR hiring "data engin
+   25 items  scams_safety                 "scam OR fraud UPI OR WhatsApp
+   97 items  scams_safety                 ""scam alert" OR FTC OR "data 
+   17 items  scams_safety                 The Hacker News
     0 items  scams_safety                 Krebs on Security
-    3 items  scams_safety                 BleepingComputer
-   18 items  weather_disasters            GDACS RSS information
-   50 items  weather_disasters            "IMD alert OR cyclone OR flood
+   12 items  scams_safety                 BleepingComputer
+   30 items  weather_disasters            GDACS RSS information
+   53 items  weather_disasters            "IMD alert OR cyclone OR flood
   100 items  weather_disasters            "hurricane OR tornado OR blizz
   100 items  sports                       "India cricket OR BCCI OR "Tea
-   14 items  sports                       Cricket news from Cricinfo.com
-   36 items  sports                       BBC
+   13 items  sports                       Cricket news from Cricinfo.com
+   27 items  sports                       BBC
     6 items  good_news                    Good News Network
-   33 items  ipo                          "IPO "price band" OR "lot size
-   52 items  ipo                          "IPO "subscription status" OR 
-   54 items  ipo                          "IPO listing OR "listing gains
-   22 items  ipo                          "IPO GMP OR "grey market premi
-    8 items  ipo                          ""SME IPO" when:2d"
-   20 items  ipo                          "SEBI IPO approval OR DRHP OR 
-    8 items  ipo                          Economic Times
-    4 items  ipo                          ""prices IPO" OR "IPO priced" 
-   14 items  ipo                          ""files for IPO" OR "IPO filin
-    9 items  ipo                          "IPO debut Nasdaq OR NYSE OR "
-[0m] feeds downloaded (7077 items)
-[1m] duplicates merged (5414 stories)
-[1m] 7077 raw -> 614 items after dedupe/cap; 15 history events; memory 14,000 chars
-  [1m] brief prompt ~93,181 tokens
-  [7m] written by Gemini gemini-3.5-flash-lite
-  [9m] written by Gemini gemini-3.5-flash-lite
-  fact-check done (2 bullet(s) removed)
-  [9m] meta: {'REPORT_TYPE': 'MORNING', 'PODCAST_REQUIRED': 'TRUE', 'PODCAST_TOPICS': 'US Military Strikes on Cuba; US Chip Export Control Law Enacted; Singapore Charges Megaspeed in Nvidia Chip Diversion; Sheikh Hasina Denied Entry at Bangladesh Border; Telangana Gig Workers Welfare Board Launch', 'TOP_STORY_COUNT': '5', 'HIGH_IMPACT_STORY_COUNT': '4', 'URGENT_ALERT': 'TRUE', 'VERIFICATION_WARNINGS': 'NONE'}
-  [16m] written by Gemini gemini-3.5-flash-lite
-  script too short (1235 words, want 1900+); asking for the full version
-  [17m] written by Gemini gemini-3.6-flash
-  [25m] written by Gemini gemini-3.6-flash
-  script reviewed: 3538 -> 3212 words
-  en podcast script: 106 turns, 3212 words
+   22 items  ipo                          "IPO "price band" OR "lot size
+   67 items  ipo                          "IPO "subscription status" OR 
+   31 items  ipo                          "IPO listing OR "listing gains
+   31 items  ipo                          "IPO GMP OR "grey market premi
+    9 items  ipo                          ""SME IPO" when:2d"
+   27 items  ipo                          "SEBI IPO approval OR DRHP OR 
+    7 items  ipo                          Economic Times
+   10 items  ipo                          ""prices IPO" OR "IPO priced" 
+   19 items  ipo                          ""files for IPO" OR "IPO filin
+   22 items  ipo                          "IPO debut Nasdaq OR NYSE OR "
+    2 items  ipo                          "site:renaissancecapital.com I
+[0m] feeds downloaded (8298 items)
+[1m] duplicates merged (6525 stories)
+[1m] 8298 raw -> 615 items after dedupe/cap; 12 history events; memory 14,000 chars
+  [1m] brief prompt ~93,282 tokens
+  [7m] written by Gemini gemini-3.5-flash
+  [15m] written by Gemini gemini-3.5-flash
+  ! fact-check removed too much; keeping the draft
+  [15m] meta: {'REPORT_TYPE': 'MORNING', 'PODCAST_REQUIRED': 'TRUE', 'PODCAST_TOPICS': 'US Military Strikes Cuba Escalation; Anthropic Claude Desktop Tracking Backlash; India Bangladesh Hasina Border Standoff; US AI Chip Export Control Law; Indian Banking Bad Loans Multi Decade Low', 'TOP_STORY_COUNT': '5', 'HIGH_IMPACT_STORY_COUNT': '6', 'URGENT_ALERT': 'FALSE', 'VERIFICATION_WARNINGS': 'NONE'}
+  [17m] written by Gemini gemini-3.8-flash
+  [19m] written by Gemini gemini-3.6-flash
+  script reviewed: 3811 -> 3731 words
+  en podcast script: 115 turns, 3731 words
   voice library fields: ['accent', 'context', 'description', 'display_name', 'gender', 'id', 'language_code', 'persona', 'pitch', 'region_code', 'type']
   voice library for en-US: achernar (female, General American, prebuilt); achird (male, General American, prebuilt); algenib (male, General American, prebuilt); algieba (male, General American, prebuilt); alnilam (male, General American, prebuilt); aoede (female, General American, prebuilt); autonoe (female, General American, prebuilt); callirrhoe (female, General American, prebuilt); charon (male, General American, prebuilt); despina (female, General American, prebuilt); en-us-advisor-1 (female, Northwest, prebuilt); en-us-advisor-10 (female, West Coast, prebuilt); en-us-advisor-11 (female, West Coast, prebuilt); en-us-advisor-2 (female, Northwest, prebuilt); en-us-advisor-3 (female, East Coast, prebuilt); en-us-advisor-4 (male, Gulf Coast, prebuilt); en-us-advisor-5 (male, Inland Southern, prebuilt); en-us-advisor-6 (male, Gulf Coast, prebuilt); en-us-advisor-7 (male, Inland Southern, prebuilt); en-us-advisor-8 (male, Midwest, prebuilt)
-  voices: Gemini gemini-3.8-flash-tts {'JAKE': 'achird', 'EMMA': 'achernar'} (7 part(s))
-  chapters: Top stories 0:00, World 4:16, USA 5:27, India 9:07, Tech 14:12, Money 18:15, Wrap-up 20:45
-  world_brief_full podcast ready: 10.7 MB
+  voices: Gemini gemini-3.8-flash-tts {'JAKE': 'achird', 'EMMA': 'achernar'} (9 part(s))
+  chapters: Top stories 0:00, World 4:30, USA 7:24, India 10:52, Tech 15:16, Money 19:47, Wrap-up 23:30
+  world_brief_full podcast ready: 12.6 MB
   podcast feed updated: https://daily-world-brief.github.io/world-brief-podcast/feed.xml
   podcast site updated with 1 audio file(s)
   email sent (2 recipient(s))
-  story ledger: 6 stories updated
-  Telegram channel: 1 message (podcast + 1 full-news page(s) as buttons)
-  podcast key check: ok, expires in 293 days
+  story ledger: 5 stories updated
+  Telegram channel: 1 message (podcast + 2 full-news page(s) as buttons)
+  podcast key check: ok, expires in 292 days

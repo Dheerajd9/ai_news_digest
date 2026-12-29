@@ -2,7 +2,7 @@
 "entities": {
 "Donald Trump": {
 "first_seen": "2026-10-11",
-"count": 21,
+"count": 23,
 "stories": [
 "us-government-shutdown-averted",
 "india-us-trade-talks",
@@ -13,7 +13,7 @@
 "us-cuba-military-staging",
 "us-cuba-military-strike"
 ],
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "Ukraine": {
 "first_seen": "2026-10-11",
@@ -47,7 +47,7 @@
 },
 "Nvidia": {
 "first_seen": "2026-10-11",
-"count": 47,
+"count": 48,
 "stories": [
 "nvidia-southeast-asia-halt",
 "nvidia-congressional-hearing",
@@ -58,11 +58,11 @@
 "us-china-chip-export-bill",
 "singapore-megaspeed-chip-charges"
 ],
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "China": {
 "first_seen": "2026-10-11",
-"count": 11,
+"count": 12,
 "stories": [
 "kim-china-summit-bridge",
 "trilateral-us-china-russia-summit",
@@ -73,7 +73,7 @@
 "us-china-trade-truce",
 "us-china-chip-export-bill"
 ],
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "Saudi Arabia": {
 "first_seen": "2026-10-11",
@@ -224,18 +224,18 @@
 },
 "Anthropic": {
 "first_seen": "2026-10-12",
-"count": 55,
+"count": 56,
 "stories": [
-"anthropic-ipo-volatility",
 "anthropic-ipo-slump",
 "anthropic-crypto-flaw",
 "anthropic-india-lab",
 "anthropic-nasdaq-100",
 "us-states-ai-lawsuit",
 "anthropic-agent-deception",
-"openai-anthropic-agent-safety"
+"openai-anthropic-agent-safety",
+"anthropic-claude-privacy-backlash"
 ],
-"last_seen": "2026-12-27"
+"last_seen": "2026-12-29"
 },
 "Supreme Court of India": {
 "first_seen": "2026-10-12",
@@ -283,7 +283,7 @@
 },
 "Government of India": {
 "first_seen": "2026-10-14",
-"count": 116,
+"count": 117,
 "stories": [
 "us-h1b-stem-opt-audit",
 "hyderabad-vijayawada-highway-6lane",
@@ -294,7 +294,7 @@
 "smfg-yes-bank-acquisition",
 "india-industrial-growth-nov"
 ],
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "United States Government": {
 "first_seen": "2026-10-14",
@@ -410,15 +410,16 @@
 },
 "Tesla": {
 "first_seen": "2026-10-21",
-"count": 8,
+"count": 9,
 "stories": [
 "tesla-spacex-merger-talks",
 "tesla-cybertruck-sunset",
 "spacex-tesla-merger-talks",
 "tesla-spacex-merger-off",
-"spacex-tesla-merger"
+"spacex-tesla-merger",
+"tesla-door-handle-probe"
 ],
-"last_seen": "2026-12-20"
+"last_seen": "2026-12-29"
 },
 "SpaceX": {
 "first_seen": "2026-10-21",
@@ -437,18 +438,18 @@
 },
 "Elon Musk": {
 "first_seen": "2026-10-21",
-"count": 16,
+"count": 17,
 "stories": [
-"tesla-cybertruck-sunset",
 "spacex-tesla-merger-talks",
 "spacex-starship-upper-catch",
 "starlink-middle-east-conflict",
 "tesla-spacex-merger-off",
 "spacex-tesla-merger",
 "anthropic-agent-deception",
-"spacex-ukraine-starlink-throttling"
+"spacex-ukraine-starlink-throttling",
+"tesla-door-handle-probe"
 ],
-"last_seen": "2026-12-24"
+"last_seen": "2026-12-29"
 },
 "Reserve Bank of India": {
 "first_seen": "2026-10-23",
@@ -629,7 +630,7 @@
 },
 "US Congress": {
 "first_seen": "2026-11-02",
-"count": 31,
+"count": 32,
 "stories": [
 "india-us-trade-talks",
 "trilateral-us-china-russia-summit",
@@ -640,7 +641,7 @@
 "spacex-ukraine-starlink-throttling",
 "openai-rogue-agents"
 ],
-"last_seen": "2026-12-25"
+"last_seen": "2026-12-29"
 },
 "Democratic Party": {
 "first_seen": "2026-11-02",
@@ -766,7 +767,7 @@
 },
 "US Government": {
 "first_seen": "2026-11-15",
-"count": 67,
+"count": 68,
 "stories": [
 "iran-us-strike-pause",
 "us-china-trade-truce",
@@ -777,7 +778,7 @@
 "us-cuba-military-strike",
 "us-china-chip-export-bill"
 ],
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "NATO": {
 "first_seen": "2026-11-15",
@@ -976,22 +977,6 @@
 "canada-study-permit-cap"
 ],
 "last_seen": "2026-12-06"
-},
-"Adani Group": {
-"first_seen": "2026-12-07",
-"count": 1,
-"stories": [
-"invest-telangana-summit-2026"
-],
-"last_seen": "2026-12-07"
-},
-"Revanth Reddy": {
-"first_seen": "2026-12-07",
-"count": 1,
-"stories": [
-"invest-telangana-summit-2026"
-],
-"last_seen": "2026-12-07"
 },
 "Narendra Modi": {
 "first_seen": "2026-12-07",
@@ -1302,19 +1287,19 @@
 },
 "Sheikh Hasina": {
 "first_seen": "2026-12-26",
-"count": 4,
+"count": 5,
 "stories": [
 "sheikh-hasina-bangladesh-return"
 ],
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "Bangladesh Interim Govt": {
 "first_seen": "2026-12-26",
-"count": 4,
+"count": 5,
 "stories": [
 "sheikh-hasina-bangladesh-return"
 ],
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "Hezbollah": {
 "first_seen": "2026-12-27",
@@ -1326,12 +1311,12 @@
 },
 "Cuba": {
 "first_seen": "2026-12-27",
-"count": 3,
+"count": 4,
 "stories": [
 "us-cuba-military-staging",
 "us-cuba-military-strike"
 ],
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "Yes Bank": {
 "first_seen": "2026-12-27",
@@ -1354,17 +1339,35 @@
 {
 "text": "US military action -> Caribbean escalation -> regional oil and security risk",
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-29",
+"count": 2
+},
+{
+"text": "Hasina return attempt -> border security friction -> India-Bangladesh diplomatic tension",
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-29",
+"count": 2
+},
+{
+"text": "AI application autonomy -> background data collection -> user privacy backlash",
+"first_seen": "2026-12-29",
+"last_seen": "2026-12-29",
+"count": 1
+},
+{
+"text": "Semiconductor export restrictions -> Asian tech supply chains -> GPU export limits",
+"first_seen": "2026-12-29",
+"last_seen": "2026-12-29",
+"count": 1
+},
+{
+"text": "Automated door handle failure -> emergency safety risks -> federal recall risk",
+"first_seen": "2026-12-29",
+"last_seen": "2026-12-29",
 "count": 1
 },
 {
 "text": "Semiconductor export restrictions -> Asian tech stock volatility -> global supply chain shifts",
-"first_seen": "2026-12-28",
-"last_seen": "2026-12-28",
-"count": 1
-},
-{
-"text": "Hasina return attempt -> border security friction -> India-Bangladesh diplomatic tension",
 "first_seen": "2026-12-28",
 "last_seen": "2026-12-28",
 "count": 1
@@ -1691,24 +1694,6 @@
 "text": "Falling gas prices -> lower headline CPI -> central bank interest rate pause",
 "first_seen": "2026-12-15",
 "last_seen": "2026-12-15",
-"count": 1
-},
-{
-"text": "Multimodal AI capabilities -> desktop automation -> shift in software skills",
-"first_seen": "2026-12-15",
-"last_seen": "2026-12-15",
-"count": 1
-},
-{
-"text": "Food inflation spike -> CPI breaches 6% -> RBI rate cuts delayed -> EMIs stay high",
-"first_seen": "2026-12-14",
-"last_seen": "2026-12-14",
-"count": 1
-},
-{
-"text": "India-Canada CEPA finalized -> pressure on US -> expedited US-India trade negotiations",
-"first_seen": "2026-12-14",
-"last_seen": "2026-12-14",
 "count": 1
 }
 ]

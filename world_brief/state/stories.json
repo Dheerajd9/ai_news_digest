@@ -196,54 +196,6 @@
   ],
   "last_seen": "2026-12-20"
  },
- "israel-eisenkot-government": {
-  "first_seen": "2026-12-07",
-  "expectations": [
-   {
-    "date": "2026-12-07",
-    "text": "Knesset confidence vote this week"
-   },
-   {
-    "date": "2026-12-11",
-    "text": "Cabinet handover and diplomatic re-engagement with Washington"
-   },
-   {
-    "date": "2026-12-12",
-    "text": "Eisenkot White House visit to Washington"
-   },
-   {
-    "date": "2026-12-14",
-    "text": "Supreme Court panel appointment in coming days"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-07",
-    "event": "Eisenkot claims formation of new coalition government"
-   },
-   {
-    "date": "2026-12-11",
-    "event": "Eisenkot officially becomes Prime Minister"
-   },
-   {
-    "date": "2026-12-12",
-    "event": "Brent crude falls to $84.77 on de-escalation expectations"
-   },
-   {
-    "date": "2026-12-14",
-    "event": "Unanimous cabinet approval for state commission of inquiry"
-   }
-  ],
-  "title": "Israel Approves Independent State Inquiry Into October 7",
-  "status": "MAJOR CHANGE",
-  "stage": "IMPLEMENTED",
-  "summary": "The cabinet under Prime Minister Gadi Eisenkot voted unanimously to establish a state commission of inquiry into October 7 security failures.",
-  "open_questions": [
-   "Which judicial officials will the Supreme Court Chief Justice name to lead the inquiry panel?",
-   "Will former Prime Minister Benjamin Netanyahu comply with commission subpoenas?"
-  ],
-  "last_seen": "2026-12-14"
- },
  "us-h1b-wage-rule": {
   "first_seen": "2026-12-11",
   "expectations": [
@@ -360,77 +312,6 @@
    "Will passive index buying absorb incoming insider share lock-up expirations in February?"
   ],
   "last_seen": "2026-12-21"
- },
- "india-cpi-inflation-nov2026": {
-  "first_seen": "2026-12-14",
-  "expectations": [
-   {
-    "date": "2026-12-14",
-    "text": "RBI to keep repo rate unchanged at 6.00% or higher through Q1 2027"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-14",
-    "event": "November CPI officially prints at 6.17% breaching RBI ceiling"
-   }
-  ],
-  "title": "India Retail Inflation Hits 25-Month High of 6.17%",
-  "status": "MAJOR CHANGE",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "India's retail inflation rose to 6.17% in November as food inflation climbed to 9.04%, driven by a 117.8% spike in onion prices and pushing the index above the RBI's upper 6% threshold.",
-  "open_questions": [
-   "Will the RBI consider further policy tightening in early 2027?",
-   "How quickly will winter crop arrivals moderate vegetable price spikes?"
-  ],
-  "last_seen": "2026-12-14"
- },
- "uk-russia-energy-cyberattack": {
-  "first_seen": "2026-12-14",
-  "expectations": [
-   {
-    "date": "2026-12-14",
-    "text": "Burnham confronts Russian representatives during virtual G20 sessions"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-14",
-    "event": "UK sanctions FSB cyber unit over national power grid attack"
-   }
-  ],
-  "title": "UK Blames Russia for Energy Grid Cyberattack and Imposes Sanctions",
-  "status": "NEW",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "The UK officially attributed a June cyberattack on its energy infrastructure to Russia's FSB, sanctioning the responsible cyber unit and promising confrontation at the G20.",
-  "open_questions": [
-   "Will NATO allies issue coordinated counter-sanctions or joint cyber advisories?",
-   "What response will Russia give during G20 summit sessions?"
-  ],
-  "last_seen": "2026-12-14"
- },
- "china-gansu-earthquake": {
-  "first_seen": "2026-12-14",
-  "expectations": [
-   {
-    "date": "2026-12-14",
-    "text": "Completion of search and rescue operations within 72 hours"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-14",
-    "event": "Disaster declaration and nationwide emergency mobilization"
-   }
-  ],
-  "title": "Magnitude 5.8 Earthquake Kills Over 60 in Gansu, China",
-  "status": "NEW",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "A 5.8-magnitude earthquake struck China's Gansu province, killing at least 62 people and trapping dozens in freezing sub-zero conditions.",
-  "open_questions": [
-   "What is the final casualty count as rescue teams reach isolated mountain villages?"
-  ],
-  "last_seen": "2026-12-14"
  },
  "carlsberg-india-ipo": {
   "first_seen": "2026-12-14",
@@ -825,6 +706,10 @@
    {
     "date": "2026-12-28",
     "text": "Enforcement rules published by Commerce Department in early 2027"
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Commerce Department enforcement guidelines rollout on Jan 1"
    }
   ],
   "timeline": [
@@ -839,16 +724,20 @@
    {
     "date": "2026-12-28",
     "event": "Export control legislation becomes law without signature"
+   },
+   {
+    "date": "2026-12-29",
+    "event": "Export control legislation becomes law automatically"
    }
   ],
-  "title": "Trump Allows China AI Chip Export Bill to Become Law",
+  "title": "US Chip Export Control Law Takes Effect Without Trump Signature",
   "status": "MAJOR CHANGE",
   "stage": "EFFECTIVE",
-  "summary": "President Trump announced he will not sign the bipartisan Export Controls Modernisation Act but will allow it to become law, enforcing strict limits on AI chip sales to China.",
+  "summary": "The Export Controls Modernisation Act became law without President Trump's signature, permanently restricting advanced AI chip sales to China starting January 1.",
   "open_questions": [
-   "What specific licensing waivers will the Commerce Department grant?"
+   "What specific licensing exceptions will the Commerce Department issue?"
   ],
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "spacex-starship-catch": {
   "first_seen": "2026-12-22",
@@ -1311,6 +1200,10 @@
    {
     "date": "2026-12-28",
     "text": "Continued political demonstrations and border security enforcement"
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Protest siege outside Indian High Commission on Dec 31"
    }
   ],
   "timeline": [
@@ -1329,16 +1222,20 @@
    {
     "date": "2026-12-28",
     "event": "Border entry blocked by Bangladeshi authorities"
+   },
+   {
+    "date": "2026-12-29",
+    "event": "Bangladesh summons Indian High Commissioner in Dhaka"
    }
   ],
-  "title": "Sheikh Hasina Denied Entry at Bangladesh Border",
+  "title": "Bangladesh Summons Indian Envoy Over Hasina Border Standoff",
   "status": "DEVELOPING",
   "stage": "ONGOING/NEGOTIATIONS/COURT CASE/CONFLICT",
-  "summary": "Ousted former Bangladesh PM Sheikh Hasina reached the Indian border at Petrapole but was denied entry by Bangladeshi authorities and escorted back by Indian security.",
+  "summary": "Bangladesh summoned India's ambassador following ousted PM Sheikh Hasina's attempt to return across the land border, while India clarified she entered legally at Bangladesh's original request.",
   "open_questions": [
-   "Will Hasina attempt further border crossings next month?"
+   "Will Hasina attempt another border entry attempt?"
   ],
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "kalpakkam-pfbr-criticality": {
   "first_seen": "2026-12-26",
@@ -1448,23 +1345,31 @@
    {
     "date": "2026-12-28",
     "text": "Congressional hearings on executive war powers in early 2027"
+   },
+   {
+    "date": "2026-12-29",
+    "text": "UN Security Council emergency meeting debate"
    }
   ],
   "timeline": [
    {
     "date": "2026-12-28",
     "event": "Airstrikes launched against Havana naval facility"
+   },
+   {
+    "date": "2026-12-29",
+    "event": "Predawn airstrikes launched on Cuban naval facilities"
    }
   ],
-  "title": "US Military Launches Airstrikes on Cuba",
-  "status": "NEW",
+  "title": "US Launches Military Strikes on Cuba",
+  "status": "MAJOR CHANGE",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "President Trump announced predawn US military airstrikes targeting a naval shipyard and military facility in Cuba linked to an alleged drone and missile program.",
+  "summary": "The US military launched predawn airstrikes on Cuban naval shipyards and military sites targeting alleged drone and missile capabilities, drawing widespread international condemnation and disrupting Caribbean air travel.",
   "open_questions": [
-   "Will Congress pass resolutions restricting further military action?",
-   "How will Havana's allies respond diplomatically?"
+   "Will the UN Security Council pass a resolution condemning the strikes?",
+   "How will Cuba's diplomatic allies respond?"
   ],
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "singapore-megaspeed-chip-charges": {
   "first_seen": "2026-12-28",
@@ -1534,5 +1439,51 @@
    "What funding mechanisms will support the welfare board benefits?"
   ],
   "last_seen": "2026-12-28"
+ },
+ "anthropic-claude-privacy-backlash": {
+  "first_seen": "2026-12-29",
+  "expectations": [
+   {
+    "date": "2026-12-29",
+    "text": "Increased regulatory scrutiny on AI desktop software data collection"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-29",
+    "event": "Anthropic quietly removes Claude desktop tracking feature"
+   }
+  ],
+  "title": "Anthropic Pulls Desktop Device Scanner After User Outrage",
+  "status": "NEW",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "Anthropic removed a hidden desktop system scanner feature from its Claude application following widespread user privacy backlash and subscription cancellations.",
+  "open_questions": [
+   "Will US or EU privacy regulators launch formal investigations into Anthropic?"
+  ],
+  "last_seen": "2026-12-29"
+ },
+ "tesla-door-handle-probe": {
+  "first_seen": "2026-12-29",
+  "expectations": [
+   {
+    "date": "2026-12-29",
+    "text": "NHTSA technical findings and potential safety recall directives"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-29",
+    "event": "NHTSA widens safety probe to 3.7 million vehicles"
+   }
+  ],
+  "title": "NHTSA Expands Tesla Door Handle Safety Investigation",
+  "status": "NEW",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "US auto safety regulators expanded their investigation into Tesla electronic door handle failures during emergency situations to cover 3.7 million vehicles.",
+  "open_questions": [
+   "Will NHTSA force a hardware recall for Tesla electronic handles?"
+  ],
+  "last_seen": "2026-12-29"
  }
 }
