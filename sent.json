@@ -1,56 +1,6 @@
 {
  "sent": [
   {
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-   "title": "Claude is refusing to do a ton of math now",
-   "at": "2026-12-24T13:11:36+00:00"
-  },
-  {
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "at": "2026-12-24T13:11:36+00:00"
-  },
-  {
-   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "title": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019",
-   "at": "2026-12-24T13:11:36+00:00"
-  },
-  {
-   "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-   "at": "2026-12-24T13:11:36+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
-   "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
-   "at": "2026-12-24T13:11:36+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-   "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-   "at": "2026-12-25T13:14:26+00:00"
-  },
-  {
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-   "title": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019",
-   "at": "2026-12-25T13:14:26+00:00"
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNNHlqMVdLdENVQWNyOTc2ZjB1SGRvVE1IRktLSEpPbnN0VUh5d1lFMEdaaW03ZWNubjNubFJjbVM0WG5aZ2VkdnRZeVdoR01WSjR1YVpLd2VwYlUwRWFNRC1UUjRReXJsNVFsV3BweTcwcWw0TjFBcnZCOXlrWTBTOTFIdzNEdktoSnNXeXhuRURLRUk2YXlLOERCSm5Xd2k3ZTl6Nkp2d3U5Z0pqTi13MFJiZlEtVGlEOEdXOVJjRnBrUjJCTHFOR0dHNS1FazkzbFloa29qM2hsVlNiWHlZQkJ6YzlDQXNibExRemtXcmpXUTd2cWJoOFdTdlFlUzcyVnJkQWJwd1pvODVnM3lzQ2twVQ?oc=5",
-   "title": "Amazon discussing potential tie-ins with Meta, OpenAI to allow AI agents to recommend products from its catalogue - FT",
-   "at": "2026-12-25T13:14:26+00:00"
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMmVVcGE1azhHYlZZbENjNHJzbG0xQUgzbldUZmxLeDFNVndhZWRISFN2LXZxTEZvWFpibjh2YUtDcjZZVU1aZVF6M2hGNml1dWVSS29QelphcUFOdThOUzV4ak5kOGpPMGFDY0ZLTl9zM3FvMm9jMHlqMkVzNE9ZT2ItdHhTWlJRV3gyQk01cnlEaVBtdUFEWEhidkVlSDBGT3lWMmpHVUFSNjRuczlzeG9R?oc=5",
-   "title": "OpenAI Resumed the AI Model\u2019s Operation After the Incident Involving the Agents\u2019 \u201cWedding\u201d",
-   "at": "2026-12-25T13:14:26+00:00"
-  },
-  {
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-   "title": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
-   "at": "2026-12-25T13:14:26+00:00"
-  },
-  {
    "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
    "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
    "at": "2026-12-26T13:16:09+00:00"
@@ -149,6 +99,31 @@
    "link": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
    "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
    "at": "2026-12-29T13:15:02+00:00"
+  },
+  {
+   "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+   "at": "2026-12-30T14:12:31+00:00"
+  },
+  {
+   "link": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+   "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+   "at": "2026-12-30T14:12:31+00:00"
+  },
+  {
+   "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "at": "2026-12-30T14:12:31+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+   "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+   "at": "2026-12-30T14:12:31+00:00"
+  },
+  {
+   "link": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+   "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+   "at": "2026-12-30T14:12:31+00:00"
   }
  ]
 }
