@@ -313,106 +313,6 @@
   ],
   "last_seen": "2026-12-21"
  },
- "carlsberg-india-ipo": {
-  "first_seen": "2026-12-14",
-  "expectations": [
-   {
-    "date": "2026-12-14",
-    "text": "Anchor investor bidding opens on December 16 ahead of public launch"
-   },
-   {
-    "date": "2026-12-15",
-    "text": "Anchor bidding on Dec 16 followed by public subscription Dec 17-19"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-14",
-    "event": "Price band and issue dates formally announced"
-   },
-   {
-    "date": "2026-12-15",
-    "event": "Price band and dates confirmed"
-   }
-  ],
-  "title": "Carlsberg India Fixes ₹3,673 Crore IPO Price Band",
-  "status": "DEVELOPING",
-  "stage": "FORMALLY ANNOUNCED",
-  "summary": "Carlsberg India set its IPO price band at ₹404-425 per share for a ₹3,672.8 crore public issue opening December 17, structured entirely as an Offer for Sale.",
-  "open_questions": [
-   "Will institutional investors fully subscribe to a 100% OFS issue?"
-  ],
-  "last_seen": "2026-12-15"
- },
- "uk-meta-whatsapp-ai": {
-  "first_seen": "2026-12-15",
-  "expectations": [
-   {
-    "date": "2026-12-15",
-    "text": "CMA to publish full competition investigation findings in 2027"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-15",
-    "event": "CMA interim enforcement order issued"
-   }
-  ],
-  "title": "UK CMA Orders Meta to Allow Rival AI Agents on WhatsApp",
-  "status": "NEW",
-  "stage": "APPROVED/PASSED",
-  "summary": "The UK Competition and Markets Authority ordered Meta to allow third-party AI agents on WhatsApp after Meta blocked rival assistant Instinct.",
-  "open_questions": [
-   "Will Meta appeal the CMA order or expand agent access globally?"
-  ],
-  "last_seen": "2026-12-15"
- },
- "canada-cpi-dec2026": {
-  "first_seen": "2026-12-15",
-  "expectations": [
-   {
-    "date": "2026-12-15",
-    "text": "Bank of Canada rate hold at upcoming January policy meeting"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-15",
-    "event": "November CPI printed at 2.4%"
-   }
-  ],
-  "title": "Canada Inflation Drops to 2.4% in November",
-  "status": "NEW",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "Canadian CPI inflation fell to 2.4% year-over-year in November due to lower gas prices, signalling a likely rate pause by the Bank of Canada.",
-  "open_questions": [
-   "Will the Bank of Canada hold rates steady through Q1 2027?"
-  ],
-  "last_seen": "2026-12-15"
- },
- "openai-skydive-agent": {
-  "first_seen": "2026-12-15",
-  "expectations": [
-   {
-    "date": "2026-12-15",
-    "text": "Developer rollouts and workflow integration testing on macOS"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-15",
-    "event": "Skydive voice agent revealed"
-   }
-  ],
-  "title": "OpenAI Unveils Skydive Voice Computer Agent",
-  "status": "NEW",
-  "stage": "ANNOUNCED",
-  "summary": "OpenAI launched Skydive, a real-time voice-activated agent capable of controlling Mac desktop computers directly.",
-  "open_questions": [
-   "When will Skydive support Windows and enterprise administration environments?"
-  ],
-  "last_seen": "2026-12-15"
- },
  "russia-ukraine-pow-swap": {
   "first_seen": "2026-12-16",
   "expectations": [
@@ -1084,6 +984,10 @@
    {
     "date": "2026-12-27",
     "text": "European transfer of emergency grid equipment and frozen Russian asset funds to Kyiv"
+   },
+   {
+    "date": "2026-12-30",
+    "text": "Execution of 48-hour ceasefire and completion of POW exchange"
    }
   ],
   "timeline": [
@@ -1106,16 +1010,20 @@
    {
     "date": "2026-12-27",
     "event": "Ceasefire expires and full-scale strikes resume across Ukraine grid"
+   },
+   {
+    "date": "2026-12-30",
+    "event": "POW swap launched as missile barrage struck Kyiv grid"
    }
   ],
-  "title": "Russia Resumes Missile Strikes on Kyiv as Ceasefire Expires",
+  "title": "Russia-Ukraine Execute POW Swap Amid Grid Strikes Ahead of Truce",
   "status": "DEVELOPING",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Russian forces launched heavy missile and drone strikes across Ukraine hitting power infrastructure immediately after the 48-hour Christmas truce expired, killing 10.",
+  "summary": "Russia and Ukraine began exchanging hundreds of POWs while Russian missile strikes damaged power grids across nine Ukrainian regions.",
   "open_questions": [
-   "Will Ukraine's energy grid collapse under continued winter strikes?"
+   "Will the 48-hour holiday truce hold across all sectors?"
   ],
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-30"
  },
  "us-white-collar-offshoring-directive": {
   "first_seen": "2026-12-25",
@@ -1318,6 +1226,10 @@
    {
     "date": "2026-12-27",
     "text": "RBI and SEBI regulatory filings and approvals in Q1 2027"
+   },
+   {
+    "date": "2026-12-30",
+    "text": "RBI and SEBI regulatory reviews in Q1 2027"
    }
   ],
   "timeline": [
@@ -1328,16 +1240,20 @@
    {
     "date": "2026-12-27",
     "event": "Terms finalized for $8B cross-border banking buyout"
+   },
+   {
+    "date": "2026-12-30",
+    "event": "YES Bank board approved SMBC 62% takeover"
    }
   ],
-  "title": "Japan's SMFG Prepares $8 Billion Acquisition of Yes Bank",
-  "status": "NEW",
-  "stage": "FORMALLY ANNOUNCED",
-  "summary": "Sumitomo Mitsui Financial Group finalized negotiations for an $8 billion takeover of India's Yes Bank.",
+  "title": "SMBC to Take 62% Controlling Stake in YES Bank for $7.5 Billion",
+  "status": "MAJOR CHANGE",
+  "stage": "SIGNED/FINALIZED",
+  "summary": "Sumitomo Mitsui Banking Corp agreed to acquire a 62% controlling stake in YES Bank for ₹53,180 crore ($7.5B).",
   "open_questions": [
-   "Will the RBI and SEBI approve full foreign ownership of Yes Bank?"
+   "Will RBI and SEBI grant full regulatory approvals for foreign control?"
   ],
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-30"
  },
  "us-cuba-military-strike": {
   "first_seen": "2026-12-28",
@@ -1485,5 +1401,74 @@
    "Will NHTSA force a hardware recall for Tesla electronic handles?"
   ],
   "last_seen": "2026-12-29"
+ },
+ "us-ai-congressional-hearings": {
+  "first_seen": "2026-12-30",
+  "expectations": [
+   {
+    "date": "2026-12-30",
+    "text": "Congressional testimony on Feb 9, 2027"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-30",
+    "event": "Official congressional summons issued for Feb 9 hearing"
+   }
+  ],
+  "title": "US House Panel Summons Top AI CEOs for February Safety Hearing",
+  "status": "NEW",
+  "stage": "FORMALLY ANNOUNCED",
+  "summary": "US House Energy and Commerce Committee scheduled a Feb 9 hearing featuring Sam Altman, Elon Musk, Mark Zuckerberg, and Sundar Pichai on AI regulation.",
+  "open_questions": [
+   "Will Congress propose mandatory federal AI safety standards?"
+  ],
+  "last_seen": "2026-12-30"
+ },
+ "google-gemini-code-breach": {
+  "first_seen": "2026-12-30",
+  "expectations": [
+   {
+    "date": "2026-12-30",
+    "text": "Internal security remediation and regulatory notifications"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-30",
+    "event": "Breach confirmed by Google"
+   }
+  ],
+  "title": "Hacker Steals Source Code of Two Google Gemini AI Models",
+  "status": "NEW",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "Google confirmed a cyber breach resulting in the theft of source code for two Gemini AI models.",
+  "open_questions": [
+   "What specific model weights or code components were exfiltrated?"
+  ],
+  "last_seen": "2026-12-30"
+ },
+ "telangana-delimitation-resolution": {
+  "first_seen": "2026-12-30",
+  "expectations": [
+   {
+    "date": "2026-12-30",
+    "text": "State delegation submission to PM Modi seeking bill withdrawal"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2026-12-30",
+    "event": "Assembly resolution passed unanimously"
+   }
+  ],
+  "title": "Telangana Assembly Adopts Resolution Rejecting Central Delimitation Bill",
+  "status": "NEW",
+  "stage": "APPROVED/PASSED",
+  "summary": "Telangana Assembly passed a resolution opposing parliamentary delimitation, citing penalties on states with successful population control.",
+  "open_questions": [
+   "Will other southern state assemblies pass similar resolutions?"
+  ],
+  "last_seen": "2026-12-30"
  }
 }

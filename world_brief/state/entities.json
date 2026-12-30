@@ -17,7 +17,7 @@
 },
 "Ukraine": {
 "first_seen": "2026-10-11",
-"count": 16,
+"count": 17,
 "stories": [
 "russia-diesel-sanctions",
 "starlink-ukraine-throttling",
@@ -28,11 +28,11 @@
 "spacex-ukraine-starlink-throttling",
 "russia-ukraine-christmas-truce"
 ],
-"last_seen": "2026-12-27"
+"last_seen": "2026-12-30"
 },
 "Russia": {
 "first_seen": "2026-10-11",
-"count": 18,
+"count": 19,
 "stories": [
 "melania-ukraine-ceasefire",
 "us-ukraine-donbas-nato-proposal",
@@ -43,7 +43,7 @@
 "serbia-factory-explosion",
 "russia-ukraine-christmas-truce"
 ],
-"last_seen": "2026-12-27"
+"last_seen": "2026-12-30"
 },
 "Nvidia": {
 "first_seen": "2026-10-11",
@@ -148,7 +148,7 @@
 },
 "RBI": {
 "first_seen": "2026-10-12",
-"count": 23,
+"count": 24,
 "stories": [
 "india-stock-market-rally",
 "sebi-pre-ipo-exchange",
@@ -159,7 +159,7 @@
 "india-market-oil-slide",
 "smfg-yes-bank-acquisition"
 ],
-"last_seen": "2026-12-27"
+"last_seen": "2026-12-30"
 },
 "Brent Crude": {
 "first_seen": "2026-10-12",
@@ -198,29 +198,30 @@
 },
 "Meta": {
 "first_seen": "2026-10-12",
-"count": 6,
+"count": 7,
 "stories": [
 "meta-muse-wonder",
 "meta-new-mexico-penalty",
 "sebi-whatsapp-scam-alert",
-"uk-meta-whatsapp-ai"
+"uk-meta-whatsapp-ai",
+"us-ai-congressional-hearings"
 ],
-"last_seen": "2026-12-15"
+"last_seen": "2026-12-30"
 },
 "OpenAI": {
 "first_seen": "2026-10-12",
-"count": 33,
+"count": 34,
 "stories": [
-"anthropic-crypto-flaw",
 "telangana-invest-summit",
 "ai-agent-interoperability-standards",
 "openai-gpt-astra-revenue",
 "openai-skydive-agent",
 "us-states-ai-lawsuit",
 "openai-rogue-agents",
-"openai-anthropic-agent-safety"
+"openai-anthropic-agent-safety",
+"us-ai-congressional-hearings"
 ],
-"last_seen": "2026-12-27"
+"last_seen": "2026-12-30"
 },
 "Anthropic": {
 "first_seen": "2026-10-12",
@@ -283,18 +284,18 @@
 },
 "Government of India": {
 "first_seen": "2026-10-14",
-"count": 117,
+"count": 118,
 "stories": [
-"us-h1b-stem-opt-audit",
 "hyderabad-vijayawada-highway-6lane",
 "us-white-collar-offshoring-directive",
 "quest-global-straive-ipo",
 "sheikh-hasina-bangladesh-return",
 "kalpakkam-pfbr-criticality",
 "smfg-yes-bank-acquisition",
-"india-industrial-growth-nov"
+"india-industrial-growth-nov",
+"telangana-delimitation-resolution"
 ],
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-30"
 },
 "United States Government": {
 "first_seen": "2026-10-14",
@@ -410,16 +411,17 @@
 },
 "Tesla": {
 "first_seen": "2026-10-21",
-"count": 9,
+"count": 10,
 "stories": [
 "tesla-spacex-merger-talks",
 "tesla-cybertruck-sunset",
 "spacex-tesla-merger-talks",
 "tesla-spacex-merger-off",
 "spacex-tesla-merger",
-"tesla-door-handle-probe"
+"tesla-door-handle-probe",
+"us-ai-congressional-hearings"
 ],
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-30"
 },
 "SpaceX": {
 "first_seen": "2026-10-21",
@@ -471,7 +473,7 @@
 },
 "Telangana Government": {
 "first_seen": "2026-10-24",
-"count": 17,
+"count": 18,
 "stories": [
 "telangana-drought-response",
 "bayes-cyclone-alert-2026",
@@ -479,9 +481,10 @@
 "telangana-nipah-alert",
 "hyderabad-metro-state-takeover",
 "hyderabad-vijayawada-highway-6lane",
-"telangana-gig-workers-board"
+"telangana-gig-workers-board",
+"telangana-delimitation-resolution"
 ],
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-30"
 },
 "FPI": {
 "first_seen": "2026-10-25",
@@ -539,15 +542,17 @@
 },
 "Google": {
 "first_seen": "2026-10-28",
-"count": 7,
+"count": 9,
 "stories": [
 "openai-google-tpu-deal",
 "alphabet-earnings-miss",
 "anthropic-ipo-prep",
 "anthropic-crypto-flaw",
-"google-ftc-ai-settlement"
+"google-ftc-ai-settlement",
+"us-ai-congressional-hearings",
+"google-gemini-code-breach"
 ],
-"last_seen": "2026-12-17"
+"last_seen": "2026-12-30"
 },
 "Alphabet": {
 "first_seen": "2026-10-29",
@@ -630,18 +635,18 @@
 },
 "US Congress": {
 "first_seen": "2026-11-02",
-"count": 32,
+"count": 33,
 "stories": [
-"india-us-trade-talks",
 "trilateral-us-china-russia-summit",
 "nvidia-congressional-hearing",
 "us-government-shutdown-averted",
 "us-epstein-files-veto",
 "us-china-chip-export-bill",
 "spacex-ukraine-starlink-throttling",
-"openai-rogue-agents"
+"openai-rogue-agents",
+"us-ai-congressional-hearings"
 ],
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-30"
 },
 "Democratic Party": {
 "first_seen": "2026-11-02",
@@ -1333,9 +1338,55 @@
 "smfg-yes-bank-acquisition"
 ],
 "last_seen": "2026-12-27"
+},
+"SMBC": {
+"first_seen": "2026-12-30",
+"count": 1,
+"stories": [
+"smfg-yes-bank-acquisition"
+],
+"last_seen": "2026-12-30"
+},
+"YES Bank": {
+"first_seen": "2026-12-30",
+"count": 1,
+"stories": [
+"smfg-yes-bank-acquisition"
+],
+"last_seen": "2026-12-30"
 }
 },
 "connections": [
+{
+"text": "Foreign direct investment -> Indian banking recapitalization -> credit expansion",
+"first_seen": "2026-12-30",
+"last_seen": "2026-12-30",
+"count": 1
+},
+{
+"text": "Energy grid strikes -> winter heating loss -> civilian emergency",
+"first_seen": "2026-12-30",
+"last_seen": "2026-12-30",
+"count": 1
+},
+{
+"text": "AI safety concerns -> federal legislative scrutiny -> model compliance rules",
+"first_seen": "2026-12-30",
+"last_seen": "2026-12-30",
+"count": 1
+},
+{
+"text": "Model code theft -> IP exposure -> cybersecurity risk",
+"first_seen": "2026-12-30",
+"last_seen": "2026-12-30",
+"count": 1
+},
+{
+"text": "Delimitation proposal -> southern political pushback -> federal consensus challenge",
+"first_seen": "2026-12-30",
+"last_seen": "2026-12-30",
+"count": 1
+},
 {
 "text": "US military action -> Caribbean escalation -> regional oil and security risk",
 "first_seen": "2026-12-28",
@@ -1664,36 +1715,6 @@
 "text": "AI public safety fears -> state legal action -> friction with federal deregulation",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-16",
-"count": 1
-},
-{
-"text": "Administrative visa squeeze -> slower petition processing -> corporate filing adjustments",
-"first_seen": "2026-12-16",
-"last_seen": "2026-12-16",
-"count": 1
-},
-{
-"text": "Consumer spending growth -> Indian primary market boom -> multinational subsidiary listings",
-"first_seen": "2026-12-14",
-"last_seen": "2026-12-15",
-"count": 2
-},
-{
-"text": "Trade deal -> 97% tariff elimination -> Indian textile/MSME export boost",
-"first_seen": "2026-12-13",
-"last_seen": "2026-12-15",
-"count": 3
-},
-{
-"text": "Interoperability mandate -> open AI competition -> desktop and mobile agent adoption",
-"first_seen": "2026-12-15",
-"last_seen": "2026-12-15",
-"count": 1
-},
-{
-"text": "Falling gas prices -> lower headline CPI -> central bank interest rate pause",
-"first_seen": "2026-12-15",
-"last_seen": "2026-12-15",
 "count": 1
 }
 ]
