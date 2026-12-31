@@ -313,54 +313,6 @@
   ],
   "last_seen": "2026-12-21"
  },
- "russia-ukraine-pow-swap": {
-  "first_seen": "2026-12-16",
-  "expectations": [
-   {
-    "date": "2026-12-16",
-    "text": "Completion of all planned prisoner releases over coming days"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-16",
-    "event": "Largest POW swap begins in Belarus"
-   }
-  ],
-  "title": "Russia and Ukraine Begin Historic 3,404 Prisoner Exchange",
-  "status": "MAJOR CHANGE",
-  "stage": "REAL-WORLD EFFECT",
-  "summary": "Russia and Ukraine began their largest prisoner swap of the war in Belarus, releasing 500 troops each side toward a 3,404 total goal under US observation.",
-  "open_questions": [
-   "Will all 3,404 planned prisoner releases complete without disruption?",
-   "Will diplomatic channels in Belarus expand into broader ceasefire talks?"
-  ],
-  "last_seen": "2026-12-16"
- },
- "us-states-ai-lawsuit": {
-  "first_seen": "2026-12-16",
-  "expectations": [
-   {
-    "date": "2026-12-16",
-    "text": "Initial court hearings on motion to dismiss in early 2027"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-16",
-    "event": "First coordinated state lawsuits against frontier AI training"
-   }
-  ],
-  "title": "Five US States Sue OpenAI and Anthropic to Halt Model Training",
-  "status": "NEW",
-  "stage": "COURT CASE",
-  "summary": "Attorneys general in five US states filed lawsuits against OpenAI, Anthropic, and other AI companies alleging ultrahazardous activity and seeking training injunctions.",
-  "open_questions": [
-   "Will a state judge grant a preliminary injunction halting AI cluster training?",
-   "Will the federal government intervene to challenge state jurisdiction over AI?"
-  ],
-  "last_seen": "2026-12-16"
- },
  "hyderabad-metro-state-takeover": {
   "first_seen": "2026-12-16",
   "expectations": [
@@ -791,14 +743,14 @@
     "event": "SEBI board approves SME IPO and FPI disclosure reforms"
    }
   ],
-  "title": "SEBI Cuts SME IPO Application Size to Rs 1 Lakh and Eases FPI Norms",
-  "status": "NEW",
+  "title": "SEBI Cuts SME IPO Minimum Application Size to ₹1 Lakh",
+  "status": "MAJOR CHANGE",
   "stage": "APPROVED/PASSED",
-  "summary": "SEBI overhauled SME IPO rules by halving the minimum application size to ₹1 lakh and raising allottee requirements, while scrapping additional disclosure rules for Foreign Portfolio Investors.",
+  "summary": "SEBI formally notified new regulations halving the minimum SME IPO application size from ₹2 lakh to ₹1 lakh while tightening promoter lock-ins.",
   "open_questions": [
-   "Will smaller retail application sizes increase retail participation in SME IPOs?"
+   "Will smaller lot sizes significantly boost retail participation in SME listings?"
   ],
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-31"
  },
  "us-china-trade-truce": {
   "first_seen": "2026-12-24",
@@ -1016,14 +968,14 @@
     "event": "POW swap launched as missile barrage struck Kyiv grid"
    }
   ],
-  "title": "Russia-Ukraine Execute POW Swap Amid Grid Strikes Ahead of Truce",
+  "title": "Russia and Ukraine Begin 48-Hour New Year Ceasefire and 700-POW Swap",
   "status": "DEVELOPING",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Russia and Ukraine began exchanging hundreds of POWs while Russian missile strikes damaged power grids across nine Ukrainian regions.",
+  "summary": "Russia and Ukraine enacted a two-day New Year ceasefire and exchanged 700 prisoners of war (350 each) in a US-brokered agreement.",
   "open_questions": [
-   "Will the 48-hour holiday truce hold across all sectors?"
+   "Will the 48-hour holiday truce hold until Friday evening?"
   ],
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "us-white-collar-offshoring-directive": {
   "first_seen": "2026-12-25",
@@ -1470,5 +1422,45 @@
    "Will other southern state assemblies pass similar resolutions?"
   ],
   "last_seen": "2026-12-30"
+ },
+ "us-iran-tensions": {
+  "first_seen": "2026-12-31",
+  "expectations": [],
+  "timeline": [],
+  "title": "US Weighs Iran Strikes as Crude Oil Spikes 6%",
+  "status": "DEVELOPING",
+  "stage": "REAL-WORLD EFFECT",
+  "summary": "Crude oil jumped over 5.6% after reports emerged that President Trump is considering military strikes on Iran following Houthi attacks in Saudi Arabia and naval mine explosions in the Strait of Hormuz.",
+  "open_questions": [
+   "Will President Trump authorize direct military strikes against Iran?",
+   "Will Hormuz shipping lanes suffer further disruptions?"
+  ],
+  "last_seen": "2026-12-31"
+ },
+ "us-copper-tariff-chinese-car-ban": {
+  "first_seen": "2026-12-31",
+  "expectations": [],
+  "timeline": [],
+  "title": "Trump Signs 15% Copper Tariff and 15-Year Chinese Car Ban",
+  "status": "NEW",
+  "stage": "SIGNED/FINALIZED",
+  "summary": "President Trump signed executive actions imposing a 15% tariff on refined copper starting Jan 1, 2027, and legislation banning Chinese vehicles from the US market through 2042.",
+  "open_questions": [
+   "How will global metal markets adjust to the US copper tariff structure?"
+  ],
+  "last_seen": "2026-12-31"
+ },
+ "spacex-anthropic-ai-dispute": {
+  "first_seen": "2026-12-31",
+  "expectations": [],
+  "timeline": [],
+  "title": "Elon Musk Restores Anthropic AI Access After Grok Training Clash",
+  "status": "NEW",
+  "stage": "RESOLVED",
+  "summary": "Elon Musk temporarily cut off Anthropic model access at SpaceX and Tesla over claims of data distillation before reaching a long-term agreement.",
+  "open_questions": [
+   "What long-term IP licensing framework was agreed upon between Musk and Anthropic?"
+  ],
+  "last_seen": "2026-12-31"
  }
 }

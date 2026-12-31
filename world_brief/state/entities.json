@@ -2,22 +2,22 @@
 "entities": {
 "Donald Trump": {
 "first_seen": "2026-10-11",
-"count": 23,
+"count": 24,
 "stories": [
-"us-government-shutdown-averted",
 "india-us-trade-talks",
 "us-epstein-files-veto",
 "us-china-trade-truce",
 "us-china-chip-export-bill",
 "us-white-collar-offshoring-directive",
 "us-cuba-military-staging",
-"us-cuba-military-strike"
+"us-cuba-military-strike",
+"us-copper-tariff-chinese-car-ban"
 ],
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-31"
 },
 "Ukraine": {
 "first_seen": "2026-10-11",
-"count": 17,
+"count": 18,
 "stories": [
 "russia-diesel-sanctions",
 "starlink-ukraine-throttling",
@@ -28,11 +28,11 @@
 "spacex-ukraine-starlink-throttling",
 "russia-ukraine-christmas-truce"
 ],
-"last_seen": "2026-12-30"
+"last_seen": "2026-12-31"
 },
 "Russia": {
 "first_seen": "2026-10-11",
-"count": 19,
+"count": 20,
 "stories": [
 "melania-ukraine-ceasefire",
 "us-ukraine-donbas-nato-proposal",
@@ -43,7 +43,7 @@
 "serbia-factory-explosion",
 "russia-ukraine-christmas-truce"
 ],
-"last_seen": "2026-12-30"
+"last_seen": "2026-12-31"
 },
 "Nvidia": {
 "first_seen": "2026-10-11",
@@ -62,31 +62,32 @@
 },
 "China": {
 "first_seen": "2026-10-11",
-"count": 12,
+"count": 13,
 "stories": [
-"kim-china-summit-bridge",
 "trilateral-us-china-russia-summit",
 "us-china-ai-restrictions",
 "us-section-301-tariffs",
 "shenzhou-24-pak-astronaut",
 "china-gansu-earthquake",
 "us-china-trade-truce",
-"us-china-chip-export-bill"
+"us-china-chip-export-bill",
+"us-copper-tariff-chinese-car-ban"
 ],
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-31"
 },
 "Saudi Arabia": {
 "first_seen": "2026-10-11",
-"count": 17,
+"count": 18,
 "stories": [
 "middle-east-escalation",
 "middle-east-oil",
 "air-india-saudi-suspension",
 "middle-east-houthi-missiles",
 "pakistan-saudi-deployment",
-"middle-east-hormuz-clash"
+"middle-east-hormuz-clash",
+"us-iran-tensions"
 ],
-"last_seen": "2026-12-20"
+"last_seen": "2026-12-31"
 },
 "Yemen": {
 "first_seen": "2026-10-11",
@@ -99,18 +100,18 @@
 },
 "Iran": {
 "first_seen": "2026-10-11",
-"count": 19,
+"count": 20,
 "stories": [
-"middle-east-escalation",
 "us-israel-iran-strike-plans",
 "oil-prices-middle-east",
 "us-iran-sanctions-india",
 "starlink-middle-east-conflict",
 "middle-east-hormuz-clash",
 "iran-us-iraq-strike",
-"iran-us-strike-pause"
+"iran-us-strike-pause",
+"us-iran-tensions"
 ],
-"last_seen": "2026-12-23"
+"last_seen": "2026-12-31"
 },
 "US Department of Labor": {
 "first_seen": "2026-10-11",
@@ -225,29 +226,18 @@
 },
 "Anthropic": {
 "first_seen": "2026-10-12",
-"count": 56,
+"count": 57,
 "stories": [
-"anthropic-ipo-slump",
 "anthropic-crypto-flaw",
 "anthropic-india-lab",
 "anthropic-nasdaq-100",
 "us-states-ai-lawsuit",
 "anthropic-agent-deception",
 "openai-anthropic-agent-safety",
-"anthropic-claude-privacy-backlash"
+"anthropic-claude-privacy-backlash",
+"spacex-anthropic-ai-dispute"
 ],
-"last_seen": "2026-12-29"
-},
-"Supreme Court of India": {
-"first_seen": "2026-10-12",
-"count": 5,
-"stories": [
-"delhi-jantar-mantar-protests",
-"sc-railway-ticket-insurance",
-"yes-bank-at1-verdict",
-"sc-bank-fraud-compensation"
-],
-"last_seen": "2026-10-31"
+"last_seen": "2026-12-31"
 },
 "Saudi Aramco": {
 "first_seen": "2026-10-13",
@@ -284,18 +274,18 @@
 },
 "Government of India": {
 "first_seen": "2026-10-14",
-"count": 118,
+"count": 119,
 "stories": [
-"hyderabad-vijayawada-highway-6lane",
 "us-white-collar-offshoring-directive",
 "quest-global-straive-ipo",
 "sheikh-hasina-bangladesh-return",
 "kalpakkam-pfbr-criticality",
 "smfg-yes-bank-acquisition",
 "india-industrial-growth-nov",
-"telangana-delimitation-resolution"
+"telangana-delimitation-resolution",
+"sebi-sme-ipo-overhaul"
 ],
-"last_seen": "2026-12-30"
+"last_seen": "2026-12-31"
 },
 "United States Government": {
 "first_seen": "2026-10-14",
@@ -342,7 +332,7 @@
 },
 "SEBI": {
 "first_seen": "2026-10-15",
-"count": 30,
+"count": 31,
 "stories": [
 "makemytrip-india-ipo",
 "sebi-ipo-gmp-ban",
@@ -353,7 +343,7 @@
 "sebi-sme-ipo-overhaul",
 "quest-global-straive-ipo"
 ],
-"last_seen": "2026-12-25"
+"last_seen": "2026-12-31"
 },
 "Nasdaq": {
 "first_seen": "2026-10-17",
@@ -411,7 +401,7 @@
 },
 "Tesla": {
 "first_seen": "2026-10-21",
-"count": 10,
+"count": 11,
 "stories": [
 "tesla-spacex-merger-talks",
 "tesla-cybertruck-sunset",
@@ -419,48 +409,40 @@
 "tesla-spacex-merger-off",
 "spacex-tesla-merger",
 "tesla-door-handle-probe",
-"us-ai-congressional-hearings"
+"us-ai-congressional-hearings",
+"spacex-anthropic-ai-dispute"
 ],
-"last_seen": "2026-12-30"
+"last_seen": "2026-12-31"
 },
 "SpaceX": {
 "first_seen": "2026-10-21",
-"count": 20,
+"count": 21,
 "stories": [
-"anthropic-ipo-prep",
 "spacex-orbital-data-center",
 "starlink-middle-east-conflict",
 "tesla-spacex-merger-off",
 "spacex-tesla-merger",
 "spacex-starship-catch",
 "spacex-starship-double-catch",
-"spacex-ukraine-starlink-throttling"
+"spacex-ukraine-starlink-throttling",
+"spacex-anthropic-ai-dispute"
 ],
-"last_seen": "2026-12-24"
+"last_seen": "2026-12-31"
 },
 "Elon Musk": {
 "first_seen": "2026-10-21",
-"count": 17,
+"count": 18,
 "stories": [
-"spacex-tesla-merger-talks",
 "spacex-starship-upper-catch",
 "starlink-middle-east-conflict",
 "tesla-spacex-merger-off",
 "spacex-tesla-merger",
 "anthropic-agent-deception",
 "spacex-ukraine-starlink-throttling",
-"tesla-door-handle-probe"
+"tesla-door-handle-probe",
+"spacex-anthropic-ai-dispute"
 ],
-"last_seen": "2026-12-29"
-},
-"Reserve Bank of India": {
-"first_seen": "2026-10-23",
-"count": 3,
-"stories": [
-"rbi-rupee-defense",
-"sc-bank-fraud-compensation"
-],
-"last_seen": "2026-10-31"
+"last_seen": "2026-12-31"
 },
 "North Korea": {
 "first_seen": "2026-10-24",
@@ -571,14 +553,6 @@
 "binance-crypto-heist-2026"
 ],
 "last_seen": "2026-11-04"
-},
-"Intel": {
-"first_seen": "2026-10-30",
-"count": 2,
-"stories": [
-"alphabet-intel-tech-selloff"
-],
-"last_seen": "2026-10-31"
 },
 "S&P 500": {
 "first_seen": "2026-10-31",
@@ -772,18 +746,18 @@
 },
 "US Government": {
 "first_seen": "2026-11-15",
-"count": 68,
+"count": 71,
 "stories": [
-"iran-us-strike-pause",
-"us-china-trade-truce",
 "russia-ukraine-christmas-truce",
 "us-white-collar-offshoring-directive",
 "south-korea-nuclear-submarine",
 "us-cuba-military-staging",
 "us-cuba-military-strike",
-"us-china-chip-export-bill"
+"us-china-chip-export-bill",
+"us-iran-tensions",
+"us-copper-tariff-chinese-car-ban"
 ],
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-31"
 },
 "NATO": {
 "first_seen": "2026-11-15",
@@ -1036,14 +1010,6 @@
 "telangana-nipah-alert"
 ],
 "last_seen": "2026-12-13"
-},
-"Claude AI": {
-"first_seen": "2026-12-09",
-"count": 1,
-"stories": [
-"anthropic-crypto-flaw"
-],
-"last_seen": "2026-12-09"
 },
 "Megaspeed": {
 "first_seen": "2026-12-09",
@@ -1357,6 +1323,12 @@
 }
 },
 "connections": [
+{
+"text": "Middle East escalation -> oil price surge -> global inflation risk",
+"first_seen": "2026-12-31",
+"last_seen": "2026-12-31",
+"count": 1
+},
 {
 "text": "Foreign direct investment -> Indian banking recapitalization -> credit expansion",
 "first_seen": "2026-12-30",
@@ -1707,12 +1679,6 @@
 },
 {
 "text": "US diplomatic mediation -> Belarus swap -> reduction in war tensions",
-"first_seen": "2026-12-16",
-"last_seen": "2026-12-16",
-"count": 1
-},
-{
-"text": "AI public safety fears -> state legal action -> friction with federal deregulation",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-16",
 "count": 1
