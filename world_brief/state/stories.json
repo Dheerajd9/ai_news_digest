@@ -340,79 +340,6 @@
   ],
   "last_seen": "2026-12-20"
  },
- "sebi-ipo-gmp-ban": {
-  "first_seen": "2026-12-16",
-  "expectations": [
-   {
-    "date": "2026-12-16",
-    "text": "Audits of broker apps and financial portals for compliance"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-16",
-    "event": "Official circular banning GMP disclosures issued"
-   },
-   {
-    "date": "2026-12-17",
-    "event": "Directive enforcement active across market intermediaries"
-   }
-  ],
-  "title": "SEBI Prohibits Registered Entities from Publishing IPO Grey Market Premiums",
-  "status": "NEW",
-  "stage": "IMPLEMENTED",
-  "summary": "SEBI issued binding directives barring stockbrokers, exchanges, and financial portals from publishing unregulated IPO Grey Market Premium figures.",
-  "open_questions": [
-   "Will retail participation in high-valuation IPOs cool without GMP hype?"
-  ],
-  "last_seen": "2026-12-17"
- },
- "google-ftc-ai-settlement": {
-  "first_seen": "2026-12-17",
-  "expectations": [
-   {
-    "date": "2026-12-17",
-    "text": "Opt-out settings rolled out across Google Workspace for Education accounts"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-17",
-    "event": "Google signs $1B FTC settlement"
-   }
-  ],
-  "title": "Google Agrees to $1 Billion FTC Settlement Over Children's AI Search",
-  "status": "NEW",
-  "stage": "SIGNED/FINALIZED",
-  "summary": "Google agreed to a $1 billion settlement with the FTC, allowing schools and parents to turn off AI Search features for children.",
-  "open_questions": [
-   "How quickly will schools update Google Workspace accounts with opt-out controls?"
-  ],
-  "last_seen": "2026-12-17"
- },
- "india-eu-trade-deal": {
-  "first_seen": "2026-12-17",
-  "expectations": [
-   {
-    "date": "2026-12-17",
-    "text": "Treaty text ratification in early 2027"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-17",
-    "event": "Bilateral agreement formally executed"
-   }
-  ],
-  "title": "India and EU Sign Landmark Trade Agreement",
-  "status": "NEW",
-  "stage": "SIGNED/FINALIZED",
-  "summary": "India and the EU signed a historic bilateral trade agreement granting preferential access to 99.5% of Indian exports.",
-  "open_questions": [
-   "When will legislative ratification complete in Brussels and New Delhi?"
-  ],
-  "last_seen": "2026-12-17"
- },
  "bank-of-japan-rate-hike-1995": {
   "first_seen": "2026-12-18",
   "expectations": [
@@ -735,22 +662,30 @@
    {
     "date": "2026-12-23",
     "text": "Implementation of new listing thresholds by stock exchanges"
+   },
+   {
+    "date": "2027-01-01",
+    "text": "Stock exchanges enforcing ₹1 lakh lot size for new 2027 SME filings"
    }
   ],
   "timeline": [
    {
     "date": "2026-12-23",
     "event": "SEBI board approves SME IPO and FPI disclosure reforms"
+   },
+   {
+    "date": "2027-01-01",
+    "event": "Regulations formally notified and effective"
    }
   ],
-  "title": "SEBI Cuts SME IPO Minimum Application Size to ₹1 Lakh",
+  "title": "SEBI Halves SME IPO Minimum Application to ₹1 Lakh",
   "status": "MAJOR CHANGE",
-  "stage": "APPROVED/PASSED",
-  "summary": "SEBI formally notified new regulations halving the minimum SME IPO application size from ₹2 lakh to ₹1 lakh while tightening promoter lock-ins.",
+  "stage": "EFFECTIVE",
+  "summary": "SEBI formally notified rules cutting the minimum SME IPO application size to ₹1 lakh while tightening promoter lock-ins.",
   "open_questions": [
    "Will smaller lot sizes significantly boost retail participation in SME listings?"
   ],
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "us-china-trade-truce": {
   "first_seen": "2026-12-24",
@@ -1314,22 +1249,30 @@
    {
     "date": "2026-12-29",
     "text": "Increased regulatory scrutiny on AI desktop software data collection"
+   },
+   {
+    "date": "2027-01-01",
+    "text": "Anthropic third-party data audit results"
    }
   ],
   "timeline": [
    {
     "date": "2026-12-29",
     "event": "Anthropic quietly removes Claude desktop tracking feature"
+   },
+   {
+    "date": "2027-01-01",
+    "event": "Class-action lawsuit filed against Anthropic"
    }
   ],
-  "title": "Anthropic Pulls Desktop Device Scanner After User Outrage",
-  "status": "NEW",
+  "title": "Anthropic Audits Vendors Following User Data Leak Lawsuit",
+  "status": "DEVELOPING",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Anthropic removed a hidden desktop system scanner feature from its Claude application following widespread user privacy backlash and subscription cancellations.",
+  "summary": "Anthropic faced user lawsuits after disclosing it shared 2.5 years of Claude user chat titles and location data with fraud vendor Sift.",
   "open_questions": [
-   "Will US or EU privacy regulators launch formal investigations into Anthropic?"
+   "Will state or federal regulators launch formal privacy investigations into Anthropic?"
   ],
-  "last_seen": "2026-12-29"
+  "last_seen": "2027-01-01"
  },
  "tesla-door-handle-probe": {
   "first_seen": "2026-12-29",
@@ -1425,17 +1368,27 @@
  },
  "us-iran-tensions": {
   "first_seen": "2026-12-31",
-  "expectations": [],
-  "timeline": [],
-  "title": "US Weighs Iran Strikes as Crude Oil Spikes 6%",
+  "expectations": [
+   {
+    "date": "2027-01-01",
+    "text": "Emergency regional foreign minister summit in Tehran"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2027-01-01",
+    "event": "Tanker attack and Petronet force majeure declaration"
+   }
+  ],
+  "title": "Strait of Hormuz Tanker Attack Spikes Oil Past $90",
   "status": "DEVELOPING",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Crude oil jumped over 5.6% after reports emerged that President Trump is considering military strikes on Iran following Houthi attacks in Saudi Arabia and naval mine explosions in the Strait of Hormuz.",
+  "summary": "Crude oil rose to $90.33 after a tanker attack near the Strait of Hormuz left two Indian seafarers missing and Petronet LNG invoked force majeure.",
   "open_questions": [
-   "Will President Trump authorize direct military strikes against Iran?",
-   "Will Hormuz shipping lanes suffer further disruptions?"
+   "Will US launch direct military strikes against Iranian targets?",
+   "Will Hormuz transit remain restricted?"
   ],
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "us-copper-tariff-chinese-car-ban": {
   "first_seen": "2026-12-31",
@@ -1462,5 +1415,75 @@
    "What long-term IP licensing framework was agreed upon between Musk and Anthropic?"
   ],
   "last_seen": "2026-12-31"
+ },
+ "us-canada-auto-tariff": {
+  "first_seen": "2027-01-01",
+  "expectations": [
+   {
+    "date": "2027-01-01",
+    "text": "Publication of tariff schedule in the Federal Register"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2027-01-01",
+    "event": "Executive order signed raising Canadian car tariffs to 35%"
+   }
+  ],
+  "title": "Trump Hikes Tariffs on Canadian Autos to 35%",
+  "status": "NEW",
+  "stage": "SIGNED/FINALIZED",
+  "summary": "President Donald Trump signed executive orders raising tariffs on Canadian passenger vehicles and auto parts to 35%.",
+  "open_questions": [
+   "Will Canada launch retaliatory tariffs on US goods?",
+   "How much will North American consumer car prices rise?"
+  ],
+  "last_seen": "2027-01-01"
+ },
+ "california-death-penalty-clemency": {
+  "first_seen": "2027-01-01",
+  "expectations": [
+   {
+    "date": "2027-01-01",
+    "text": "Continued legal appeals in California capital cases"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2027-01-01",
+    "event": "State Supreme Court clemency rejection"
+   }
+  ],
+  "title": "California High Court Rejects Newsom Death Row Commutations",
+  "status": "NEW",
+  "stage": "APPROVED/PASSED",
+  "summary": "The California Supreme Court denied Governor Gavin Newsom's request to commute the death sentences of state death row inmates.",
+  "open_questions": [
+   "Will Governor Newsom file individual clemency petitions?"
+  ],
+  "last_seen": "2027-01-01"
+ },
+ "nasa-authorization-act-2026": {
+  "first_seen": "2027-01-01",
+  "expectations": [
+   {
+    "date": "2027-01-01",
+    "text": "NASA international partner framework announcement in early 2027"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2027-01-01",
+    "event": "Legislation signed into law"
+   }
+  ],
+  "title": "Trump Signs $26 Billion NASA Law Backing Moon Base",
+  "status": "NEW",
+  "stage": "SIGNED/FINALIZED",
+  "summary": "President Trump signed the NASA Authorization Act of 2026, approving $26 billion for deep space exploration and lunar base partnerships.",
+  "open_questions": [
+   "What formal agreements will NASA strike with India's ISRO?"
+  ],
+  "last_seen": "2027-01-01"
  }
 }

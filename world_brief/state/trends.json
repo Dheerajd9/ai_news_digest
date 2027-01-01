@@ -1,24 +1,4 @@
 {
-"2026-11-26": {
-"AI agents / automation": 7,
-"Canada immigration": 2,
-"Fed & US rates": 3,
-"India manufacturing & PLI": 1,
-"India-US trade & tariffs": 13,
-"Middle East conflict": 19,
-"RBI & India rates": 1,
-"Russia-Ukraine": 26,
-"US immigration (H-1B, green card)": 18,
-"US-China tension": 9,
-"cyber attacks & scams": 19,
-"data centers & AI infrastructure": 9,
-"energy & power grids": 3,
-"oil": 8,
-"rupee": 6,
-"semiconductors": 9,
-"tech hiring": 4,
-"tech layoffs": 3
-},
 "2026-11-27": {
 "AI agents / automation": 5,
 "AI models & capability": 2,
@@ -688,5 +668,25 @@
 "semiconductors": 7,
 "tech hiring": 1,
 "tech layoffs": 5
+},
+"2027-01-01": {
+"AI agents / automation": 3,
+"AI models & capability": 1,
+"Canada immigration": 1,
+"Fed & US rates": 3,
+"India manufacturing & PLI": 1,
+"India-US trade & tariffs": 2,
+"Middle East conflict": 27,
+"Russia-Ukraine": 20,
+"US immigration (H-1B, green card)": 28,
+"US-China tension": 3,
+"cyber attacks & scams": 25,
+"data centers & AI infrastructure": 9,
+"energy & power grids": 7,
+"oil": 8,
+"rupee": 6,
+"semiconductors": 3,
+"tech hiring": 1,
+"tech layoffs": 7
 }
 }

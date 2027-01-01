@@ -2,18 +2,18 @@
 "entities": {
 "Donald Trump": {
 "first_seen": "2026-10-11",
-"count": 24,
+"count": 26,
 "stories": [
-"india-us-trade-talks",
-"us-epstein-files-veto",
 "us-china-trade-truce",
 "us-china-chip-export-bill",
 "us-white-collar-offshoring-directive",
 "us-cuba-military-staging",
 "us-cuba-military-strike",
-"us-copper-tariff-chinese-car-ban"
+"us-copper-tariff-chinese-car-ban",
+"us-canada-auto-tariff",
+"nasa-authorization-act-2026"
 ],
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 "Ukraine": {
 "first_seen": "2026-10-11",
@@ -100,7 +100,7 @@
 },
 "Iran": {
 "first_seen": "2026-10-11",
-"count": 20,
+"count": 21,
 "stories": [
 "us-israel-iran-strike-plans",
 "oil-prices-middle-east",
@@ -111,7 +111,7 @@
 "iran-us-strike-pause",
 "us-iran-tensions"
 ],
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 "US Department of Labor": {
 "first_seen": "2026-10-11",
@@ -226,7 +226,7 @@
 },
 "Anthropic": {
 "first_seen": "2026-10-12",
-"count": 57,
+"count": 58,
 "stories": [
 "anthropic-crypto-flaw",
 "anthropic-india-lab",
@@ -237,7 +237,7 @@
 "anthropic-claude-privacy-backlash",
 "spacex-anthropic-ai-dispute"
 ],
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 "Saudi Aramco": {
 "first_seen": "2026-10-13",
@@ -274,7 +274,7 @@
 },
 "Government of India": {
 "first_seen": "2026-10-14",
-"count": 119,
+"count": 120,
 "stories": [
 "us-white-collar-offshoring-directive",
 "quest-global-straive-ipo",
@@ -285,22 +285,7 @@
 "telangana-delimitation-resolution",
 "sebi-sme-ipo-overhaul"
 ],
-"last_seen": "2026-12-31"
-},
-"United States Government": {
-"first_seen": "2026-10-14",
-"count": 22,
-"stories": [
-"middle-east-escalation",
-"starlink-ukraine-speeds",
-"us-perm-h1b-freeze",
-"melania-ukraine-ceasefire",
-"flávio-bolsonaro-us-visa",
-"oil-prices-middle-east",
-"us-midterms-2026",
-"india-us-trade-talks"
-],
-"last_seen": "2026-11-01"
+"last_seen": "2027-01-01"
 },
 "SEC": {
 "first_seen": "2026-10-15",
@@ -322,17 +307,9 @@
 ],
 "last_seen": "2026-11-29"
 },
-"Jio Platforms": {
-"first_seen": "2026-10-15",
-"count": 11,
-"stories": [
-"jio-platforms-mega-ipo"
-],
-"last_seen": "2026-11-01"
-},
 "SEBI": {
 "first_seen": "2026-10-15",
-"count": 31,
+"count": 32,
 "stories": [
 "makemytrip-india-ipo",
 "sebi-ipo-gmp-ban",
@@ -343,7 +320,7 @@
 "sebi-sme-ipo-overhaul",
 "quest-global-straive-ipo"
 ],
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 "Nasdaq": {
 "first_seen": "2026-10-17",
@@ -392,12 +369,13 @@
 },
 "Government of Canada": {
 "first_seen": "2026-10-20",
-"count": 2,
+"count": 3,
 "stories": [
 "alberta-independence-referendum",
-"canada-immigration-levels-2027"
+"canada-immigration-levels-2027",
+"us-canada-auto-tariff"
 ],
-"last_seen": "2026-11-06"
+"last_seen": "2027-01-01"
 },
 "Tesla": {
 "first_seen": "2026-10-21",
@@ -504,13 +482,14 @@
 },
 "ISRO": {
 "first_seen": "2026-10-25",
-"count": 7,
+"count": 8,
 "stories": [
 "isro-launch-pads-2029",
 "isro-nvs-03-launch",
-"shenzhou-24-pak-astronaut"
+"shenzhou-24-pak-astronaut",
+"nasa-authorization-act-2026"
 ],
-"last_seen": "2026-11-25"
+"last_seen": "2027-01-01"
 },
 "IMD": {
 "first_seen": "2026-10-25",
@@ -563,14 +542,6 @@
 ],
 "last_seen": "2026-11-29"
 },
-"FBI": {
-"first_seen": "2026-11-01",
-"count": 2,
-"stories": [
-"binance-crypto-heist-2026"
-],
-"last_seen": "2026-11-01"
-},
 "Andhra Pradesh": {
 "first_seen": "2026-11-01",
 "count": 7,
@@ -598,14 +569,6 @@
 "india-gst-tax-reform-2026"
 ],
 "last_seen": "2026-12-24"
-},
-"Congress": {
-"first_seen": "2026-11-01",
-"count": 2,
-"stories": [
-"us-midterms-2026"
-],
-"last_seen": "2026-11-01"
 },
 "US Congress": {
 "first_seen": "2026-11-02",
@@ -746,18 +709,18 @@
 },
 "US Government": {
 "first_seen": "2026-11-15",
-"count": 71,
+"count": 73,
 "stories": [
-"russia-ukraine-christmas-truce",
 "us-white-collar-offshoring-directive",
 "south-korea-nuclear-submarine",
 "us-cuba-military-staging",
 "us-cuba-military-strike",
 "us-china-chip-export-bill",
 "us-iran-tensions",
-"us-copper-tariff-chinese-car-ban"
+"us-copper-tariff-chinese-car-ban",
+"us-canada-auto-tariff"
 ],
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 "NATO": {
 "first_seen": "2026-11-15",
@@ -985,13 +948,14 @@
 },
 "NASA": {
 "first_seen": "2026-12-08",
-"count": 3,
+"count": 4,
 "stories": [
 "nasa-roman-telescope-images",
 "spacex-starship-catch",
-"spacex-starship-double-catch"
+"spacex-starship-double-catch",
+"nasa-authorization-act-2026"
 ],
-"last_seen": "2026-12-23"
+"last_seen": "2027-01-01"
 },
 "WhatsApp": {
 "first_seen": "2026-12-08",
@@ -1019,14 +983,6 @@
 "singapore-megaspeed-chip-charges"
 ],
 "last_seen": "2026-12-28"
-},
-"South Korea Parliament": {
-"first_seen": "2026-12-10",
-"count": 1,
-"stories": [
-"south-korea-impeachment"
-],
-"last_seen": "2026-12-10"
 },
 "Department of Labor": {
 "first_seen": "2026-12-11",
@@ -1320,9 +1276,85 @@
 "smfg-yes-bank-acquisition"
 ],
 "last_seen": "2026-12-30"
+},
+"Petronet LNG": {
+"first_seen": "2027-01-01",
+"count": 1,
+"stories": [
+"us-iran-tensions"
+],
+"last_seen": "2027-01-01"
+},
+"India": {
+"first_seen": "2027-01-01",
+"count": 1,
+"stories": [
+"us-iran-tensions"
+],
+"last_seen": "2027-01-01"
+},
+"Gavin Newsom": {
+"first_seen": "2027-01-01",
+"count": 1,
+"stories": [
+"california-death-penalty-clemency"
+],
+"last_seen": "2027-01-01"
+},
+"California Supreme Court": {
+"first_seen": "2027-01-01",
+"count": 1,
+"stories": [
+"california-death-penalty-clemency"
+],
+"last_seen": "2027-01-01"
+},
+"Sift": {
+"first_seen": "2027-01-01",
+"count": 1,
+"stories": [
+"anthropic-claude-privacy-backlash"
+],
+"last_seen": "2027-01-01"
 }
 },
 "connections": [
+{
+"text": "US trade protectionism -> auto tariffs -> higher vehicle prices",
+"first_seen": "2027-01-01",
+"last_seen": "2027-01-01",
+"count": 1
+},
+{
+"text": "Hormuz shipping risk -> crude oil price surge -> Indian rupee weakness",
+"first_seen": "2027-01-01",
+"last_seen": "2027-01-01",
+"count": 1
+},
+{
+"text": "State judicial ruling -> death penalty preservation -> legal policy clash",
+"first_seen": "2027-01-01",
+"last_seen": "2027-01-01",
+"count": 1
+},
+{
+"text": "US space legislation -> lunar base funding -> international space cooperation",
+"first_seen": "2027-01-01",
+"last_seen": "2027-01-01",
+"count": 1
+},
+{
+"text": "Regulatory reforms -> lower retail entry barrier -> increased SME IPO liquidity",
+"first_seen": "2027-01-01",
+"last_seen": "2027-01-01",
+"count": 1
+},
+{
+"text": "AI background data collection -> user privacy breach -> regulatory scrutiny",
+"first_seen": "2027-01-01",
+"last_seen": "2027-01-01",
+"count": 1
+},
 {
 "text": "Middle East escalation -> oil price surge -> global inflation risk",
 "first_seen": "2026-12-31",
@@ -1646,42 +1678,6 @@
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-17",
 "count": 2
-},
-{
-"text": "GMP manipulation -> retail investor harm -> regulatory disclosure ban",
-"first_seen": "2026-12-16",
-"last_seen": "2026-12-17",
-"count": 2
-},
-{
-"text": "Hormuz mine attacks -> heightened tanker risk -> shipping insurance increases",
-"first_seen": "2026-12-13",
-"last_seen": "2026-12-17",
-"count": 3
-},
-{
-"text": "AI public safety fears -> FTC investigation -> $1B settlement and school opt-out controls",
-"first_seen": "2026-12-17",
-"last_seen": "2026-12-17",
-"count": 1
-},
-{
-"text": "Veto of transparency bill -> bipartisan pushback -> congressional override vote",
-"first_seen": "2026-12-17",
-"last_seen": "2026-12-17",
-"count": 1
-},
-{
-"text": "Global tariff volatility -> bilateral negotiation -> 99.5% preferential market access",
-"first_seen": "2026-12-17",
-"last_seen": "2026-12-17",
-"count": 1
-},
-{
-"text": "US diplomatic mediation -> Belarus swap -> reduction in war tensions",
-"first_seen": "2026-12-16",
-"last_seen": "2026-12-16",
-"count": 1
 }
 ]
 }
