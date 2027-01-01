@@ -1,31 +1,6 @@
 {
  "sent": [
   {
-   "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
-   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-   "at": "2026-12-26T13:16:09+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-   "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
-   "at": "2026-12-26T13:16:09+00:00"
-  },
-  {
-   "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-   "title": "Google Gemini AI Gems Are Becoming Skills\u2014and They\u2019re Free for Everyone to Use",
-   "at": "2026-12-26T13:16:09+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
-   "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
-   "at": "2026-12-26T13:16:09+00:00"
-  },
-  {
-   "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-   "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
-   "at": "2026-12-26T13:16:09+00:00"
-  },
-  {
    "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
    "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
    "at": "2026-12-27T13:14:47+00:00"
@@ -149,6 +124,31 @@
    "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
    "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
    "at": "2026-12-31T13:15:11+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+   "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+   "at": "2027-01-01T13:13:47+00:00"
+  },
+  {
+   "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "at": "2027-01-01T13:13:47+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+   "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+   "at": "2027-01-01T13:13:47+00:00"
+  },
+  {
+   "link": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+   "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+   "at": "2027-01-01T13:13:47+00:00"
+  },
+  {
+   "link": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+   "title": "FCC grants second approval for an orbital AI data center",
+   "at": "2027-01-01T13:13:47+00:00"
   }
  ]
 }
