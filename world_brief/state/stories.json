@@ -340,29 +340,6 @@
   ],
   "last_seen": "2026-12-20"
  },
- "bank-of-japan-rate-hike-1995": {
-  "first_seen": "2026-12-18",
-  "expectations": [
-   {
-    "date": "2026-12-18",
-    "text": "BOJ policy review in Q1 2027"
-   }
-  ],
-  "timeline": [
-   {
-    "date": "2026-12-18",
-    "event": "Policy rate lifted to 31-year high"
-   }
-  ],
-  "title": "Bank of Japan Hikes Interest Rates to 31-Year High",
-  "status": "NEW",
-  "stage": "IMPLEMENTED",
-  "summary": "The Bank of Japan raised its policy rate to the highest level since 1995 following a 2.5% consumer inflation print.",
-  "open_questions": [
-   "Will further rate increases unwind global yen carry trades in 2027?"
-  ],
-  "last_seen": "2026-12-18"
- },
  "us-somali-refugee-deportation": {
   "first_seen": "2026-12-19",
   "expectations": [
@@ -1253,6 +1230,10 @@
    {
     "date": "2027-01-01",
     "text": "Anthropic third-party data audit results"
+   },
+   {
+    "date": "2027-01-02",
+    "text": "Third-party privacy audits and class-action litigation proceedings"
    }
   ],
   "timeline": [
@@ -1263,16 +1244,20 @@
    {
     "date": "2027-01-01",
     "event": "Class-action lawsuit filed against Anthropic"
+   },
+   {
+    "date": "2027-01-02",
+    "event": "Anthropic formal data leak acknowledgement"
    }
   ],
-  "title": "Anthropic Audits Vendors Following User Data Leak Lawsuit",
+  "title": "Anthropic Admits Unintentionally Sending Claude Chat Data to Sift",
   "status": "DEVELOPING",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Anthropic faced user lawsuits after disclosing it shared 2.5 years of Claude user chat titles and location data with fraud vendor Sift.",
+  "summary": "Anthropic acknowledged it mistakenly shared Claude chat titles and location data with fraud-detection vendor Sift, sparking class-action lawsuits and privacy investigations.",
   "open_questions": [
-   "Will state or federal regulators launch formal privacy investigations into Anthropic?"
+   "Will federal regulators launch formal privacy penalties against Anthropic?"
   ],
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  "tesla-door-handle-probe": {
   "first_seen": "2026-12-29",
@@ -1372,23 +1357,31 @@
    {
     "date": "2027-01-01",
     "text": "Emergency regional foreign minister summit in Tehran"
+   },
+   {
+    "date": "2027-01-02",
+    "text": "Emergency regional diplomatic talks and oil price volatility"
    }
   ],
   "timeline": [
    {
     "date": "2027-01-01",
     "event": "Tanker attack and Petronet force majeure declaration"
+   },
+   {
+    "date": "2027-01-02",
+    "event": "Joint US-Israeli airstrikes and regional missile retaliation"
    }
   ],
-  "title": "Strait of Hormuz Tanker Attack Spikes Oil Past $90",
-  "status": "DEVELOPING",
+  "title": "US and Israel Launch Massive Airstrikes on Iran as Gulf Shipping Halts",
+  "status": "MAJOR CHANGE",
   "stage": "REAL-WORLD EFFECT",
-  "summary": "Crude oil rose to $90.33 after a tanker attack near the Strait of Hormuz left two Indian seafarers missing and Petronet LNG invoked force majeure.",
+  "summary": "US and Israel launched joint airstrikes on Iran using heavy munitions, prompting Iranian retaliatory missile strikes across the Gulf that killed 12 in Saudi Arabia and 1 in Dubai, while Brent crude surged 3.79% to $90.33.",
   "open_questions": [
-   "Will US launch direct military strikes against Iranian targets?",
-   "Will Hormuz transit remain restricted?"
+   "Will the US launch direct ground or extended air campaigns?",
+   "Will Hormuz shipping lanes face total closure?"
   ],
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  "us-copper-tariff-chinese-car-ban": {
   "first_seen": "2026-12-31",
@@ -1422,23 +1415,30 @@
    {
     "date": "2027-01-01",
     "text": "Publication of tariff schedule in the Federal Register"
+   },
+   {
+    "date": "2027-01-02",
+    "text": "Trade negotiations and potential retaliatory Canadian tariffs"
    }
   ],
   "timeline": [
    {
     "date": "2027-01-01",
     "event": "Executive order signed raising Canadian car tariffs to 35%"
+   },
+   {
+    "date": "2027-01-02",
+    "event": "Executive order signed raising tariffs to 35%"
    }
   ],
   "title": "Trump Hikes Tariffs on Canadian Autos to 35%",
-  "status": "NEW",
+  "status": "MAJOR CHANGE",
   "stage": "SIGNED/FINALIZED",
-  "summary": "President Donald Trump signed executive orders raising tariffs on Canadian passenger vehicles and auto parts to 35%.",
+  "summary": "President Trump signed an executive order raising tariffs on Canadian passenger vehicles and auto parts to 35%, prompting Ottawa to weigh retaliatory measures.",
   "open_questions": [
-   "Will Canada launch retaliatory tariffs on US goods?",
-   "How much will North American consumer car prices rise?"
+   "Will Canada enact retaliatory trade tariffs on US goods?"
   ],
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  "california-death-penalty-clemency": {
   "first_seen": "2027-01-01",
@@ -1485,5 +1485,51 @@
    "What formal agreements will NASA strike with India's ISRO?"
   ],
   "last_seen": "2027-01-01"
+ },
+ "sebi-fpi-disclosure-relaxation": {
+  "first_seen": "2027-01-02",
+  "expectations": [
+   {
+    "date": "2027-01-02",
+    "text": "Increased FPI registration and streamlined capital flows"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2027-01-02",
+    "event": "SEBI formal regulatory relaxation notification"
+   }
+  ],
+  "title": "SEBI Scraps Additional Disclosure Framework for FPIs",
+  "status": "MAJOR CHANGE",
+  "stage": "IMPLEMENTED",
+  "summary": "SEBI officially removed the additional disclosure framework for Foreign Portfolio Investors holding concentrated domestic portfolios to ease compliance burdens.",
+  "open_questions": [
+   "Will foreign institutional inflows accelerate significantly following compliance easing?"
+  ],
+  "last_seen": "2027-01-02"
+ },
+ "telangana-ias-reshuffle": {
+  "first_seen": "2027-01-02",
+  "expectations": [
+   {
+    "date": "2027-01-02",
+    "text": "Municipal project acceleration in Hyderabad"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2027-01-02",
+    "event": "Transfer of 30 IAS officers and new GHMC appointment"
+   }
+  ],
+  "title": "Telangana Government Executes Major 30-IAS Bureaucratic Reshuffle",
+  "status": "NEW",
+  "stage": "IMPLEMENTED",
+  "summary": "Telangana transferred 30 IAS officers, appointing Hari Kiran as the new GHMC Commissioner and moving R.V. Karnan to HMWSSB.",
+  "open_questions": [
+   "How will new municipal leadership impact urban infrastructure project delivery?"
+  ],
+  "last_seen": "2027-01-02"
  }
 }

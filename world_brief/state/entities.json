@@ -2,7 +2,7 @@
 "entities": {
 "Donald Trump": {
 "first_seen": "2026-10-11",
-"count": 26,
+"count": 27,
 "stories": [
 "us-china-trade-truce",
 "us-china-chip-export-bill",
@@ -13,7 +13,7 @@
 "us-canada-auto-tariff",
 "nasa-authorization-act-2026"
 ],
-"last_seen": "2027-01-01"
+"last_seen": "2027-01-02"
 },
 "Ukraine": {
 "first_seen": "2026-10-11",
@@ -77,7 +77,7 @@
 },
 "Saudi Arabia": {
 "first_seen": "2026-10-11",
-"count": 18,
+"count": 19,
 "stories": [
 "middle-east-escalation",
 "middle-east-oil",
@@ -87,7 +87,7 @@
 "middle-east-hormuz-clash",
 "us-iran-tensions"
 ],
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-02"
 },
 "Yemen": {
 "first_seen": "2026-10-11",
@@ -100,7 +100,7 @@
 },
 "Iran": {
 "first_seen": "2026-10-11",
-"count": 21,
+"count": 22,
 "stories": [
 "us-israel-iran-strike-plans",
 "oil-prices-middle-east",
@@ -111,7 +111,7 @@
 "iran-us-strike-pause",
 "us-iran-tensions"
 ],
-"last_seen": "2027-01-01"
+"last_seen": "2027-01-02"
 },
 "US Department of Labor": {
 "first_seen": "2026-10-11",
@@ -226,7 +226,7 @@
 },
 "Anthropic": {
 "first_seen": "2026-10-12",
-"count": 58,
+"count": 59,
 "stories": [
 "anthropic-crypto-flaw",
 "anthropic-india-lab",
@@ -237,7 +237,7 @@
 "anthropic-claude-privacy-backlash",
 "spacex-anthropic-ai-dispute"
 ],
-"last_seen": "2027-01-01"
+"last_seen": "2027-01-02"
 },
 "Saudi Aramco": {
 "first_seen": "2026-10-13",
@@ -309,18 +309,18 @@
 },
 "SEBI": {
 "first_seen": "2026-10-15",
-"count": 32,
+"count": 33,
 "stories": [
-"makemytrip-india-ipo",
 "sebi-ipo-gmp-ban",
 "sebi-pre-ipo-exchange",
 "sebi-whatsapp-scam-alert",
 "carlsberg-india-ipo",
 "pennod-ricard-india-ipo",
 "sebi-sme-ipo-overhaul",
-"quest-global-straive-ipo"
+"quest-global-straive-ipo",
+"sebi-fpi-disclosure-relaxation"
 ],
-"last_seen": "2027-01-01"
+"last_seen": "2027-01-02"
 },
 "Nasdaq": {
 "first_seen": "2026-10-17",
@@ -348,15 +348,6 @@
 ],
 "last_seen": "2026-12-15"
 },
-"WTI": {
-"first_seen": "2026-10-18",
-"count": 2,
-"stories": [
-"oil-spike-market-drop",
-"middle-east-escalation"
-],
-"last_seen": "2026-11-02"
-},
 "Marco Rubio": {
 "first_seen": "2026-10-19",
 "count": 6,
@@ -369,13 +360,13 @@
 },
 "Government of Canada": {
 "first_seen": "2026-10-20",
-"count": 3,
+"count": 4,
 "stories": [
 "alberta-independence-referendum",
 "canada-immigration-levels-2027",
 "us-canada-auto-tariff"
 ],
-"last_seen": "2027-01-01"
+"last_seen": "2027-01-02"
 },
 "Tesla": {
 "first_seen": "2026-10-21",
@@ -433,18 +424,18 @@
 },
 "Telangana Government": {
 "first_seen": "2026-10-24",
-"count": 18,
+"count": 19,
 "stories": [
-"telangana-drought-response",
 "bayes-cyclone-alert-2026",
 "invest-telangana-summit-2026",
 "telangana-nipah-alert",
 "hyderabad-metro-state-takeover",
 "hyderabad-vijayawada-highway-6lane",
 "telangana-gig-workers-board",
-"telangana-delimitation-resolution"
+"telangana-delimitation-resolution",
+"telangana-ias-reshuffle"
 ],
-"last_seen": "2026-12-30"
+"last_seen": "2027-01-02"
 },
 "FPI": {
 "first_seen": "2026-10-25",
@@ -709,7 +700,7 @@
 },
 "US Government": {
 "first_seen": "2026-11-15",
-"count": 73,
+"count": 75,
 "stories": [
 "us-white-collar-offshoring-directive",
 "south-korea-nuclear-submarine",
@@ -720,7 +711,7 @@
 "us-copper-tariff-chinese-car-ban",
 "us-canada-auto-tariff"
 ],
-"last_seen": "2027-01-01"
+"last_seen": "2027-01-02"
 },
 "NATO": {
 "first_seen": "2026-11-15",
@@ -895,13 +886,14 @@
 },
 "Israel": {
 "first_seen": "2026-11-29",
-"count": 5,
+"count": 6,
 "stories": [
 "israel-unity-government-talks",
 "israel-eisenkot-government",
-"middle-east-lebanon-israel-strike"
+"middle-east-lebanon-israel-strike",
+"us-iran-tensions"
 ],
-"last_seen": "2026-12-27"
+"last_seen": "2027-01-02"
 },
 "US Supreme Court": {
 "first_seen": "2026-12-02",
@@ -1311,18 +1303,66 @@
 },
 "Sift": {
 "first_seen": "2027-01-01",
-"count": 1,
+"count": 2,
 "stories": [
 "anthropic-claude-privacy-backlash"
 ],
-"last_seen": "2027-01-01"
+"last_seen": "2027-01-02"
+},
+"QatarEnergy": {
+"first_seen": "2027-01-02",
+"count": 1,
+"stories": [
+"us-iran-tensions"
+],
+"last_seen": "2027-01-02"
+},
+"Foreign Portfolio Investors": {
+"first_seen": "2027-01-02",
+"count": 1,
+"stories": [
+"sebi-fpi-disclosure-relaxation"
+],
+"last_seen": "2027-01-02"
+},
+"GHMC": {
+"first_seen": "2027-01-02",
+"count": 1,
+"stories": [
+"telangana-ias-reshuffle"
+],
+"last_seen": "2027-01-02"
 }
 },
 "connections": [
 {
 "text": "US trade protectionism -> auto tariffs -> higher vehicle prices",
 "first_seen": "2027-01-01",
-"last_seen": "2027-01-01",
+"last_seen": "2027-01-02",
+"count": 2
+},
+{
+"text": "AI background data collection -> user privacy breach -> regulatory scrutiny",
+"first_seen": "2027-01-01",
+"last_seen": "2027-01-02",
+"count": 2
+},
+{
+"text": "Middle East escalation -> oil supply disruption -> Brent crude surge to $90.33",
+"first_seen": "2027-01-02",
+"last_seen": "2027-01-02",
+"count": 1
+},
+{
+"text": "Regulatory compliance easing -> FPI capital inflows -> Indian market liquidity",
+"first_seen": "2027-01-02",
+"last_seen": "2027-01-02",
+"count": 1
+},
+{
+"text": "Bureaucratic reshuffle -> municipal governance -> Hyderabad infrastructure upgrades",
+"first_seen": "2027-01-02",
+"last_seen": "2027-01-02",
 "count": 1
 },
 {
@@ -1345,12 +1385,6 @@
 },
 {
 "text": "Regulatory reforms -> lower retail entry barrier -> increased SME IPO liquidity",
-"first_seen": "2027-01-01",
-"last_seen": "2027-01-01",
-"count": 1
-},
-{
-"text": "AI background data collection -> user privacy breach -> regulatory scrutiny",
 "first_seen": "2027-01-01",
 "last_seen": "2027-01-01",
 "count": 1
@@ -1660,24 +1694,6 @@
 "first_seen": "2026-12-18",
 "last_seen": "2026-12-18",
 "count": 1
-},
-{
-"text": "Lutnick hearing -> regulatory relief -> tech stock surge -> Indian IT stability",
-"first_seen": "2026-12-18",
-"last_seen": "2026-12-18",
-"count": 1
-},
-{
-"text": "Trade pact terms clarified -> domestic farm protections maintained -> export uncertainty reduced",
-"first_seen": "2026-12-18",
-"last_seen": "2026-12-18",
-"count": 1
-},
-{
-"text": "Congressional export probe -> CEO scrutiny -> tech stock slump -> Indian IT drop",
-"first_seen": "2026-12-16",
-"last_seen": "2026-12-17",
-"count": 2
 }
 ]
 }
